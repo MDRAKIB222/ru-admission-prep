@@ -1,0 +1,1014 @@
+{
+ "dateAdded": "2026-12-18",
+ "id": "set-002",
+ "number": 2,
+ "questions": [
+  {
+   "answer": 1,
+   "explanation": "অর্বাচীন = নবীন, আধুনিক, অপরিণতবুদ্ধি; প্রাচীনের বিপরীত ভাব।",
+   "id": "set002-b01",
+   "options": [
+    "প্রাচীন ও অভিজ্ঞ",
+    "নবীন, অপরিণত",
+    "বিদ্বান",
+    "ধনী"
+   ],
+   "question": "‘অর্বাচীন’ শব্দের অর্থ কোনটি?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "শব্দার্থ"
+  },
+  {
+   "answer": 2,
+   "explanation": "নিরেট = যার ভেতরে ফাঁক নেই, ঘন ও কঠিন।",
+   "id": "set002-b02",
+   "options": [
+    "ফাঁপা",
+    "নরম",
+    "ঘন ও কঠিন, ফাঁপা নয়",
+    "হালকা"
+   ],
+   "question": "‘নিরেট’ শব্দের অর্থ কোনটি?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "শব্দার্থ"
+  },
+  {
+   "answer": 1,
+   "explanation": "আবির্ভাব = প্রকাশ পাওয়া; বিপরীত তিরোভাব = অন্তর্ধান।",
+   "id": "set002-b03",
+   "options": [
+    "আগমন",
+    "তিরোভাব",
+    "প্রকাশ",
+    "উদয়"
+   ],
+   "question": "‘আবির্ভাব’ শব্দের বিপরীত শব্দ কোনটি?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "বিপরীত শব্দ"
+  },
+  {
+   "answer": 3,
+   "explanation": "সমীচীন = যথার্থ, উপযুক্ত, উচিত।",
+   "id": "set002-b04",
+   "options": [
+    "অনুচিত",
+    "সমান",
+    "প্রাচীন",
+    "যথার্থ, উচিত"
+   ],
+   "question": "‘সমীচীন’ শব্দের সমার্থক শব্দ কোনটি?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "সমার্থক শব্দ"
+  },
+  {
+   "answer": 0,
+   "explanation": "হাতে ও কলমে — বিভক্তি লোপ না পাওয়ায় অলুক দ্বন্দ্ব।",
+   "id": "set002-b05",
+   "options": [
+    "অলুক দ্বন্দ্ব",
+    "কর্মধারয়",
+    "বহুব্রীহি",
+    "অব্যয়ীভাব"
+   ],
+   "question": "‘হাতে-কলমে’ কোন সমাসের উদাহরণ?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "সমাস"
+  },
+  {
+   "answer": 1,
+   "explanation": "মন মরা যার = মনমরা; অন্য পদের অর্থ প্রধান, তাই বহুব্রীহি।",
+   "id": "set002-b06",
+   "options": [
+    "তৎপুরুষ",
+    "বহুব্রীহি",
+    "দ্বিগু",
+    "কর্মধারয়"
+   ],
+   "question": "‘মনমরা’ কোন সমাস?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "সমাস"
+  },
+  {
+   "answer": 2,
+   "explanation": "ষট্ + দশ = ষোড়শ; এটি নিপাতনে সিদ্ধ সন্ধি।",
+   "id": "set002-b07",
+   "options": [
+    "ষো + দশ",
+    "ষড় + অশ",
+    "ষট্ + দশ",
+    "ষোড় + শ"
+   ],
+   "question": "‘ষোড়শ’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "সন্ধি"
+  },
+  {
+   "answer": 3,
+   "explanation": "উৎ + শ্বাস = উচ্ছ্বাস; ত্ + শ = চ্ছ হয়েছে।",
+   "id": "set002-b08",
+   "options": [
+    "উচ্ + ছ্বাস",
+    "উ + চ্ছ্বাস",
+    "উচ্ছ + আস",
+    "উৎ + শ্বাস"
+   ],
+   "question": "‘উচ্ছ্বাস’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "সন্ধি"
+  },
+  {
+   "answer": 1,
+   "explanation": "চোখের বালি = যাকে দেখলেই বিরক্তি লাগে, চক্ষুশূল।",
+   "id": "set002-b09",
+   "options": [
+    "প্রিয়জন",
+    "বিরক্তির পাত্র, চক্ষুশূল",
+    "চোখের রোগ",
+    "অন্ধ ব্যক্তি"
+   ],
+   "question": "‘চোখের বালি’ বাগধারাটির অর্থ কী?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "বাগধারা"
+  },
+  {
+   "answer": 2,
+   "explanation": "গোড়ায় গলদ = কাজের শুরুতেই ভুল থাকা।",
+   "id": "set002-b10",
+   "options": [
+    "শেষে ভুল",
+    "মূলে পচন",
+    "শুরুতে ভুল",
+    "গাছের রোগ"
+   ],
+   "question": "‘গোড়ায় গলদ’ বাগধারাটির অর্থ কী?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "বাগধারা"
+  },
+  {
+   "answer": 3,
+   "explanation": "শুদ্ধ বানান মুমূর্ষু (মরণাপন্ন); মূ-এর পর ষ-এ হ্রস্ব উ।",
+   "id": "set002-b11",
+   "options": [
+    "মুমুর্ষু",
+    "মূমূর্ষু",
+    "মুমূর্ষূ",
+    "মুমূর্ষু"
+   ],
+   "question": "কোন বানানটি শুদ্ধ?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "শুদ্ধ বানান"
+  },
+  {
+   "answer": 0,
+   "explanation": "স্ব + আয়ত্ত = স্বায়ত্ত; শুদ্ধ রূপ স্বায়ত্তশাসন।",
+   "id": "set002-b12",
+   "options": [
+    "স্বায়ত্তশাসন",
+    "স্বায়ত্বশাসন",
+    "সায়ত্তশাসন",
+    "স্বায়তশাসন"
+   ],
+   "question": "কোন বানানটি শুদ্ধ?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "শুদ্ধ বানান"
+  },
+  {
+   "answer": 1,
+   "explanation": "চল্ ধাতুর সঙ্গে অন্ত প্রত্যয় যোগে চলন্ত।",
+   "id": "set002-b13",
+   "options": [
+    "চল + ন্ত",
+    "চল্ + অন্ত",
+    "চলন্ত + অ",
+    "চল্ + ত"
+   ],
+   "question": "‘চলন্ত’ শব্দের প্রকৃতি-প্রত্যয় কোনটি?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "প্রকৃতি-প্রত্যয়"
+  },
+  {
+   "answer": 2,
+   "explanation": "তিল থেকে তেল উৎপন্ন হয় — উৎস বোঝাতে অপাদানে সপ্তমী।",
+   "id": "set002-b14",
+   "options": [
+    "করণে সপ্তমী",
+    "অধিকরণে সপ্তমী",
+    "অপাদানে সপ্তমী",
+    "কর্মে সপ্তমী"
+   ],
+   "question": "‘তিলে তেল হয়।’ — ‘তিলে’ কোন কারকে কোন বিভক্তি?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "কারক ও বিভক্তি"
+  },
+  {
+   "answer": 3,
+   "explanation": "প্রোষিতভর্তৃকা = যার স্বামী প্রবাসে থাকে।",
+   "id": "set002-b15",
+   "options": [
+    "বিধবা",
+    "সধবা",
+    "কুমারী",
+    "প্রোষিতভর্তৃকা"
+   ],
+   "question": "‘যে নারীর স্বামী বিদেশে থাকে’ — এক কথায় কী?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "এক কথায় প্রকাশ"
+  },
+  {
+   "answer": 0,
+   "explanation": "বাঁশরী প্রেমের, রণ-তূর্য সংগ্রামের প্রতীক — নজরুলের দুই রূপ একসঙ্গে।",
+   "id": "set002-b16",
+   "options": [
+    "প্রেম ও সংগ্রাম",
+    "শোক ও আনন্দ",
+    "ভয় ও সাহস",
+    "ধর্ম ও রাজনীতি"
+   ],
+   "question": "‘মম এক হাতে বাঁকা বাঁশের বাঁশরী, আর হাতে রণ-তূর্য’ — এই পঙ্‌ক্তিতে কবির কোন দুই রূপের সমন্বয় ঘটেছে?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "বিদ্রোহী"
+  },
+  {
+   "answer": 1,
+   "explanation": "বিদ্রোহী (১৯২২) নজরুলের প্রথম কাব্যগ্রন্থ অগ্নিবীণায় সংকলিত।",
+   "id": "set002-b17",
+   "options": [
+    "বিষের বাঁশি",
+    "অগ্নিবীণা",
+    "সাম্যবাদী",
+    "চিত্তনামা"
+   ],
+   "question": "‘বিদ্রোহী’ কবিতাটি নজরুলের কোন কাব্যগ্রন্থে সংকলিত?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "বিদ্রোহী"
+  },
+  {
+   "answer": 2,
+   "explanation": "গল্পটি মৃত্যুঞ্জয়ের বন্ধু ন্যাড়ার মুখে বলা হয়েছে।",
+   "id": "set002-b18",
+   "options": [
+    "মৃত্যুঞ্জয়",
+    "বিলাসী",
+    "ন্যাড়া",
+    "মৃত্যুঞ্জয়ের খুড়া"
+   ],
+   "question": "শরৎচন্দ্রের ‘বিলাসী’ গল্পের কথক কে?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "বিলাসী"
+  },
+  {
+   "answer": 3,
+   "explanation": "সাপুড়ে পেশায় যুক্ত মৃত্যুঞ্জয় সাপ ধরতে গিয়ে সাপের কামড়ে মারা যায়।",
+   "id": "set002-b19",
+   "options": [
+    "জ্বরে ভুগে",
+    "নদীতে ডুবে",
+    "অনাহারে",
+    "সাপের কামড়ে"
+   ],
+   "question": "‘বিলাসী’ গল্পে মৃত্যুঞ্জয়ের মৃত্যুর কারণ কী?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "বিলাসী"
+  },
+  {
+   "answer": 0,
+   "explanation": "রেইনকোটটি মুক্তিযোদ্ধা শ্যালক মিন্টুর; নুরুল হুদা সেটি পরে বের হন।",
+   "id": "set002-b20",
+   "options": [
+    "মিন্টুর",
+    "নুরুল হুদার",
+    "মিলির",
+    "প্রিন্সিপালের"
+   ],
+   "question": "আখতারুজ্জামান ইলিয়াসের ‘রেইনকোট’ গল্পে রেইনকোটটি আসলে কার ছিল?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "রেইনকোট"
+  },
+  {
+   "answer": 1,
+   "explanation": "মোহনলাল সিরাজউদ্দৌলার অনুগত সেনাপতি, পলাশীতে বিশ্বাসঘাতকদের বিপরীতে লড়েন।",
+   "id": "set002-b21",
+   "options": [
+    "ইংরেজ সেনাপতি",
+    "সিরাজের বিশ্বস্ত সেনাপতি",
+    "মীর জাফরের ছেলে",
+    "দিল্লির দূত"
+   ],
+   "question": "সিকান্দার আবু জাফরের ‘সিরাজউদ্দৌলা’ নাটকে মোহনলাল কে?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "সিরাজউদ্দৌলা"
+  },
+  {
+   "answer": 2,
+   "explanation": "সোনার তরী মহাকালের প্রতীক; সে সৃষ্টিকে নেয়, স্রষ্টাকে ফেলে যায়।",
+   "id": "set002-b22",
+   "options": [
+    "নৌকায় জায়গা কম",
+    "কৃষক ধান বিক্রি করতে পারে না",
+    "মহাকাল মানুষকে নয়, তার সৃষ্টি/কর্মফলকে গ্রহণ করে",
+    "নদীতে বন্যা এসেছে"
+   ],
+   "question": "‘ঠাঁই নাই, ঠাঁই নাই—ছোট সে তরী’ — ‘সোনার তরী’ কবিতায় এই রূপকের অর্থ কী?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "সোনার তরী"
+  },
+  {
+   "answer": 3,
+   "explanation": "আহ্লাদির অত্যাচারী স্বামী জগু; মাসি-পিসি তাকে রক্ষা করে।",
+   "id": "set002-b23",
+   "options": [
+    "কৈলাশ",
+    "গোকুল",
+    "রহমান",
+    "জগু"
+   ],
+   "question": "মানিক বন্দ্যোপাধ্যায়ের ‘মাসি-পিসি’ গল্পে আহ্লাদির স্বামীর নাম কী?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "মাসি-পিসি"
+  },
+  {
+   "answer": 0,
+   "explanation": "আঠারো বছর বয়স সুকান্তের বিখ্যাত কাব্যগ্রন্থ ছাড়পত্রে আছে।",
+   "id": "set002-b24",
+   "options": [
+    "ছাড়পত্র",
+    "ঘুম নেই",
+    "পূর্বাভাস",
+    "মিঠেকড়া"
+   ],
+   "question": "সুকান্ত ভট্টাচার্যের ‘আঠারো বছর বয়স’ কবিতাটি কোন কাব্যগ্রন্থে সংকলিত?",
+   "section": "bangla",
+   "sectionLabel": "Bangla",
+   "topic": "আঠারো বছর বয়স"
+  },
+  {
+   "answer": 1,
+   "explanation": "The passage weighs mangrove benefits against the long-term cost of cutting them.",
+   "id": "set002-e01",
+   "options": [
+    "Shrimp ponds are the best use of coastal land",
+    "Mangroves protect coasts and livelihoods, but cutting them causes lasting harm",
+    "Storms are becoming stronger every year",
+    "Fish and crabs live only in mangrove roots"
+   ],
+   "question": "Passage: \"Along the coast, mangrove forests stand where land and sea meet. Their tangled roots slow down incoming water, so villages behind them suffer less when storms push the sea inland. The roots also trap mud, gradually building new land, and shelter young fish and crabs that coastal families later catch. Yet many mangroves are being cut to make shrimp ponds. The ponds earn money for a few years, but once the trees are gone, the coast erodes and the fish nurseries disappear.\" — What is the main idea of the passage?",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Passage"
+  },
+  {
+   "answer": 2,
+   "explanation": "\"Earn money for a few years\" but then erosion and lost nurseries — short gain, long loss.",
+   "id": "set002-e02",
+   "options": [
+    "protect villages from storms",
+    "increase the number of young fish",
+    "give short-term income but long-term loss",
+    "build new land faster than roots"
+   ],
+   "question": "Passage (mangroves, previous question): It can be inferred that shrimp ponds —",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Passage"
+  },
+  {
+   "answer": 3,
+   "explanation": "Shelter here means provide protection/a safe habitat.",
+   "id": "set002-e03",
+   "options": [
+    "hide from fishermen",
+    "feed",
+    "count",
+    "give a safe place to live"
+   ],
+   "question": "Passage (mangroves): The word \"shelter\" in \"shelter young fish and crabs\" is closest in meaning to —",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Passage"
+  },
+  {
+   "answer": 0,
+   "explanation": "Roots slow water, trap mud and shelter fish; pond profit comes from cutting trees.",
+   "id": "set002-e04",
+   "options": [
+    "make shrimp ponds more profitable",
+    "slow down incoming water",
+    "trap mud and build land",
+    "protect young fish"
+   ],
+   "question": "Passage (mangroves): According to the passage, mangrove roots do all of the following EXCEPT —",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Passage"
+  },
+  {
+   "answer": 1,
+   "explanation": "Present perfect continuous → past perfect continuous in indirect speech.",
+   "id": "set002-e05",
+   "options": [
+    "He said that he has been waiting since morning.",
+    "He said that he had been waiting since morning.",
+    "He said that I had been waiting since morning.",
+    "He told that he had been waiting since morning."
+   ],
+   "question": "He said, \"I have been waiting since morning.\" — Indirect speech:",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Narration"
+  },
+  {
+   "answer": 2,
+   "explanation": "Wh-question: asked + wh-word + subject + verb (past perfect), no inversion.",
+   "id": "set002-e06",
+   "options": [
+    "She asked me why did I not call.",
+    "She asked me why I did not called.",
+    "She asked me why I had not called.",
+    "She told me why I had not called."
+   ],
+   "question": "She said to me, \"Why did you not call?\" — Indirect speech:",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Narration"
+  },
+  {
+   "answer": 3,
+   "explanation": "Members acting separately (their opinions) → plural verb are.",
+   "id": "set002-e07",
+   "options": [
+    "is",
+    "was",
+    "has",
+    "are"
+   ],
+   "question": "The committee ___ divided in their opinions.",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Subject-verb agreement"
+  },
+  {
+   "answer": 0,
+   "explanation": "With neither...nor, verb agrees with the nearer subject (students → were).",
+   "id": "set002-e08",
+   "options": [
+    "were",
+    "was",
+    "is",
+    "has been"
+   ],
+   "question": "Neither the teacher nor the students ___ present yesterday.",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Subject-verb agreement"
+  },
+  {
+   "answer": 1,
+   "explanation": "Scarcely...when with inversion: Scarcely had he entered when...",
+   "id": "set002-e09",
+   "options": [
+    "Scarcely he had entered when the phone rang.",
+    "Scarcely had he entered when the phone rang.",
+    "Scarcely had he entered than the phone rang.",
+    "Scarcely he entered when the phone rang."
+   ],
+   "question": "Which sentence is correct?",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Correct sentence"
+  },
+  {
+   "answer": 2,
+   "explanation": "Unreal condition: If I were you (subjunctive were for all persons).",
+   "id": "set002-e10",
+   "options": [
+    "am",
+    "was",
+    "were",
+    "had been"
+   ],
+   "question": "If I ___ you, I would take the chance.",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Right form of verb"
+  },
+  {
+   "answer": 3,
+   "explanation": "Deny is followed by verb-ing: denied taking.",
+   "id": "set002-e11",
+   "options": [
+    "to take",
+    "take",
+    "taken",
+    "taking"
+   ],
+   "question": "He denied ___ the money.",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Right form of verb"
+  },
+  {
+   "answer": 0,
+   "explanation": "Earlier of two past actions → past perfect: had started.",
+   "id": "set002-e12",
+   "options": [
+    "had started",
+    "starts",
+    "has start",
+    "start"
+   ],
+   "question": "By the time we arrived, the film ___.",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Right form of verb"
+  },
+  {
+   "answer": 1,
+   "explanation": "Indifferent to = not caring about.",
+   "id": "set002-e13",
+   "options": [
+    "for",
+    "to",
+    "with",
+    "of"
+   ],
+   "question": "He is indifferent ___ fame and wealth.",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Prepositions"
+  },
+  {
+   "answer": 2,
+   "explanation": "Deprived of = robbed of / denied something.",
+   "id": "set002-e14",
+   "options": [
+    "from",
+    "with",
+    "of",
+    "to"
+   ],
+   "question": "The refugees were deprived ___ basic rights.",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Prepositions"
+  },
+  {
+   "answer": 3,
+   "explanation": "Let the cat out of the bag = reveal a secret, usually unintentionally.",
+   "id": "set002-e15",
+   "options": [
+    "released a pet",
+    "made a mistake in counting",
+    "kept the secret well",
+    "revealed the secret by accident"
+   ],
+   "question": "He let the cat out of the bag by mentioning the surprise party. This means he —",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Idioms"
+  },
+  {
+   "answer": 0,
+   "explanation": "A blessing in disguise = apparent misfortune that turns out beneficial.",
+   "id": "set002-e16",
+   "options": [
+    "a good thing that first seemed bad",
+    "a hidden danger",
+    "a religious ceremony",
+    "an unexpected expense"
+   ],
+   "question": "Losing that job was a blessing in disguise; he found a better one. \"A blessing in disguise\" means —",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Idioms"
+  },
+  {
+   "answer": 1,
+   "explanation": "Mitigate = make less severe; lessen.",
+   "id": "set002-e17",
+   "options": [
+    "increase",
+    "lessen",
+    "ignore",
+    "measure"
+   ],
+   "question": "The synonym of 'mitigate' is —",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Synonyms"
+  },
+  {
+   "answer": 2,
+   "explanation": "Obsolete = no longer used; opposite is current/in use.",
+   "id": "set002-e18",
+   "options": [
+    "outdated",
+    "rare",
+    "current",
+    "complex"
+   ],
+   "question": "The antonym of 'obsolete' is —",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Antonyms"
+  },
+  {
+   "answer": 3,
+   "explanation": "Inconclusive = not leading to a firm conclusion.",
+   "id": "set002-e19",
+   "options": [
+    "false",
+    "secret",
+    "very strong",
+    "not decisive"
+   ],
+   "question": "\"The evidence was inconclusive, so the judge asked for more proof.\" Inconclusive means —",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Vocabulary in context"
+  },
+  {
+   "answer": 0,
+   "explanation": "Would rather + bare infinitive: would rather die than beg.",
+   "id": "set002-e20",
+   "options": [
+    "die",
+    "to die",
+    "dying",
+    "died"
+   ],
+   "question": "He would rather ___ than beg.",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Special structures"
+  },
+  {
+   "answer": 1,
+   "explanation": "It is high time + past simple: we changed.",
+   "id": "set002-e21",
+   "options": [
+    "change",
+    "changed",
+    "will change",
+    "changing"
+   ],
+   "question": "It is high time we ___ the rule.",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Special structures"
+  },
+  {
+   "answer": 2,
+   "explanation": "Who → By whom + auxiliary + subject + past participle.",
+   "id": "set002-e22",
+   "options": [
+    "By whom this letter was written?",
+    "By whom was wrote this letter?",
+    "By whom was this letter written?",
+    "Whom was this letter written?"
+   ],
+   "question": "\"Who wrote this letter?\" — Passive voice:",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Voice"
+  },
+  {
+   "answer": 3,
+   "explanation": "Accommodation: double c, double m.",
+   "id": "set002-e23",
+   "options": [
+    "accomodation",
+    "acommodation",
+    "accomodasion",
+    "accommodation"
+   ],
+   "question": "Which of the following is spelt correctly?",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Correct spelling"
+  },
+  {
+   "answer": 0,
+   "explanation": "Walking... is a present-participle phrase modifying 'he'.",
+   "id": "set002-e24",
+   "options": [
+    "a participial phrase",
+    "a noun clause",
+    "an adverbial clause",
+    "a prepositional phrase"
+   ],
+   "question": "In \"Walking along the river, he saw a boat,\" the underlined part 'Walking along the river' is —",
+   "section": "english",
+   "sectionLabel": "English",
+   "topic": "Phrase and clause"
+  },
+  {
+   "answer": 1,
+   "explanation": "জিয়াউর রহমান ১ নম্বর সেক্টরের কমান্ডার ছিলেন; পরে তাঁর নেতৃত্বে Z Force গঠিত হয়।",
+   "id": "set002-g01",
+   "options": [
+    "২ নম্বর",
+    "১ নম্বর",
+    "৩ নম্বর",
+    "১১ নম্বর"
+   ],
+   "question": "১৯৭১ সালে মেজর জিয়াউর রহমান প্রথমে কোন সেক্টরের কমান্ডার ছিলেন?",
+   "section": "gk",
+   "sectionLabel": "GK",
+   "topic": "মুক্তিযুদ্ধ"
+  },
+  {
+   "answer": 2,
+   "explanation": "১৫ আগস্ট ১৯৭১ রাতে নৌ কমান্ডোরা চট্টগ্রামসহ বিভিন্ন বন্দরে জাহাজে হামলা চালায়।",
+   "id": "set002-g02",
+   "options": [
+    "২৬ মার্চ ১৯৭১",
+    "১৪ ডিসেম্বর ১৯৭১",
+    "১৫ আগস্ট ১৯৭১",
+    "১৬ ডিসেম্বর ১৯৭১"
+   ],
+   "question": "নৌ কমান্ডোদের বিখ্যাত ‘অপারেশন জ্যাকপট’ কোন তারিখে পরিচালিত হয়?",
+   "section": "gk",
+   "sectionLabel": "GK",
+   "topic": "মুক্তিযুদ্ধ"
+  },
+  {
+   "answer": 3,
+   "explanation": "ছাত্রসভা হয় ঢাকা বিশ্ববিদ্যালয়ের আমতলায়; সেখান থেকেই মিছিল বের হয়।",
+   "id": "set002-g03",
+   "options": [
+    "শহিদ মিনার এলাকায়",
+    "রমনা ময়দানে",
+    "কার্জন হলে",
+    "ঢাকা বিশ্ববিদ্যালয়ের আমতলায়"
+   ],
+   "question": "১৯৫২ সালের ২১ ফেব্রুয়ারি ছাত্ররা কোথায় জড়ো হয়ে ১৪৪ ধারা ভাঙার সিদ্ধান্ত নেয়?",
+   "section": "gk",
+   "sectionLabel": "GK",
+   "topic": "ভাষা আন্দোলন"
+  },
+  {
+   "answer": 0,
+   "explanation": "অনুচ্ছেদ ৩৯: চিন্তা ও বিবেকের স্বাধীনতা এবং বাক্‌স্বাধীনতা। (৩৭ সমাবেশ, ৩৮ সংগঠন, ৪০ পেশা)",
+   "id": "set002-g04",
+   "options": [
+    "৩৯ নম্বর",
+    "৩৭ নম্বর",
+    "৩৮ নম্বর",
+    "৪০ নম্বর"
+   ],
+   "question": "বাংলাদেশের সংবিধানের কোন অনুচ্ছেদে চিন্তা, বিবেক ও বাক্‌স্বাধীনতার কথা বলা হয়েছে?",
+   "section": "gk",
+   "sectionLabel": "GK",
+   "topic": "সংবিধান"
+  },
+  {
+   "answer": 1,
+   "explanation": "অনুচ্ছেদ ৫২-তে রাষ্ট্রপতির অভিশংসনের বিধান আছে।",
+   "id": "set002-g05",
+   "options": [
+    "৫০ নম্বর",
+    "৫২ নম্বর",
+    "৫১ নম্বর",
+    "৫৩ নম্বর"
+   ],
+   "question": "রাষ্ট্রপতির অভিশংসন (impeachment) সংবিধানের কোন অনুচ্ছেদে বর্ণিত?",
+   "section": "gk",
+   "sectionLabel": "GK",
+   "topic": "সংবিধান"
+  },
+  {
+   "answer": 2,
+   "explanation": "হাকালুকি হাওর (মৌলভীবাজার–সিলেট) দেশের সবচেয়ে বড় হাওর; টাঙ্গুয়ার সুনামগঞ্জে।",
+   "id": "set002-g06",
+   "options": [
+    "টাঙ্গুয়ার হাওর",
+    "চলন বিল",
+    "হাকালুকি হাওর",
+    "ডাকাতিয়া বিল"
+   ],
+   "question": "বাংলাদেশের সবচেয়ে বড় হাওর কোনটি?",
+   "section": "gk",
+   "sectionLabel": "GK",
+   "topic": "বাংলাদেশের ভূগোল"
+  },
+  {
+   "answer": 3,
+   "explanation": "সেন্টমার্টিন কক্সবাজার জেলার টেকনাফ উপজেলার একটি ইউনিয়ন।",
+   "id": "set002-g07",
+   "options": [
+    "বান্দরবান",
+    "চট্টগ্রাম",
+    "নোয়াখালী",
+    "কক্সবাজার"
+   ],
+   "question": "সেন্টমার্টিন দ্বীপ কোন জেলার অন্তর্গত?",
+   "section": "gk",
+   "sectionLabel": "GK",
+   "topic": "বাংলাদেশের ভূগোল"
+  },
+  {
+   "answer": 0,
+   "explanation": "জেনেভায় WHO ও ILO দুটোরই সদর দপ্তর; রোমে FAO, প্যারিসে UNESCO, ভিয়েনায় IAEA।",
+   "id": "set002-g08",
+   "options": [
+    "জেনেভা",
+    "ভিয়েনা",
+    "রোম",
+    "প্যারিস"
+   ],
+   "question": "WHO ও ILO — দুটি সংস্থারই সদর দপ্তর কোন শহরে?",
+   "section": "gk",
+   "sectionLabel": "GK",
+   "topic": "আন্তর্জাতিক সংস্থা"
+  },
+  {
+   "answer": 1,
+   "explanation": "UNESCO-এর সদর দপ্তর ফ্রান্সের রাজধানী প্যারিসে।",
+   "id": "set002-g09",
+   "options": [
+    "জেনেভা",
+    "প্যারিস",
+    "রোম",
+    "নিউইয়র্ক"
+   ],
+   "question": "UNESCO-এর সদর দপ্তর কোথায়?",
+   "section": "gk",
+   "sectionLabel": "GK",
+   "topic": "আন্তর্জাতিক সংস্থা"
+  },
+  {
+   "answer": 2,
+   "explanation": "FAO-এর সদর দপ্তর ইতালির রোমে; ওয়াশিংটনে বিশ্বব্যাংক ও IMF।",
+   "id": "set002-g10",
+   "options": [
+    "জেনেভা",
+    "ভিয়েনা",
+    "রোম",
+    "ওয়াশিংটন"
+   ],
+   "question": "FAO (খাদ্য ও কৃষি সংস্থা)-এর সদর দপ্তর কোথায়?",
+   "section": "gk",
+   "sectionLabel": "GK",
+   "topic": "আন্তর্জাতিক সংস্থা"
+  },
+  {
+   "answer": 3,
+   "explanation": "মালদ্বীপের মুদ্রা রুফিয়া; শ্রীলঙ্কা, নেপাল ও ভুটানের মুদ্রা রুপি/গুলট্রাম।",
+   "id": "set002-g11",
+   "options": [
+    "শ্রীলঙ্কা",
+    "নেপাল",
+    "ভুটান",
+    "মালদ্বীপ"
+   ],
+   "question": "‘রুফিয়া’ কোন দেশের মুদ্রা?",
+   "section": "gk",
+   "sectionLabel": "GK",
+   "topic": "বিশ্ব ভূগোল/মুদ্রা"
+  },
+  {
+   "answer": 0,
+   "explanation": "মালাক্কা প্রণালী মালয় উপদ্বীপ (মালয়েশিয়া) ও ইন্দোনেশিয়ার সুমাত্রা দ্বীপের মাঝে।",
+   "id": "set002-g12",
+   "options": [
+    "মালয় উপদ্বীপ ও সুমাত্রা",
+    "ভারত ও শ্রীলঙ্কা",
+    "স্পেন ও মরক্কো",
+    "তুরস্ক ও গ্রিস"
+   ],
+   "question": "মালাক্কা প্রণালী কোন দুটি ভূখণ্ডের মাঝখানে অবস্থিত?",
+   "section": "gk",
+   "sectionLabel": "GK",
+   "topic": "বিশ্ব ভূগোল"
+  },
+  {
+   "answer": 1,
+   "explanation": "অগ্ন্যাশয়ের আইলেটস অব ল্যাঙ্গারহ্যানসের বিটা কোষ থেকে ইনসুলিন নিঃসৃত হয়।",
+   "id": "set002-g13",
+   "options": [
+    "যকৃৎ",
+    "অগ্ন্যাশয়",
+    "প্লীহা",
+    "থাইরয়েড গ্রন্থি"
+   ],
+   "question": "মানবদেহে ইনসুলিন হরমোন কোথা থেকে নিঃসৃত হয়?",
+   "section": "gk",
+   "sectionLabel": "GK",
+   "topic": "বিজ্ঞান"
+  },
+  {
+   "answer": 2,
+   "explanation": "৪°C তাপমাত্রায় পানির ঘনত্ব সবচেয়ে বেশি — এ কারণেই বরফ পানিতে ভাসে।",
+   "id": "set002-g14",
+   "options": [
+    "০°C",
+    "১০০°C",
+    "৪°C",
+    "−৪°C"
+   ],
+   "question": "কোন তাপমাত্রায় পানির ঘনত্ব সর্বোচ্চ হয়?",
+   "section": "gk",
+   "sectionLabel": "GK",
+   "topic": "বিজ্ঞান"
+  },
+  {
+   "answer": 3,
+   "explanation": "১৯৮৯ সালে CERN-এ টিম বার্নার্স-লি ওয়েব উদ্ভাবন করেন।",
+   "id": "set002-g15",
+   "options": [
+    "বিল গেটস",
+    "স্টিভ জবস",
+    "মার্ক জাকারবার্গ",
+    "টিম বার্নার্স-লি"
+   ],
+   "question": "ওয়ার্ল্ড ওয়াইড ওয়েব (WWW)-এর উদ্ভাবক কে?",
+   "section": "gk",
+   "sectionLabel": "GK",
+   "topic": "ICT"
+  },
+  {
+   "answer": 0,
+   "explanation": "পাল রাজা ধর্মপালের আমলে (৮ম–৯ম শতক) পাহাড়পুর বিহার নির্মিত; দেবপাল তাঁর পুত্র।",
+   "id": "set002-g16",
+   "options": [
+    "ধর্মপাল",
+    "শশাঙ্ক",
+    "দেবপাল",
+    "বল্লাল সেন"
+   ],
+   "question": "পাহাড়পুর বৌদ্ধ বিহার কোন রাজার আমলে নির্মিত?",
+   "section": "gk",
+   "sectionLabel": "GK",
+   "topic": "প্রাচীন বাংলা"
+  },
+  {
+   "answer": 1,
+   "explanation": "জিয়াউর রহমানের উদ্যোগে ৮ ডিসেম্বর ১৯৮৫ ঢাকায় সার্ক প্রতিষ্ঠিত হয়; সচিবালয় কাঠমান্ডুতে।",
+   "id": "set002-g17",
+   "options": [
+    "৮ ডিসেম্বর ১৯৮৫, কাঠমান্ডু",
+    "৮ ডিসেম্বর ১৯৮৫, ঢাকা",
+    "১৬ ডিসেম্বর ১৯৮৫, ঢাকা",
+    "৮ ডিসেম্বর ১৯৮৬, ঢাকা"
+   ],
+   "question": "সার্ক (SAARC) কবে ও কোথায় প্রতিষ্ঠিত হয়?",
+   "section": "gk",
+   "sectionLabel": "GK",
+   "topic": "আন্তর্জাতিক সংস্থা/ইতিহাস"
+  },
+  {
+   "answer": 2,
+   "explanation": "ক্রিকেট পিচ ২২ গজ (২০.১২ মিটার) লম্বা।",
+   "id": "set002-g18",
+   "options": [
+    "২০ গজ",
+    "২৪ গজ",
+    "২২ গজ",
+    "২৫ গজ"
+   ],
+   "question": "ক্রিকেট পিচের দৈর্ঘ্য কত?",
+   "section": "gk",
+   "sectionLabel": "GK",
+   "topic": "খেলাধুলা"
+  },
+  {
+   "answer": 3,
+   "explanation": "পার্থক্য 4, 6, 8, 10 — পরের পার্থক্য 12, তাই 30 + 12 = 42।",
+   "id": "set002-g19",
+   "options": [
+    "36",
+    "40",
+    "44",
+    "42"
+   ],
+   "question": "ধারাটির পরের সংখ্যা কোনটি? 2, 6, 12, 20, 30, ?",
+   "section": "gk",
+   "sectionLabel": "GK",
+   "topic": "গণিত/সিরিজ"
+  }
+ ],
+ "secondsPerQuestion": 45,
+ "title": "Set 002"
+}

@@ -1,1 +1,1 @@
-{"examDate":"2027-02-20T11:00:00+06:00","plannedSets":60,"sets":[{"file":"data/set-001.json","id":"set-001","number":1,"questionCount":60,"status":"available","title":"Set 001"}],"targetQuestions":4000}
+{"examDate": "2027-02-20T11:00:00+06:00", "plannedSets": 60, "sets": [{"file": "data/set-001.json", "id": "set-001", "number": 1, "questionCount": 60, "status": "available", "title": "Set 001"}, {"id": "set-002", "number": 2, "title": "Set 002", "file": "data/set-002.json", "questionCount": 67, "status": "available"}], "targetQuestions": 4000}
