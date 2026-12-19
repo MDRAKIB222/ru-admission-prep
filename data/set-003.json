@@ -1,0 +1,1014 @@
+{
+  "id": "set-003",
+  "number": 3,
+  "title": "Set 003",
+  "dateAdded": "2026-12-19",
+  "secondsPerQuestion": 45,
+  "questions": [
+    {
+      "id": "set003-b01",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘কুহক’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "মায়া বা ছলনা",
+        "কুয়াশা",
+        "কোকিলের ডাক",
+        "অন্ধকার গুহা"
+      ],
+      "answer": 0,
+      "explanation": "কুহক মানে মায়া, ছলনা বা ভেলকি।"
+    },
+    {
+      "id": "set003-b02",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘অন্তরীপ’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "দ্বীপের মাঝখান",
+        "স্থলভাগের যে অংশ সমুদ্রে এগিয়ে গেছে",
+        "নদীর মোহনা",
+        "পাহাড়ের চূড়া"
+      ],
+      "answer": 1,
+      "explanation": "অন্তরীপ (cape) হলো সমুদ্রে প্রসারিত স্থলভাগ।"
+    },
+    {
+      "id": "set003-b03",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমার্থক শব্দ",
+      "question": "‘অগ্নি’ শব্দের সমার্থক শব্দ কোনটি?",
+      "options": [
+        "প্রভাকর",
+        "সুধাকর",
+        "পাবক",
+        "দিবাকর"
+      ],
+      "answer": 2,
+      "explanation": "পাবক অগ্নির সমার্থক; প্রভাকর/দিবাকর সূর্য, সুধাকর চাঁদ।"
+    },
+    {
+      "id": "set003-b04",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিপরীত শব্দ",
+      "question": "‘কৃতজ্ঞ’ শব্দের বিপরীত শব্দ কোনটি?",
+      "options": [
+        "কৃতকর্ম",
+        "কৃতদার",
+        "কৃতার্থ",
+        "কৃতঘ্ন"
+      ],
+      "answer": 3,
+      "explanation": "কৃতজ্ঞের বিপরীত কৃতঘ্ন — উপকার অস্বীকারকারী।"
+    },
+    {
+      "id": "set003-b05",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘ত্রিভুজ’ কোন সমাসের উদাহরণ?",
+      "options": [
+        "দ্বিগু",
+        "তৎপুরুষ",
+        "কর্মধারয়",
+        "বহুব্রীহি"
+      ],
+      "answer": 0,
+      "explanation": "সংখ্যাবাচক শব্দ আগে ও সমাহার বোঝালে দ্বিগু সমাস হয়।"
+    },
+    {
+      "id": "set003-b06",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘দশানন’ কোন সমাস?",
+      "options": [
+        "দ্বিগু",
+        "বহুব্রীহি",
+        "কর্মধারয়",
+        "অব্যয়ীভাব"
+      ],
+      "answer": 1,
+      "explanation": "দশ আনন যার — অন্য পদের অর্থ প্রধান, তাই বহুব্রীহি।"
+    },
+    {
+      "id": "set003-b07",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘পরীক্ষা’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+      "options": [
+        "পর + ঈক্ষা",
+        "পরী + ক্ষা",
+        "পরি + ঈক্ষা",
+        "পরা + ইক্ষা"
+      ],
+      "answer": 2,
+      "explanation": "পরি + ঈক্ষা = পরীক্ষা (ই + ঈ = ঈ)।"
+    },
+    {
+      "id": "set003-b08",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘নিশ্চয়’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+      "options": [
+        "নিস + চয়",
+        "নিশ + চয়",
+        "নি + শ্চয়",
+        "নিঃ + চয়"
+      ],
+      "answer": 3,
+      "explanation": "নিঃ + চয় = নিশ্চয়; বিসর্গের পর চ থাকলে শ হয়।"
+    },
+    {
+      "id": "set003-b09",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘তালকানা’ বাগধারাটির অর্থ কী?",
+      "options": [
+        "কাণ্ডজ্ঞানহীন",
+        "তালগাছে ওঠা লোক",
+        "একচোখা",
+        "খুব লম্বা"
+      ],
+      "answer": 0,
+      "explanation": "তালকানা মানে কাণ্ডজ্ঞানহীন বা বুদ্ধিহীন।"
+    },
+    {
+      "id": "set003-b10",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘অরণ্যে রোদন’ বাগধারাটির অর্থ কী?",
+      "options": [
+        "বনে কান্না",
+        "নিষ্ফল আবেদন",
+        "গোপন দুঃখ",
+        "প্রকৃতিপ্রেম"
+      ],
+      "answer": 1,
+      "explanation": "অরণ্যে রোদন মানে যেখানে শোনার কেউ নেই সেখানে নিষ্ফল আবেদন।"
+    },
+    {
+      "id": "set003-b11",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "কোন বানানটি শুদ্ধ?",
+      "options": [
+        "মুমূরশু",
+        "মুমুর্ষু",
+        "মুমূর্ষু",
+        "মূমুর্ষু"
+      ],
+      "answer": 2,
+      "explanation": "শুদ্ধ বানান মুমূর্ষু (মৃত্যুপ্রায়)।"
+    },
+    {
+      "id": "set003-b12",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "কোন বানানটি শুদ্ধ?",
+      "options": [
+        "দারীদ্র্য",
+        "দরিদ্রতা",
+        "দারিদ্রতা",
+        "দারিদ্র্য"
+      ],
+      "answer": 3,
+      "explanation": "শুদ্ধ রূপ দারিদ্র্য; ‘দারিদ্রতা’ ভুল প্রয়োগ।"
+    },
+    {
+      "id": "set003-b13",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "প্রকৃতি-প্রত্যয়",
+      "question": "‘গমন’ শব্দের প্রকৃতি-প্রত্যয় কোনটি?",
+      "options": [
+        "গম্ + অন",
+        "গমন + অ",
+        "গম + ন",
+        "গা + মন"
+      ],
+      "answer": 0,
+      "explanation": "√গম্ ধাতুর সঙ্গে অন প্রত্যয় যোগে গমন।"
+    },
+    {
+      "id": "set003-b14",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "কারক ও বিভক্তি",
+      "question": "‘শিক্ষক ছাত্রকে বইটি দিলেন।’ — ‘ছাত্রকে’ কোন কারক?",
+      "options": [
+        "কর্ম কারক",
+        "সম্প্রদান কারক",
+        "করণ কারক",
+        "অধিকরণ কারক"
+      ],
+      "answer": 1,
+      "explanation": "দান করার পাত্র বোঝালে সম্প্রদান কারক হয়।"
+    },
+    {
+      "id": "set003-b15",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "এক কথায় প্রকাশ",
+      "question": "‘যে ভূমিতে ফসল জন্মে না’ — এক কথায় কী?",
+      "options": [
+        "অনাবাদি",
+        "পতিত",
+        "ঊষর",
+        "বন্ধ্যা"
+      ],
+      "answer": 2,
+      "explanation": "ফসল জন্মে না এমন ভূমি ঊষর।"
+    },
+    {
+      "id": "set003-b16",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "উপসর্গ",
+      "question": "‘পরাজয়’ শব্দে ‘পরা’ উপসর্গটি কোন অর্থে ব্যবহৃত হয়েছে?",
+      "options": [
+        "সম্যক",
+        "অভাব",
+        "আতিশয্য",
+        "বিপরীত"
+      ],
+      "answer": 3,
+      "explanation": "পরাজয়ে পরা উপসর্গ বিপরীত অর্থ দিয়েছে (জয়ের বিপরীত)।"
+    },
+    {
+      "id": "set003-b17",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "ফেব্রুয়ারি ১৯৬৯",
+      "question": "শামসুর রাহমানের ‘ফেব্রুয়ারি ১৯৬৯’ কবিতায় কৃষ্ণচূড়ার লাল রং মূলত কিসের প্রতীক?",
+      "options": [
+        "শহিদের রক্ত ও প্রতিবাদ",
+        "প্রেম",
+        "সূর্যোদয়",
+        "বসন্তের আনন্দ"
+      ],
+      "answer": 0,
+      "explanation": "কৃষ্ণচূড়ার রং কবিতায় শহিদের রক্ত ও প্রতিবাদের প্রতীক।"
+    },
+    {
+      "id": "set003-b18",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "তাহারেই পড়ে মনে",
+      "question": "সুফিয়া কামালের ‘তাহারেই পড়ে মনে’ কবিতায় কবির মূল অনুভূতি কোনটি?",
+      "options": [
+        "বসন্তের উচ্ছ্বাস",
+        "প্রিয়জন হারানোর বিষণ্ণ স্মৃতি",
+        "প্রকৃতির রূপবর্ণনা",
+        "দেশপ্রেম"
+      ],
+      "answer": 1,
+      "explanation": "বসন্ত এলেও কবির মন প্রিয় হারানোর বেদনায় বিষণ্ণ।"
+    },
+    {
+      "id": "set003-b19",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "অর্ধাঙ্গী",
+      "question": "রোকেয়া সাখাওয়াত হোসেনের ‘অর্ধাঙ্গী’ প্রবন্ধের মূল বক্তব্য কোনটি?",
+      "options": [
+        "সংসারে পুরুষই প্রধান",
+        "নারী পুরুষের অর্ধেক, তাই কম অধিকার পাবে",
+        "নারী-পুরুষ সমান মর্যাদা ও অধিকারের অধিকারী",
+        "নারীর শিক্ষা অপ্রয়োজনীয়"
+      ],
+      "answer": 2,
+      "explanation": "রোকেয়া নারীকে পুরুষের সমান অধিকার ও মর্যাদা দাবি করেছেন।"
+    },
+    {
+      "id": "set003-b20",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "প্রতিদান",
+      "question": "জসীমউদ্দীনের ‘প্রতিদান’ কবিতায় কবি কাঁটা পেয়ে কী দিতে চান?",
+      "options": [
+        "অভিশাপ",
+        "নীরবতা",
+        "কাঁটাই ফিরিয়ে দিতে",
+        "ফুল"
+      ],
+      "answer": 3,
+      "explanation": "আঘাতের বদলে ভালোবাসা — কাঁটা পেয়ে ফুল দেওয়াই কবিতার ভাব।"
+    },
+    {
+      "id": "set003-b21",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "লালসালু",
+      "question": "‘লালসালু’ উপন্যাসে আক্কাস গ্রামে কী প্রতিষ্ঠা করতে চেয়েছিল?",
+      "options": [
+        "স্কুল",
+        "হাট",
+        "মসজিদ",
+        "মাদ্রাসা"
+      ],
+      "answer": 0,
+      "explanation": "আক্কাস স্কুল করতে চায়; মজিদ নিজের প্রভাব হারানোর ভয়ে বাধা দেয়।"
+    },
+    {
+      "id": "set003-b22",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "নেকলেস",
+      "question": "মোপাসাঁর ‘নেকলেস’ গল্পের শেষের বিস্ময় কোনটি?",
+      "options": [
+        "হারটি চুরি হয়েছিল",
+        "আসল হারটি ছিল নকল ও কম দামি",
+        "মাতিলদা ধনী হয়ে যায়",
+        "বান্ধবী হারটি ফেরত দেয়"
+      ],
+      "answer": 1,
+      "explanation": "যে হারের জন্য দশ বছর ঋণ শোধ, সেটি ছিল নকল।"
+    },
+    {
+      "id": "set003-b23",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্যে খেলা",
+      "question": "প্রমথ চৌধুরীর ‘সাহিত্যে খেলা’ প্রবন্ধ অনুযায়ী সাহিত্যের প্রধান উদ্দেশ্য কোনটি?",
+      "options": [
+        "ধর্ম প্রচার",
+        "উপদেশ দেওয়া",
+        "আনন্দ সৃষ্টি",
+        "ইতিহাস লেখা"
+      ],
+      "answer": 2,
+      "explanation": "প্রমথ চৌধুরীর মতে সাহিত্য খেলার মতো আনন্দের জন্য, উপদেশের জন্য নয়।"
+    },
+    {
+      "id": "set003-b24",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিভীষণের প্রতি মেঘনাদ",
+      "question": "‘বিভীষণের প্রতি মেঘনাদ’ কবিতাংশে মেঘনাদ বিভীষণকে তিরস্কারের মূল কারণ কোনটি?",
+      "options": [
+        "বিভীষণ লঙ্কা ছেড়েছেন",
+        "বিভীষণ রামকে পূজা করেন",
+        "বিভীষণ যুদ্ধে হেরেছেন",
+        "বিভীষণ নিজের বংশের বিরুদ্ধে শত্রুপক্ষে যোগ দিয়েছেন"
+      ],
+      "answer": 3,
+      "explanation": "মেঘনাদের অভিযোগ — রাক্ষসবংশে জন্মে বিভীষণ শত্রুপক্ষের সহায়।"
+    },
+    {
+      "id": "set003-e01",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: \"A public library is one of the few places where a person can sit for hours without being asked to buy anything. Students use its tables to prepare for examinations, while older readers come for newspapers and quiet company. Because its books are shared, a single copy may pass through hundreds of hands, carrying the same story to strangers who will never meet.\" The writer presents the library mainly as —",
+      "options": [
+        "a shared public space open to all",
+        "a school for children",
+        "a storehouse of old books",
+        "a place of commerce"
+      ],
+      "answer": 0,
+      "explanation": "The passage stresses free, shared access for everyone."
+    },
+    {
+      "id": "set003-e02",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (library): It can be inferred that the writer values the library because it —",
+      "options": [
+        "sells books cheaply",
+        "connects people who never meet through shared books",
+        "is always silent",
+        "employs many people"
+      ],
+      "answer": 1,
+      "explanation": "One copy passing through hundreds of hands connects strangers."
+    },
+    {
+      "id": "set003-e03",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (library): The word \"shared\" in \"its books are shared\" is closest in meaning to —",
+      "options": [
+        "sold",
+        "divided into pieces",
+        "used in common",
+        "hidden"
+      ],
+      "answer": 2,
+      "explanation": "Shared here means used in common by many people."
+    },
+    {
+      "id": "set003-e04",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (library): According to the passage, people come to the library to do all of the following EXCEPT —",
+      "options": [
+        "enjoy quiet company",
+        "prepare for examinations",
+        "read newspapers",
+        "buy books"
+      ],
+      "answer": 3,
+      "explanation": "Buying is the one thing the passage says is not required."
+    },
+    {
+      "id": "set003-e05",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "He said, \"I will submit the form tomorrow.\" — Indirect speech:",
+      "options": [
+        "He said that he would submit the form the next day.",
+        "He said that he will submit the form tomorrow.",
+        "He said that I would submit the form the next day.",
+        "He told that he would submit the form tomorrow."
+      ],
+      "answer": 0,
+      "explanation": "Will becomes would and tomorrow becomes the next day."
+    },
+    {
+      "id": "set003-e06",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "The teacher said to us, \"Do not make a noise.\" — Indirect speech:",
+      "options": [
+        "The teacher told us to not make a noise.",
+        "The teacher forbade us to make a noise.",
+        "The teacher said us not to make a noise.",
+        "The teacher forbade us from make a noise."
+      ],
+      "answer": 1,
+      "explanation": "A negative command can be reported with forbade + object + to-infinitive."
+    },
+    {
+      "id": "set003-e07",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "The quality of the mangoes ___ not good this year.",
+      "options": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "answer": 2,
+      "explanation": "The subject is quality (singular), not mangoes."
+    },
+    {
+      "id": "set003-e08",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "A number of students ___ absent today.",
+      "options": [
+        "has been",
+        "is",
+        "was",
+        "are"
+      ],
+      "answer": 3,
+      "explanation": "'A number of' + plural noun takes a plural verb; 'the number of' takes singular."
+    },
+    {
+      "id": "set003-e09",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "No sooner had he reached the station ___ the train left.",
+      "options": [
+        "than",
+        "then",
+        "that",
+        "when"
+      ],
+      "answer": 0,
+      "explanation": "No sooner is paired with than."
+    },
+    {
+      "id": "set003-e10",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "He talks as if he ___ everything.",
+      "options": [
+        "knows",
+        "knew",
+        "has known",
+        "know"
+      ],
+      "answer": 1,
+      "explanation": "As if takes past tense for an unreal supposition."
+    },
+    {
+      "id": "set003-e11",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "I wish I ___ a bird.",
+      "options": [
+        "am",
+        "was",
+        "were",
+        "have been"
+      ],
+      "answer": 2,
+      "explanation": "Wish for an unreal present uses were for all persons."
+    },
+    {
+      "id": "set003-e12",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "He was charged ___ theft.",
+      "options": [
+        "of",
+        "against",
+        "for",
+        "with"
+      ],
+      "answer": 3,
+      "explanation": "Charged with an offence; accused of is the parallel form."
+    },
+    {
+      "id": "set003-e13",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "She is senior ___ me in service.",
+      "options": [
+        "to",
+        "over",
+        "than",
+        "from"
+      ],
+      "answer": 0,
+      "explanation": "Latin comparatives like senior take to, not than."
+    },
+    {
+      "id": "set003-e14",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms",
+      "question": "He passed the examination by the skin of his teeth. This means he —",
+      "options": [
+        "passed easily",
+        "barely passed",
+        "failed narrowly",
+        "cheated"
+      ],
+      "answer": 1,
+      "explanation": "By the skin of one's teeth means only just barely."
+    },
+    {
+      "id": "set003-e15",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms",
+      "question": "Do not beat about the bush; tell me the truth. 'Beat about the bush' means —",
+      "options": [
+        "tell a lie",
+        "waste money",
+        "speak indirectly",
+        "speak loudly"
+      ],
+      "answer": 2,
+      "explanation": "To beat about the bush is to avoid saying what one means."
+    },
+    {
+      "id": "set003-e16",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Synonyms",
+      "question": "The synonym of 'obstacle' is —",
+      "options": [
+        "path",
+        "result",
+        "advantage",
+        "barrier"
+      ],
+      "answer": 3,
+      "explanation": "An obstacle is a barrier that blocks progress."
+    },
+    {
+      "id": "set003-e17",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Antonyms",
+      "question": "The antonym of 'scarce' is —",
+      "options": [
+        "plentiful",
+        "costly",
+        "hidden",
+        "rare"
+      ],
+      "answer": 0,
+      "explanation": "Scarce means in short supply; plentiful is its opposite."
+    },
+    {
+      "id": "set003-e18",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Voice",
+      "question": "\"Let the door be shut.\" — Active voice:",
+      "options": [
+        "Someone shut the door.",
+        "Shut the door.",
+        "Let us shut the door.",
+        "The door is shut."
+      ],
+      "answer": 1,
+      "explanation": "Let + object + be + past participle becomes the imperative in active voice."
+    },
+    {
+      "id": "set003-e19",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct spelling",
+      "question": "Which spelling is correct?",
+      "options": [
+        "occassoin",
+        "occassion",
+        "occasion",
+        "ocassion"
+      ],
+      "answer": 2,
+      "explanation": "Occasion has double c and single s."
+    },
+    {
+      "id": "set003-e20",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "Had I known earlier, I ___ you.",
+      "options": [
+        "helped",
+        "will help",
+        "would help",
+        "would have helped"
+      ],
+      "answer": 3,
+      "explanation": "An unreal past condition takes would have + past participle."
+    },
+    {
+      "id": "set003-e21",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "Unless you work hard, you ___ fail.",
+      "options": [
+        "will",
+        "would",
+        "shall not",
+        "did"
+      ],
+      "answer": 0,
+      "explanation": "Unless already means if not, so the result clause stays affirmative."
+    },
+    {
+      "id": "set003-e22",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct sentence",
+      "question": "Which sentence is correct?",
+      "options": [
+        "He is more smarter than his brother.",
+        "He is smarter than his brother.",
+        "He is most smarter than his brother.",
+        "He is smarter then his brother."
+      ],
+      "answer": 1,
+      "explanation": "Short adjectives take -er; more smarter is a double comparative."
+    },
+    {
+      "id": "set003-e23",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "One-word substitution",
+      "question": "A person who can speak many languages is called a —",
+      "options": [
+        "translator",
+        "linguist",
+        "polyglot",
+        "orator"
+      ],
+      "answer": 2,
+      "explanation": "A polyglot speaks several languages."
+    },
+    {
+      "id": "set003-e24",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Tag question",
+      "question": "Let us go for a walk, ___?",
+      "options": [
+        "will we",
+        "do we",
+        "aren't we",
+        "shall we"
+      ],
+      "answer": 3,
+      "explanation": "Let us takes the tag shall we."
+    },
+    {
+      "id": "set003-g01",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "১৯৭১ সালের ২ মার্চ ঢাকা বিশ্ববিদ্যালয়ে প্রথম বাংলাদেশের পতাকা উত্তোলন করেন কে?",
+      "options": [
+        "আ স ম আবদুর রব",
+        "তাজউদ্দীন আহমদ",
+        "শাহজাহান সিরাজ",
+        "নূরে আলম সিদ্দিকী"
+      ],
+      "answer": 0,
+      "explanation": "২ মার্চ ১৯৭১ আ স ম আবদুর রব ঢাবিতে প্রথম পতাকা তোলেন।"
+    },
+    {
+      "id": "set003-g02",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "আন্তর্জাতিক সংস্থা/ইতিহাস",
+      "question": "সার্ক (SAARC) গঠনের উদ্যোগের সঙ্গে কোন বাংলাদেশি রাষ্ট্রপতির নাম জড়িত?",
+      "options": [
+        "হুসেইন মুহম্মদ এরশাদ",
+        "জিয়াউর রহমান",
+        "আবদুস সাত্তার",
+        "আবু সাদাত মোহাম্মদ সায়েম"
+      ],
+      "answer": 1,
+      "explanation": "জিয়াউর রহমান দক্ষিণ এশীয় আঞ্চলিক সহযোগিতার প্রস্তাব দেন; সার্ক হয় ১৯৮৫ সালে।"
+    },
+    {
+      "id": "set003-g03",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "ভাষা আন্দোলন",
+      "question": "১৯৪৮ সালে গণপরিষদে বাংলাকে রাষ্ট্রভাষা করার প্রস্তাব প্রথম তোলেন কে?",
+      "options": [
+        "মোহাম্মদ আলী জিন্নাহ",
+        "শেরে বাংলা এ কে ফজলুল হক",
+        "ধীরেন্দ্রনাথ দত্ত",
+        "খাজা নাজিমুদ্দীন"
+      ],
+      "answer": 2,
+      "explanation": "ধীরেন্দ্রনাথ দত্ত ১৯৪৮ সালে বাংলাকে রাষ্ট্রভাষার প্রস্তাব তোলেন।"
+    },
+    {
+      "id": "set003-g04",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "সংবিধান",
+      "question": "বাংলাদেশের সংবিধানের কোন অনুচ্ছেদে জীবন ও ব্যক্তি-স্বাধীনতার অধিকার বলা হয়েছে?",
+      "options": [
+        "৩৯ নম্বর",
+        "২৭ নম্বর",
+        "৩১ নম্বর",
+        "৩২ নম্বর"
+      ],
+      "answer": 3,
+      "explanation": "৩২ নম্বর অনুচ্ছেদ জীবন ও ব্যক্তি-স্বাধীনতার অধিকার দেয়।"
+    },
+    {
+      "id": "set003-g05",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "সংবিধান",
+      "question": "সংবিধানের ৭ নম্বর অনুচ্ছেদের বিষয় কোনটি?",
+      "options": [
+        "সংবিধানের প্রাধান্য",
+        "রাষ্ট্রপতির ক্ষমতা",
+        "নির্বাচন কমিশন",
+        "মৌলিক অধিকার"
+      ],
+      "answer": 0,
+      "explanation": "৭ নম্বর অনুচ্ছেদ সংবিধানকে সর্বোচ্চ আইন ঘোষণা করে।"
+    },
+    {
+      "id": "set003-g06",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বাংলাদেশের ভূগোল",
+      "question": "আয়তনে বাংলাদেশের সবচেয়ে বড় জেলা কোনটি?",
+      "options": [
+        "বান্দরবান",
+        "রাঙামাটি",
+        "খাগড়াছড়ি",
+        "সিলেট"
+      ],
+      "answer": 1,
+      "explanation": "রাঙামাটি আয়তনে দেশের সবচেয়ে বড় জেলা।"
+    },
+    {
+      "id": "set003-g07",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বাংলাদেশের অবকাঠামো",
+      "question": "পদ্মা সেতুর দৈর্ঘ্য কত?",
+      "options": [
+        "৪.৮ কিলোমিটার",
+        "৫.৫ কিলোমিটার",
+        "৬.১৫ কিলোমিটার",
+        "৭.২ কিলোমিটার"
+      ],
+      "answer": 2,
+      "explanation": "পদ্মা সেতুর দৈর্ঘ্য ৬.১৫ কিলোমিটার।"
+    },
+    {
+      "id": "set003-g08",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "আন্তর্জাতিক সংস্থা",
+      "question": "IAEA (আন্তর্জাতিক আণবিক শক্তি সংস্থা)-এর সদর দপ্তর কোথায়?",
+      "options": [
+        "প্যারিস",
+        "নিউইয়র্ক",
+        "জেনেভা",
+        "ভিয়েনা"
+      ],
+      "answer": 3,
+      "explanation": "IAEA-এর সদর দপ্তর ভিয়েনা, অস্ট্রিয়া।"
+    },
+    {
+      "id": "set003-g09",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "আন্তর্জাতিক সংস্থা",
+      "question": "বিশ্বব্যাংক (World Bank)-এর সদর দপ্তর কোথায়?",
+      "options": [
+        "ওয়াশিংটন ডি.সি.",
+        "লন্ডন",
+        "নিউইয়র্ক",
+        "জেনেভা"
+      ],
+      "answer": 0,
+      "explanation": "বিশ্বব্যাংক ও IMF — দুটোরই সদর দপ্তর ওয়াশিংটন ডি.সি.।"
+    },
+    {
+      "id": "set003-g10",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "আন্তর্জাতিক দিবস",
+      "question": "বিশ্ব পরিবেশ দিবস পালিত হয় কোন তারিখে?",
+      "options": [
+        "২২ এপ্রিল",
+        "৫ জুন",
+        "২৪ অক্টোবর",
+        "১০ ডিসেম্বর"
+      ],
+      "answer": 1,
+      "explanation": "বিশ্ব পরিবেশ দিবস ৫ জুন; ২২ এপ্রিল ধরিত্রী দিবস।"
+    },
+    {
+      "id": "set003-g11",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "আন্তর্জাতিক দিবস",
+      "question": "জাতিসংঘ দিবস পালিত হয় কোন তারিখে?",
+      "options": [
+        "৭ এপ্রিল",
+        "১ মে",
+        "২৪ অক্টোবর",
+        "১০ ডিসেম্বর"
+      ],
+      "answer": 2,
+      "explanation": "জাতিসংঘ দিবস ২৪ অক্টোবর, সনদ কার্যকর হওয়ার দিন।"
+    },
+    {
+      "id": "set003-g12",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ভূগোল",
+      "question": "জিব্রাল্টার প্রণালী কোন দুটি ভূখণ্ডকে পৃথক করেছে?",
+      "options": [
+        "ইতালি ও তিউনিসিয়া",
+        "তুরস্ক ও গ্রিস",
+        "ফ্রান্স ও ব্রিটেন",
+        "স্পেন ও মরক্কো"
+      ],
+      "answer": 3,
+      "explanation": "জিব্রাল্টার প্রণালী স্পেন (ইউরোপ) ও মরক্কোকে (আফ্রিকা) পৃথক করে।"
+    },
+    {
+      "id": "set003-g13",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ভূগোল/রাজধানী",
+      "question": "অস্ট্রেলিয়ার রাজধানী কোনটি?",
+      "options": [
+        "ক্যানবেরা",
+        "পার্থ",
+        "সিডনি",
+        "মেলবোর্ন"
+      ],
+      "answer": 0,
+      "explanation": "অস্ট্রেলিয়ার রাজধানী ক্যানবেরা, সিডনি নয়।"
+    },
+    {
+      "id": "set003-g14",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিজ্ঞান",
+      "question": "বৈদ্যুতিক রোধের একক কোনটি?",
+      "options": [
+        "অ্যাম্পিয়ার",
+        "ওহম",
+        "ওয়াট",
+        "ভোল্ট"
+      ],
+      "answer": 1,
+      "explanation": "রোধের একক ওহম; ভোল্ট বিভব, অ্যাম্পিয়ার তড়িৎপ্রবাহের একক।"
+    },
+    {
+      "id": "set003-g15",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "ICT",
+      "question": "কম্পিউটারে ১ বাইট সমান কত বিট?",
+      "options": [
+        "১০২৪ বিট",
+        "৪ বিট",
+        "৮ বিট",
+        "১৬ বিট"
+      ],
+      "answer": 2,
+      "explanation": "১ বাইট = ৮ বিট; ১০২৪ বাইট = ১ কিলোবাইট।"
+    },
+    {
+      "id": "set003-g16",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "প্রাচীন বাংলা",
+      "question": "মহাস্থানগড় কোন প্রাচীন নগরীর ধ্বংসাবশেষ?",
+      "options": [
+        "সমতট",
+        "হরিকেল",
+        "তাম্রলিপ্ত",
+        "পুণ্ড্রনগর"
+      ],
+      "answer": 3,
+      "explanation": "মহাস্থানগড় প্রাচীন পুণ্ড্রনগর, পুণ্ড্রবর্ধনের রাজধানী।"
+    },
+    {
+      "id": "set003-g17",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "খেলাধুলা",
+      "question": "অলিম্পিক পতাকায় কয়টি বলয় থাকে?",
+      "options": [
+        "৫টি",
+        "৬টি",
+        "৭টি",
+        "৪টি"
+      ],
+      "answer": 0,
+      "explanation": "অলিম্পিক বলয় ৫টি, পাঁচ মহাদেশের প্রতীক।"
+    },
+    {
+      "id": "set003-g18",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "অর্থনীতি/প্রতিষ্ঠান",
+      "question": "বাংলাদেশ ব্যাংক প্রতিষ্ঠিত হয় কবে?",
+      "options": [
+        "১৬ ডিসেম্বর ১৯৭২",
+        "১৬ ডিসেম্বর ১৯৭১",
+        "২৬ মার্চ ১৯৭১",
+        "১ জানুয়ারি ১৯৭২"
+      ],
+      "answer": 1,
+      "explanation": "বাংলাদেশ ব্যাংক প্রতিষ্ঠিত ১৬ ডিসেম্বর ১৯৭১।"
+    },
+    {
+      "id": "set003-g19",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "গণিত/সিরিজ",
+      "question": "ধারাটির পরের সংখ্যা কোনটি? 5, 11, 23, 47, 95, ?",
+      "options": [
+        "167",
+        "143",
+        "191",
+        "189"
+      ],
+      "answer": 2,
+      "explanation": "প্রতিবার দ্বিগুণ করে ১ যোগ: 95×2+1 = 191।"
+    }
+  ]
+}
