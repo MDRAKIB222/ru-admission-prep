@@ -1,0 +1,1014 @@
+{
+  "id": "set-004",
+  "number": 4,
+  "title": "Set 004",
+  "dateAdded": "2026-12-20",
+  "secondsPerQuestion": 45,
+  "questions": [
+    {
+      "id": "set004-b01",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘উদীচী’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "উত্তর দিক",
+        "পশ্চিম দিক",
+        "পূর্ব দিক",
+        "দক্ষিণ দিক"
+      ],
+      "answer": 0,
+      "explanation": "উদীচী = উত্তর দিক; দক্ষিণ দিক হলো অবাচী।"
+    },
+    {
+      "id": "set004-b02",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘মৃন্ময়’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "পাথরে তৈরি",
+        "ধাতুতে তৈরি",
+        "কাঠে তৈরি",
+        "মাটিতে তৈরি"
+      ],
+      "answer": 3,
+      "explanation": "মৃৎ (মাটি) + ময় = মৃন্ময়, অর্থাৎ মাটির তৈরি।"
+    },
+    {
+      "id": "set004-b03",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমার্থক শব্দ",
+      "question": "‘সমুদ্র’ শব্দের সমার্থক শব্দ কোনটি?",
+      "options": [
+        "জলধি",
+        "নদী",
+        "ঝরনা",
+        "হ্রদ"
+      ],
+      "answer": 0,
+      "explanation": "সমুদ্রের সমার্থক: জলধি, সাগর, অর্ণব, রত্নাকর।"
+    },
+    {
+      "id": "set004-b04",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিপরীত শব্দ",
+      "question": "‘স্থাবর’ শব্দের বিপরীত শব্দ কোনটি?",
+      "options": [
+        "স্থির",
+        "অনড়",
+        "জঙ্গম",
+        "অচল"
+      ],
+      "answer": 2,
+      "explanation": "স্থাবর = যা নড়ে না; বিপরীত জঙ্গম = যা চলমান।"
+    },
+    {
+      "id": "set004-b05",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘গাছপাকা’ কোন সমাস?",
+      "options": [
+        "অব্যয়ীভাব",
+        "সপ্তমী তৎপুরুষ",
+        "বহুব্রীহি",
+        "কর্মধারয়"
+      ],
+      "answer": 1,
+      "explanation": "গাছে পাকা = গাছপাকা; পূর্বপদে সপ্তমী বিভক্তি লোপ পেয়েছে, তাই সপ্তমী তৎপুরুষ।"
+    },
+    {
+      "id": "set004-b06",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘চৌরাস্তা’ কোন সমাসের উদাহরণ?",
+      "options": [
+        "দ্বিগু",
+        "বহুব্রীহি",
+        "দ্বন্দ্ব",
+        "কর্মধারয়"
+      ],
+      "answer": 0,
+      "explanation": "চার রাস্তার সমাহার = চৌরাস্তা; সংখ্যাবাচক পূর্বপদ ও সমাহার বোঝালে দ্বিগু সমাস।"
+    },
+    {
+      "id": "set004-b07",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘মনীষা’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+      "options": [
+        "মনস্ + ঈষা",
+        "মনঃ + ইষা",
+        "মন + ঈষা",
+        "মনি + ষা"
+      ],
+      "answer": 0,
+      "explanation": "মনস্ + ঈষা = মনীষা (বিসর্গ/স্ লোপে দীর্ঘ ঈ)।"
+    },
+    {
+      "id": "set004-b08",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘অত্যন্ত’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+      "options": [
+        "অত্য + অন্ত",
+        "অতী + অন্ত",
+        "অতি + অন্ত",
+        "অতি + আন্ত"
+      ],
+      "answer": 2,
+      "explanation": "অতি + অন্ত = অত্যন্ত; ই-কারের পর ভিন্ন স্বর এলে ই হয় য-ফলা।"
+    },
+    {
+      "id": "set004-b09",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘ঢাকের কাঠি’ বাগধারাটির অর্থ কী?",
+      "options": [
+        "তোষামোদকারী / মোসাহেব",
+        "অকেজো লোক",
+        "খুব জোরে শব্দকারী",
+        "ঢোল বাজানোর কাঠি"
+      ],
+      "answer": 0,
+      "explanation": "ঢাকের কাঠি = তোষামোদকারী, অন্যের কথায় সায় দেওয়া লোক।"
+    },
+    {
+      "id": "set004-b10",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘শিরে সংক্রান্তি’ বাগধারাটির অর্থ কী?",
+      "options": [
+        "হঠাৎ সৌভাগ্য",
+        "বছরের শেষ দিন",
+        "মাথার রোগ",
+        "আসন্ন বিপদ"
+      ],
+      "answer": 3,
+      "explanation": "শিরে সংক্রান্তি = মাথার ওপর এসে পড়া আসন্ন বিপদ।"
+    },
+    {
+      "id": "set004-b11",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "কোন বানানটি শুদ্ধ?",
+      "options": [
+        "মূমুর্ষু",
+        "মুমূর্ষু",
+        "মুমূর্ষূ",
+        "মুমুর্ষু"
+      ],
+      "answer": 1,
+      "explanation": "শুদ্ধ বানান মুমূর্ষু (মরার ইচ্ছুক/মৃতপ্রায়)।"
+    },
+    {
+      "id": "set004-b12",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "কোন বানানটি শুদ্ধ?",
+      "options": [
+        "দুরাবস্থা",
+        "দূরাবস্থা",
+        "দুরবস্থা",
+        "দূরবস্থা"
+      ],
+      "answer": 2,
+      "explanation": "দুঃ + অবস্থা = দুরবস্থা; বিসর্গের পর স্বরবর্ণ এলে বিসর্গ হয় র।"
+    },
+    {
+      "id": "set004-b13",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "প্রকৃতি-প্রত্যয়",
+      "question": "‘দর্শনীয়’ শব্দের প্রকৃতি-প্রত্যয় কোনটি?",
+      "options": [
+        "√দৃশ্ + অণীয়",
+        "√দৃশ্ + অনীয়",
+        "দর্শন + ঈয়",
+        "√দর্শ + নীয়"
+      ],
+      "answer": 1,
+      "explanation": "দর্শনীয় = √দৃশ্ + অনীয় (যা দেখার যোগ্য)।"
+    },
+    {
+      "id": "set004-b14",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "কারক ও বিভক্তি",
+      "question": "‘বাবা ছেলেকে চাঁদ দেখাচ্ছেন।’ — এখানে ‘ছেলেকে’ কোন কারক?",
+      "options": [
+        "অপাদান কারক",
+        "কর্তৃকারক",
+        "কর্মকারক",
+        "সম্প্রদান কারক"
+      ],
+      "answer": 2,
+      "explanation": "প্রযোজক ক্রিয়ায় প্রযোজ্য কর্তা (ছেলে) কর্মকারক হয়; ‘চাঁদ’-ও কর্ম।"
+    },
+    {
+      "id": "set004-b15",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "এক কথায় প্রকাশ",
+      "question": "‘যার দুই হাত সমান চলে’ — এক কথায় কী?",
+      "options": [
+        "করদক্ষ",
+        "সব্যসাচী",
+        "দ্বিহস্ত",
+        "হস্তসিদ্ধ"
+      ],
+      "answer": 1,
+      "explanation": "দুই হাতে সমান দক্ষ ব্যক্তি = সব্যসাচী (অর্জুনের উপাধি)।"
+    },
+    {
+      "id": "set004-b16",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "উপসর্গ",
+      "question": "‘অপবাদ’ শব্দে ‘অপ’ উপসর্গটি কোন অর্থে ব্যবহৃত হয়েছে?",
+      "options": [
+        "সম্যক অর্থে",
+        "মন্দ অর্থে",
+        "অভাব অর্থে",
+        "বিপরীত অর্থে"
+      ],
+      "answer": 1,
+      "explanation": "অপবাদে ‘অপ’ মন্দ/নিন্দা অর্থে; যেমন অপকর্ম, অপযশ।"
+    },
+    {
+      "id": "set004-b17",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "অপরিচিতা",
+      "question": "‘অপরিচিতা’ গল্পের কথক অনুপম সম্পর্কে কোন তথ্যটি সঠিক?",
+      "options": [
+        "সে ডাক্তার, বয়স ত্রিশ",
+        "সে বি.এ. পাস, বয়স পঁচিশ",
+        "সে অধ্যাপক, বয়স আটাশ",
+        "সে এম.এ. পাস, বয়স সাতাশ"
+      ],
+      "answer": 3,
+      "explanation": "অনুপম এম.এ. পাস, বয়স সাতাশ; গল্পের শুরুতেই সে নিজের পরিচয় দেয়।"
+    },
+    {
+      "id": "set004-b18",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "আমার পথ",
+      "question": "কাজী নজরুল ইসলামের ‘আমার পথ’ প্রবন্ধে ‘আমার কর্ণধার আমি’ বলতে মূলত কী বোঝানো হয়েছে?",
+      "options": [
+        "অন্যের নির্দেশ মেনে চলা",
+        "রাজনৈতিক নেতৃত্বের দাবি",
+        "আত্মনির্ভরতা ও নিজের বিবেকের পথে চলা",
+        "নৌকা চালানোর দক্ষতা"
+      ],
+      "answer": 2,
+      "explanation": "প্রবন্ধের মূলভাব: সত্য ও আত্মশক্তির ওপর ভর করে নিজের পথ নিজে ঠিক করা।"
+    },
+    {
+      "id": "set004-b19",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "মানব-কল্যাণ",
+      "question": "আবুল ফজলের ‘মানব-কল্যাণ’ প্রবন্ধের মূল বক্তব্য কোনটি?",
+      "options": [
+        "ধর্মীয় আচারই মানুষের মুক্তি",
+        "রাজনীতিই সমাজ বদলায়",
+        "শিক্ষা ছাড়া কল্যাণ অসম্ভব",
+        "মানুষের কল্যাণসাধনই সবচেয়ে বড় ধর্ম/কর্তব্য"
+      ],
+      "answer": 3,
+      "explanation": "প্রবন্ধে মানুষের সেবা ও কল্যাণকেই মানবধর্মের কেন্দ্র বলা হয়েছে।"
+    },
+    {
+      "id": "set004-b20",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "নূরলদীনের কথা মনে পড়ে যায়",
+      "question": "সৈয়দ শামসুল হকের ‘নূরলদীনের কথা মনে পড়ে যায়’ কবিতায় নূরলদীন কে ছিলেন?",
+      "options": [
+        "সিপাহি বিদ্রোহের সেনাপতি",
+        "মুক্তিযুদ্ধের সেক্টর কমান্ডার",
+        "রংপুর অঞ্চলের প্রজা-বিদ্রোহের নেতা",
+        "ভাষা আন্দোলনের শহিদ"
+      ],
+      "answer": 2,
+      "explanation": "নূরলদীন ১৭৮৩ সালে রংপুরে ইংরেজ ও জমিদারি শোষণের বিরুদ্ধে প্রজা-বিদ্রোহের নেতা।"
+    },
+    {
+      "id": "set004-b21",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "মহাজাগতিক কিউরেটর",
+      "question": "‘মহাজাগতিক কিউরেটর’ গল্পটি কোন ধরনের রচনা এবং লেখক কে?",
+      "options": [
+        "রূপকথা — অবনীন্দ্রনাথ ঠাকুর",
+        "ঐতিহাসিক উপন্যাস — হুমায়ূন আহমেদ",
+        "গোয়েন্দা গল্প — সত্যজিৎ রায়",
+        "বিজ্ঞানকল্পকাহিনি — মুহম্মদ জাফর ইকবাল"
+      ],
+      "answer": 3,
+      "explanation": "মুহম্মদ জাফর ইকবালের বিজ্ঞানকল্পকাহিনি; মহাজাগতিক কিউরেটর পৃথিবীর প্রাণী সংগ্রহে আসে।"
+    },
+    {
+      "id": "set004-b22",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সিরাজউদ্দৌলা",
+      "question": "সিকান্দার আবু জাফরের ‘সিরাজউদ্দৌলা’ নাটকে ঘসেটি বেগম সিরাজের কে হন?",
+      "options": [
+        "বোন",
+        "মা",
+        "খালা",
+        "স্ত্রী"
+      ],
+      "answer": 2,
+      "explanation": "ঘসেটি বেগম নবাব আলিবর্দি খাঁর কন্যা, সিরাজউদ্দৌলার খালা।"
+    },
+    {
+      "id": "set004-b23",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "রেইনকোট",
+      "question": "আখতারুজ্জামান ইলিয়াসের ‘রেইনকোট’ গল্পের নুরুল হুদা পেশায় কী ছিলেন?",
+      "options": [
+        "কলেজের শিক্ষক",
+        "কেরানি",
+        "সাংবাদিক",
+        "ডাক্তার"
+      ],
+      "answer": 0,
+      "explanation": "নুরুল হুদা ঢাকার একটি কলেজের রসায়নের শিক্ষক; শ্যালক মিন্টুর রেইনকোট পরে তিনি বিপদে পড়েন।"
+    },
+    {
+      "id": "set004-b24",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "মাসি-পিসি",
+      "question": "মানিক বন্দ্যোপাধ্যায়ের ‘মাসি-পিসি’ গল্পের কেন্দ্রীয় বিষয় কোনটি?",
+      "options": [
+        "আহ্লাদিকে রক্ষায় দুই নারীর সংগ্রাম ও প্রতিরোধ",
+        "গ্রামের মেলা",
+        "জমিদারি প্রথার পতন",
+        "নদীভাঙন"
+      ],
+      "answer": 0,
+      "explanation": "মাসি-পিসি আহ্লাদিকে স্বামী ও সমাজের অত্যাচার থেকে বাঁচাতে লড়াই করে — নারীর প্রতিরোধই কেন্দ্র।"
+    },
+    {
+      "id": "set004-e01",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: \"When a river eats away its bank, a family may lose its home in a single night. Many such families move to chars, the sandy islands that rise in the middle of the river. Life on a char is uncertain: the same water that deposits fertile silt for crops can wash away houses in the next flood. Yet people return, because the char offers what the mainland often does not — land they can farm without rent, and a community where everyone shares the same risk.\"\n\nAccording to the passage, chars are —",
+      "options": [
+        "sandy islands that rise in the middle of a river",
+        "fertile lands far from any river",
+        "villages built by the government",
+        "permanent islands with strong embankments"
+      ],
+      "answer": 0,
+      "explanation": "The passage defines chars as sandy islands rising in the middle of the river."
+    },
+    {
+      "id": "set004-e02",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (chars, previous question): Why do people return to chars despite the risk?",
+      "options": [
+        "The mainland has no rivers",
+        "Floods never damage char houses",
+        "The government forces them to return",
+        "They can farm land without rent and share a community"
+      ],
+      "answer": 3,
+      "explanation": "The passage gives rent-free farmland and a shared-risk community as the reasons."
+    },
+    {
+      "id": "set004-e03",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (chars): The word \"deposits\" in \"deposits fertile silt\" is closest in meaning to —",
+      "options": [
+        "lays down",
+        "measures",
+        "removes",
+        "destroys"
+      ],
+      "answer": 0,
+      "explanation": "To deposit silt is to lay it down / leave it behind."
+    },
+    {
+      "id": "set004-e04",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (chars): It can be inferred that life on a char is —",
+      "options": [
+        "uncertain, with both benefit and danger from the river",
+        "richer than life in cities",
+        "safe but lonely",
+        "free from floods"
+      ],
+      "answer": 0,
+      "explanation": "The same water brings fertile silt and destructive floods — benefit and danger together."
+    },
+    {
+      "id": "set004-e05",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "She said, \"What a beautiful garden it is!\" — Indirect speech:",
+      "options": [
+        "She told that the garden is beautiful.",
+        "She said what a beautiful garden it was.",
+        "She exclaimed that it was a very beautiful garden.",
+        "She exclaimed what a beautiful garden it is."
+      ],
+      "answer": 2,
+      "explanation": "Exclamatory \"What a...!\" becomes: exclaimed that + subject + was + very + adjective."
+    },
+    {
+      "id": "set004-e06",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "He said to me, \"Let us wait for the bus.\" — Indirect speech:",
+      "options": [
+        "He said that let us wait for the bus.",
+        "He proposed that we should wait for the bus.",
+        "He told me let us wait for the bus.",
+        "He ordered me to wait for the bus alone."
+      ],
+      "answer": 1,
+      "explanation": "\"Let us\" suggestion → proposed/suggested that we should + verb."
+    },
+    {
+      "id": "set004-e07",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "Mathematics ___ my favourite subject.",
+      "options": [
+        "are",
+        "is",
+        "have been",
+        "were"
+      ],
+      "answer": 1,
+      "explanation": "Subject names ending in -s (Mathematics, Physics, News) take a singular verb."
+    },
+    {
+      "id": "set004-e08",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "The poor ___ always with us.",
+      "options": [
+        "was",
+        "is",
+        "are",
+        "has"
+      ],
+      "answer": 2,
+      "explanation": "\"The + adjective\" (the poor) denotes a class of people and takes a plural verb."
+    },
+    {
+      "id": "set004-e09",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "Scarcely had he entered the room ___ the phone rang.",
+      "options": [
+        "then",
+        "than",
+        "when",
+        "while"
+      ],
+      "answer": 2,
+      "explanation": "Scarcely/Hardly ... when; No sooner ... than."
+    },
+    {
+      "id": "set004-e10",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "He is accustomed to ___ early in the morning.",
+      "options": [
+        "get up",
+        "gets up",
+        "getting up",
+        "got up"
+      ],
+      "answer": 2,
+      "explanation": "Accustomed to / used to + verb-ing (here \"to\" is a preposition)."
+    },
+    {
+      "id": "set004-e11",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "If you had told me earlier, I ___ you.",
+      "options": [
+        "would have helped",
+        "will help",
+        "helped",
+        "would help"
+      ],
+      "answer": 0,
+      "explanation": "Third conditional: If + had + past participle, would have + past participle."
+    },
+    {
+      "id": "set004-e12",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "You should abstain ___ smoking.",
+      "options": [
+        "of",
+        "by",
+        "with",
+        "from"
+      ],
+      "answer": 3,
+      "explanation": "Abstain from = refrain from."
+    },
+    {
+      "id": "set004-e13",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "We must comply ___ the rules of the university.",
+      "options": [
+        "for",
+        "to",
+        "at",
+        "with"
+      ],
+      "answer": 3,
+      "explanation": "Comply with = obey / act in accordance with."
+    },
+    {
+      "id": "set004-e14",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms",
+      "question": "\"In a nutshell, the plan failed because of poor planning.\" In a nutshell means —",
+      "options": [
+        "briefly, in a few words",
+        "secretly",
+        "at the last moment",
+        "in great detail"
+      ],
+      "answer": 0,
+      "explanation": "In a nutshell = in brief, in a few words."
+    },
+    {
+      "id": "set004-e15",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms",
+      "question": "After the manager left, the office was at sixes and sevens. This means it was —",
+      "options": [
+        "in confusion and disorder",
+        "closed for a week",
+        "perfectly organised",
+        "full of visitors"
+      ],
+      "answer": 0,
+      "explanation": "At sixes and sevens = in a state of confusion/disorder."
+    },
+    {
+      "id": "set004-e16",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Synonyms",
+      "question": "The synonym of 'fragile' is —",
+      "options": [
+        "sturdy",
+        "flexible",
+        "transparent",
+        "delicate"
+      ],
+      "answer": 3,
+      "explanation": "Fragile = delicate, easily broken."
+    },
+    {
+      "id": "set004-e17",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Antonyms",
+      "question": "The antonym of 'transparent' is —",
+      "options": [
+        "opaque",
+        "clear",
+        "visible",
+        "bright"
+      ],
+      "answer": 0,
+      "explanation": "Transparent lets light through; opaque does not."
+    },
+    {
+      "id": "set004-e18",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Voice",
+      "question": "\"They are building a new bridge.\" — Passive voice:",
+      "options": [
+        "A new bridge was being built by them.",
+        "A new bridge is built by them.",
+        "A new bridge is being built by them.",
+        "A new bridge has been built by them."
+      ],
+      "answer": 2,
+      "explanation": "Present continuous passive: is/are being + past participle."
+    },
+    {
+      "id": "set004-e19",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct spelling",
+      "question": "Which spelling is correct?",
+      "options": [
+        "occasion",
+        "ocassion",
+        "occassion",
+        "occasssion"
+      ],
+      "answer": 0,
+      "explanation": "Occasion: double c, single s."
+    },
+    {
+      "id": "set004-e20",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "You had better ___ a doctor at once.",
+      "options": [
+        "to consult",
+        "consulted",
+        "consulting",
+        "consult"
+      ],
+      "answer": 3,
+      "explanation": "Had better + bare infinitive (consult), no \"to\"."
+    },
+    {
+      "id": "set004-e21",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "He cannot speak English, let alone ___.",
+      "options": [
+        "writes it",
+        "writing it",
+        "to write it",
+        "write it"
+      ],
+      "answer": 3,
+      "explanation": "Let alone + bare verb form parallel to \"speak\": write."
+    },
+    {
+      "id": "set004-e22",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct sentence",
+      "question": "Which sentence is correct?",
+      "options": [
+        "He is smarter than his brother.",
+        "He is most smarter than his brother.",
+        "He is smart than his brother.",
+        "He is more smarter than his brother."
+      ],
+      "answer": 0,
+      "explanation": "Short adjectives take -er (smarter), never \"more smarter\"."
+    },
+    {
+      "id": "set004-e23",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "One-word substitution",
+      "question": "A person who loves mankind and works for their welfare is called a —",
+      "options": [
+        "egoist",
+        "philanthropist",
+        "misanthrope",
+        "pessimist"
+      ],
+      "answer": 1,
+      "explanation": "Philanthropist = lover of mankind; misanthrope is the opposite."
+    },
+    {
+      "id": "set004-e24",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Tag question",
+      "question": "He hardly comes here, ___?",
+      "options": [
+        "is he",
+        "does he",
+        "did he",
+        "doesn't he"
+      ],
+      "answer": 1,
+      "explanation": "Hardly is negative in sense, so the tag is positive: does he?"
+    },
+    {
+      "id": "set004-g01",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "মুজিবনগর সরকার গঠিত হয় কোন তারিখে? (শপথ গ্রহণ নয়)",
+      "options": [
+        "১৭ এপ্রিল ১৯৭১",
+        "১৬ ডিসেম্বর ১৯৭১",
+        "২৬ মার্চ ১৯৭১",
+        "১০ এপ্রিল ১৯৭১"
+      ],
+      "answer": 3,
+      "explanation": "মুজিবনগর সরকার গঠিত হয় ১০ এপ্রিল ১৯৭১; শপথ গ্রহণ ১৭ এপ্রিল মেহেরপুরের বৈদ্যনাথতলায়।"
+    },
+    {
+      "id": "set004-g02",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের রাজনৈতিক ইতিহাস",
+      "question": "জিয়াউর রহমান বাংলাদেশের রাষ্ট্রপতি হিসেবে দায়িত্ব গ্রহণ করেন কবে?",
+      "options": [
+        "২১ এপ্রিল ১৯৭৭",
+        "৩০ মে ১৯৮১",
+        "১ সেপ্টেম্বর ১৯৭৮",
+        "৭ নভেম্বর ১৯৭৫"
+      ],
+      "answer": 0,
+      "explanation": "জিয়াউর রহমান ২১ এপ্রিল ১৯৭৭ রাষ্ট্রপতি হন; ১ সেপ্টেম্বর ১৯৭৮ বিএনপি প্রতিষ্ঠা, ৩০ মে ১৯৮১ তিনি নিহত হন।"
+    },
+    {
+      "id": "set004-g03",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "ভাষা আন্দোলন",
+      "question": "একুশে ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে UNESCO স্বীকৃতি দেয় কোন সালে?",
+      "options": [
+        "১৯৯৯",
+        "১৯৭১",
+        "২০০০",
+        "১৯৫২"
+      ],
+      "answer": 0,
+      "explanation": "UNESCO স্বীকৃতি দেয় ১৭ নভেম্বর ১৯৯৯; প্রথম পালিত হয় ২০০০ সালে।"
+    },
+    {
+      "id": "set004-g04",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংবিধান",
+      "question": "বাংলাদেশের সংবিধানের কোন অনুচ্ছেদে জাতীয় সংসদ গঠনের কথা বলা হয়েছে?",
+      "options": [
+        "১০২",
+        "৬৫",
+        "৪৮",
+        "৭০"
+      ],
+      "answer": 1,
+      "explanation": "অনুচ্ছেদ ৬৫: জাতীয় সংসদ গঠন; ৪৮ রাষ্ট্রপতি, ৭০ ফ্লোর ক্রসিং, ১০২ রিট।"
+    },
+    {
+      "id": "set004-g05",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংবিধান",
+      "question": "হাইকোর্ট বিভাগের রিট (writ) জারির ক্ষমতা সংবিধানের কোন অনুচ্ছেদে দেওয়া হয়েছে?",
+      "options": [
+        "১১৭",
+        "১০২",
+        "৪৪",
+        "৯৪"
+      ],
+      "answer": 1,
+      "explanation": "অনুচ্ছেদ ১০২ অনুযায়ী হাইকোর্ট বিভাগ রিট জারি করতে পারে; ৪৪ মৌলিক অধিকার বলবৎকরণ।"
+    },
+    {
+      "id": "set004-g06",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ভূগোল",
+      "question": "যমুনা নদী পদ্মার সঙ্গে মিলিত হয়েছে কোথায়?",
+      "options": [
+        "ভৈরবে",
+        "গোয়ালন্দে (রাজবাড়ী)",
+        "সিরাজগঞ্জে",
+        "চাঁদপুরে"
+      ],
+      "answer": 1,
+      "explanation": "যমুনা ও পদ্মা মিলিত হয় রাজবাড়ীর গোয়ালন্দে; পদ্মা-মেঘনা মিলন চাঁদপুরে।"
+    },
+    {
+      "id": "set004-g07",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ভূগোল",
+      "question": "প্রাকৃতিক মৎস্য প্রজনন ক্ষেত্র হিসেবে বিখ্যাত হালদা নদী কোন জেলায় অবস্থিত?",
+      "options": [
+        "সিলেট",
+        "খুলনা",
+        "বরিশাল",
+        "চট্টগ্রাম"
+      ],
+      "answer": 3,
+      "explanation": "হালদা নদী চট্টগ্রামে; এটি রুই-কাতলা-মৃগেলের প্রাকৃতিক প্রজনন ক্ষেত্র।"
+    },
+    {
+      "id": "set004-g08",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "আন্তর্জাতিক সংস্থা",
+      "question": "জাতিসংঘের (UN) সদর দপ্তর কোথায় অবস্থিত?",
+      "options": [
+        "প্যারিস",
+        "জেনেভা",
+        "নিউইয়র্ক",
+        "ভিয়েনা"
+      ],
+      "answer": 2,
+      "explanation": "UN সদর দপ্তর নিউইয়র্কে; জেনেভা WHO/ILO, প্যারিস UNESCO, ভিয়েনা IAEA।"
+    },
+    {
+      "id": "set004-g09",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব মুদ্রা",
+      "question": "থাইল্যান্ডের মুদ্রার নাম কী?",
+      "options": [
+        "ডং",
+        "রুপিয়া",
+        "বাথ",
+        "রিঙ্গিত"
+      ],
+      "answer": 2,
+      "explanation": "থাইল্যান্ডের মুদ্রা বাথ (baht); রিঙ্গিত মালয়েশিয়া, রুপিয়া ইন্দোনেশিয়া, ডং ভিয়েতনাম।"
+    },
+    {
+      "id": "set004-g10",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব মুদ্রা",
+      "question": "ভিয়েতনামের মুদ্রার নাম কী?",
+      "options": [
+        "ওন",
+        "কিয়াত",
+        "পেসো",
+        "ডং"
+      ],
+      "answer": 3,
+      "explanation": "ভিয়েতনামের মুদ্রা ডং (dong); কিয়াত মিয়ানমার, পেসো ফিলিপাইন, ওন দক্ষিণ কোরিয়া।"
+    },
+    {
+      "id": "set004-g11",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল",
+      "question": "সুয়েজ খাল কোন দুটি সাগরকে যুক্ত করেছে?",
+      "options": [
+        "আটলান্টিক ও প্রশান্ত মহাসাগর",
+        "ভূমধ্যসাগর ও লোহিত সাগর",
+        "কৃষ্ণসাগর ও ভূমধ্যসাগর",
+        "লোহিত সাগর ও আরব সাগর"
+      ],
+      "answer": 1,
+      "explanation": "সুয়েজ খাল মিসরে ভূমধ্যসাগর ও লোহিত সাগরকে যুক্ত করেছে; আটলান্টিক-প্রশান্ত যুক্ত পানামা খাল।"
+    },
+    {
+      "id": "set004-g12",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল/রাজধানী",
+      "question": "নিউজিল্যান্ডের রাজধানী কোনটি?",
+      "options": [
+        "ওয়েলিংটন",
+        "হ্যামিল্টন",
+        "ক্রাইস্টচার্চ",
+        "অকল্যান্ড"
+      ],
+      "answer": 0,
+      "explanation": "নিউজিল্যান্ডের রাজধানী ওয়েলিংটন; অকল্যান্ড সবচেয়ে বড় শহর।"
+    },
+    {
+      "id": "set004-g13",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিজ্ঞান",
+      "question": "মানবদেহের সবচেয়ে বড় অভ্যন্তরীণ অঙ্গ কোনটি?",
+      "options": [
+        "ফুসফুস",
+        "মস্তিষ্ক",
+        "যকৃত (লিভার)",
+        "হৃৎপিণ্ড"
+      ],
+      "answer": 2,
+      "explanation": "সবচেয়ে বড় অভ্যন্তরীণ অঙ্গ যকৃত; সবচেয়ে বড় অঙ্গ সামগ্রিকভাবে ত্বক।"
+    },
+    {
+      "id": "set004-g14",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "ICT",
+      "question": "HTTP-এর পূর্ণরূপ কোনটি?",
+      "options": [
+        "Host Transfer Text Protocol",
+        "HyperText Transmission Program",
+        "HyperText Transfer Protocol",
+        "HighText Transfer Protocol"
+      ],
+      "answer": 2,
+      "explanation": "HTTP = HyperText Transfer Protocol, ওয়েবপেজ আদান-প্রদানের নিয়ম।"
+    },
+    {
+      "id": "set004-g15",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "প্রাচীন/মধ্যযুগীয় বাংলা",
+      "question": "পাল বংশের প্রতিষ্ঠাতা কে ছিলেন?",
+      "options": [
+        "গোপাল",
+        "মহীপাল",
+        "ধর্মপাল",
+        "দেবপাল"
+      ],
+      "answer": 0,
+      "explanation": "গোপাল পাল বংশের প্রতিষ্ঠাতা (আনুমানিক ৭৫০ খ্রি.); ধর্মপাল ও দেবপাল পরে বিখ্যাত রাজা।"
+    },
+    {
+      "id": "set004-g16",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "খেলাধুলা",
+      "question": "প্রথম ফুটবল বিশ্বকাপ অনুষ্ঠিত হয় কবে ও কোথায়?",
+      "options": [
+        "১৯৩৪, ইতালি",
+        "১৯৩০, উরুগুয়ে",
+        "১৯৫০, ব্রাজিল",
+        "১৯২৮, নেদারল্যান্ডস"
+      ],
+      "answer": 1,
+      "explanation": "প্রথম ফুটবল বিশ্বকাপ ১৯৩০ সালে উরুগুয়েতে; চ্যাম্পিয়নও উরুগুয়ে।"
+    },
+    {
+      "id": "set004-g17",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "অর্থনীতি",
+      "question": "বাংলাদেশে মূল্য সংযোজন কর (VAT) চালু হয় কোন সালে?",
+      "options": [
+        "১৯৮৫",
+        "১৯৭২",
+        "১৯৯১",
+        "২০০১"
+      ],
+      "answer": 2,
+      "explanation": "বাংলাদেশে VAT চালু হয় ১ জুলাই ১৯৯১ থেকে।"
+    },
+    {
+      "id": "set004-g18",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "রাজশাহী বিশ্ববিদ্যালয়",
+      "question": "রাজশাহীতে বরেন্দ্র গবেষণা জাদুঘর প্রতিষ্ঠিত হয় কোন সালে?",
+      "options": [
+        "১৯৭১",
+        "১৯১০",
+        "১৮৭২",
+        "১৯৫৩"
+      ],
+      "answer": 1,
+      "explanation": "বরেন্দ্র গবেষণা জাদুঘর প্রতিষ্ঠিত ১৯১০ সালে; রাজশাহী বিশ্ববিদ্যালয় ১৯৫৩ সালে।"
+    },
+    {
+      "id": "set004-g19",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "গণিত/সিরিজ",
+      "question": "ধারাটির পরের সংখ্যা কোনটি? 4, 9, 19, 39, 79, ?",
+      "options": [
+        "99",
+        "119",
+        "159",
+        "139"
+      ],
+      "answer": 2,
+      "explanation": "প্রতিটি পদ = আগের পদ × 2 + 1; তাই 79 × 2 + 1 = 159।"
+    }
+  ]
+}
