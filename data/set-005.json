@@ -1,0 +1,1014 @@
+{
+  "dateAdded": "2026-12-21",
+  "id": "set-005",
+  "number": 5,
+  "questions": [
+    {
+      "answer": 2,
+      "explanation": "নিরঙ্কুশ = বাধাহীন/সম্পূর্ণ, যেমন নিরঙ্কুশ সংখ্যাগরিষ্ঠতা।",
+      "id": "set005-b01",
+      "options": [
+        "অঙ্কুশহীন হাতি",
+        "নিরপেক্ষ বিচার",
+        "বাধাহীন, সম্পূর্ণ",
+        "অনিশ্চিত অবস্থা"
+      ],
+      "question": "‘নিরঙ্কুশ’ শব্দের অর্থ কোনটি?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ"
+    },
+    {
+      "answer": 0,
+      "explanation": "অনুকম্পা = দয়া বা করুণা; অনুতাপ হলো নিজের ভুলের জন্য দুঃখ।",
+      "id": "set005-b02",
+      "options": [
+        "দয়া, করুণা",
+        "অনুতাপ",
+        "অনুসরণ",
+        "অনুমান"
+      ],
+      "question": "‘অনুকম্পা’ শব্দের অর্থ কোনটি?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ"
+    },
+    {
+      "answer": 3,
+      "explanation": "বাতাসের সমার্থক অনিল/পবন; পাবক = আগুন, বারিধি = সমুদ্র।",
+      "id": "set005-b03",
+      "options": [
+        "পাবক",
+        "বারিধি",
+        "ভূধর",
+        "অনিল"
+      ],
+      "question": "‘বাতাস’ শব্দের সমার্থক শব্দ কোনটি?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমার্থক শব্দ"
+    },
+    {
+      "answer": 1,
+      "explanation": "মৌন = নীরবতা; বিপরীত মুখর = কথায় সরব।",
+      "id": "set005-b04",
+      "options": [
+        "নীরব",
+        "মুখর",
+        "শান্ত",
+        "গম্ভীর"
+      ],
+      "question": "‘মৌন’ শব্দের বিপরীত শব্দ কোনটি?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিপরীত শব্দ"
+    },
+    {
+      "answer": 0,
+      "explanation": "সত্য বলে যে = সত্যবাদী; কৃদন্ত পদের সঙ্গে উপপদের সমাস বলে উপপদ তৎপুরুষ।",
+      "id": "set005-b05",
+      "options": [
+        "উপপদ তৎপুরুষ",
+        "কর্মধারয়",
+        "বহুব্রীহি",
+        "অব্যয়ীভাব"
+      ],
+      "question": "‘সত্যবাদী’ কোন সমাসের উদাহরণ?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস"
+    },
+    {
+      "answer": 2,
+      "explanation": "চন্দ্রের ন্যায় মুখ = চন্দ্রমুখ; উপমান আগে ও সাধারণ ধর্ম অনুপস্থিত থাকলে উপমিত কর্মধারয়।",
+      "id": "set005-b06",
+      "options": [
+        "রূপক কর্মধারয়",
+        "দ্বিগু",
+        "উপমিত কর্মধারয়",
+        "তৎপুরুষ"
+      ],
+      "question": "‘চন্দ্রমুখ’ কোন সমাস?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস"
+    },
+    {
+      "answer": 1,
+      "explanation": "উৎ + নতি = উন্নতি; ত্-এর পরে ন এলে ত্ ন-এ পরিণত হয়।",
+      "id": "set005-b07",
+      "options": [
+        "উন্ + নতি",
+        "উৎ + নতি",
+        "উ + ন্নতি",
+        "উৎ + অনতি"
+      ],
+      "question": "‘উন্নতি’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি"
+    },
+    {
+      "answer": 3,
+      "explanation": "পো + ইত্র = পবিত্র; ও-কারের পরে স্বরধ্বনি এলে ও > অব্ হয়।",
+      "id": "set005-b08",
+      "options": [
+        "পবি + ত্র",
+        "পা + বিত্র",
+        "পব + ইত্ৰ",
+        "পো + ইত্র"
+      ],
+      "question": "‘পবিত্র’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি"
+    },
+    {
+      "answer": 3,
+      "explanation": "কাঁঠাল দিয়ে আমসত্ত্ব হয় না — বাগধারাটির অর্থ অসম্ভব বস্তু।",
+      "id": "set005-b09",
+      "options": [
+        "দুর্লভ সুস্বাদু খাবার",
+        "মিশ্র ফল",
+        "অযত্নে তৈরি জিনিস",
+        "অসম্ভব বস্তু"
+      ],
+      "question": "‘কাঁঠালের আমসত্ত্ব’ বাগধারাটির অর্থ কী?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা"
+    },
+    {
+      "answer": 1,
+      "explanation": "চুনোপুঁটি = সামান্য বা তুচ্ছ লোক, যার গুরুত্ব কম।",
+      "id": "set005-b10",
+      "options": [
+        "ছোট মাছের ঝাঁক",
+        "সামান্য লোক",
+        "চতুর ব্যক্তি",
+        "দরিদ্র কৃষক"
+      ],
+      "question": "‘চুনোপুঁটি’ বাগধারাটির অর্থ কী?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা"
+    },
+    {
+      "answer": 2,
+      "explanation": "শুদ্ধ বানান কৃষিজীবী — কৃষি + জীবী, শেষে দীর্ঘ ঈ।",
+      "id": "set005-b11",
+      "options": [
+        "কৃষিজিবী",
+        "কৃষীজীবী",
+        "কৃষিজীবী",
+        "কৃষিজীবি"
+      ],
+      "question": "কোন বানানটি শুদ্ধ?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান"
+    },
+    {
+      "answer": 0,
+      "explanation": "শুদ্ধ বানান মুহূর্ত — হু-তে হ্রস্ব উ, পরের র্‌তে দীর্ঘ ঊ-কারযুক্ত ত।",
+      "id": "set005-b12",
+      "options": [
+        "মুহূর্ত",
+        "মুহুর্ত",
+        "মূহূর্ত",
+        "মুহূর্ত্ত"
+      ],
+      "question": "কোন বানানটি শুদ্ধ?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান"
+    },
+    {
+      "answer": 1,
+      "explanation": "√কৃ + তব্য = কর্তব্য; তব্য প্রত্যয়ে উচিত অর্থ বোঝায়।",
+      "id": "set005-b13",
+      "options": [
+        "কর্ + তব্য",
+        "কৃ + তব্য",
+        "কর্তা + ব্য",
+        "কৃ + ব্য"
+      ],
+      "question": "‘কর্তব্য’ শব্দের প্রকৃতি-প্রত্যয় কোনটি?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "প্রকৃতি-প্রত্যয়"
+    },
+    {
+      "answer": 3,
+      "explanation": "যা থেকে কিছু উৎপন্ন হয় তা অপাদান; এখানে থেকে = পঞ্চমী বিভক্তি।",
+      "id": "set005-b14",
+      "options": [
+        "করণে পঞ্চমী",
+        "অধিকরণে পঞ্চমী",
+        "কর্মে পঞ্চমী",
+        "অপাদানে পঞ্চমী"
+      ],
+      "question": "‘দুধ থেকে দই হয়।’ — ‘দুধ থেকে’ কোন কারকে কোন বিভক্তি?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "কারক ও বিভক্তি"
+    },
+    {
+      "answer": 0,
+      "explanation": "অসূর্যম্পশ্যা = যে নারী সূর্যের মুখ দেখেনি (অন্তঃপুরবাসিনী)।",
+      "id": "set005-b15",
+      "options": [
+        "অসূর্যম্পশ্যা",
+        "প্রোষিতভর্তৃকা",
+        "অনূঢ়া",
+        "সূর্যমুখী"
+      ],
+      "question": "‘যে নারী কখনো সূর্য দেখেনি’ — এক কথায় কী?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "এক কথায় প্রকাশ"
+    },
+    {
+      "answer": 2,
+      "explanation": "বিশেষ জ্ঞান = বিজ্ঞান; এখানে বি উপসর্গ বিশেষ অর্থে ব্যবহৃত।",
+      "id": "set005-b16",
+      "options": [
+        "বিপরীত অর্থে",
+        "অভাব অর্থে",
+        "বিশেষ অর্থে",
+        "অতিশয় অর্থে"
+      ],
+      "question": "‘বিজ্ঞান’ শব্দে ‘বি’ উপসর্গটি কোন অর্থে ব্যবহৃত হয়েছে?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "উপসর্গ"
+    },
+    {
+      "answer": 2,
+      "explanation": "বঙ্কিমের উপদেশ: যশের জন্য লিখিবেন না, টাকার জন্য লিখিবেন না — সত্য ও ধর্মের জন্য লিখিবেন।",
+      "id": "set005-b17",
+      "options": [
+        "যশের জন্য লেখা",
+        "টাকার জন্য লেখা",
+        "সত্য ও ধর্মের জন্য লেখা, যশ বা অর্থের জন্য নয়",
+        "ইংরেজি ভাষায় লেখা"
+      ],
+      "question": "বঙ্কিমচন্দ্রের ‘বাঙ্গালার নব্য লেখকদিগের প্রতি নিবেদন’ প্রবন্ধে লেখকদের প্রতি প্রধান উপদেশ কোনটি?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাঙ্গালার নব্য লেখকদিগের প্রতি নিবেদন"
+    },
+    {
+      "answer": 3,
+      "explanation": "নজরুলের কাছে যৌবন বয়স নয়, সৃষ্টি ও জাগরণের জীবনীশক্তি।",
+      "id": "set005-b18",
+      "options": [
+        "বয়সের একটি ধাপ মাত্র",
+        "অতীতের স্মৃতি",
+        "শারীরিক শক্তি মাত্র",
+        "সৃষ্টিশীল জাগরণ ও জীবনীশক্তি"
+      ],
+      "question": "কাজী নজরুল ইসলামের ‘যৌবনের গান’ প্রবন্ধে যৌবনকে মূলত কী হিসেবে দেখা হয়েছে?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "যৌবনের গান"
+    },
+    {
+      "answer": 1,
+      "explanation": "প্রবন্ধে মানবজীবনের আত্মবিকাশকে বৃক্ষের বেড়ে ওঠার সঙ্গে তুলনা করা হয়েছে।",
+      "id": "set005-b19",
+      "options": [
+        "বৃক্ষ রোপণই জীবনের লক্ষ্য",
+        "মানুষের জীবন বৃক্ষের মতো সৃজনশীলভাবে বিকশিত হওয়া উচিত",
+        "প্রকৃতি থেকে দূরে থাকা উচিত",
+        "জীবন ক্ষণস্থায়ী বলে উদাসীন থাকা উচিত"
+      ],
+      "question": "মোতাহের হোসেন চৌধুরীর ‘জীবন ও বৃক্ষ’ প্রবন্ধের মূল বক্তব্য কোনটি?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "জীবন ও বৃক্ষ"
+    },
+    {
+      "answer": 0,
+      "explanation": "‘গন্তব্য কাবুল’ তাঁর বিখ্যাত ভ্রমণকাহিনি ‘দেশে-বিদেশে’ থেকে নেওয়া।",
+      "id": "set005-b20",
+      "options": [
+        "দেশে-বিদেশে",
+        "চাচা-কাহিনী",
+        "পঞ্চতন্ত্র",
+        "ময়ূরকণ্ঠী"
+      ],
+      "question": "সৈয়দ মুজতবা আলীর ‘গন্তব্য কাবুল’ কোন গ্রন্থ থেকে সংকলিত?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "গন্তব্য কাবুল"
+    },
+    {
+      "answer": 3,
+      "explanation": "‘ঋতু বর্ণন’ আলাওলের ‘পদ্মাবতী’ কাব্যের অংশ।",
+      "id": "set005-b21",
+      "options": [
+        "সেকান্দরনামা",
+        "তোহফা",
+        "সতীময়না",
+        "পদ্মাবতী"
+      ],
+      "question": "আলাওলের ‘ঋতু বর্ণন’ কবিতাংশটি কোন কাব্য থেকে নেওয়া?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "ঋতু বর্ণন"
+    },
+    {
+      "answer": 2,
+      "explanation": "‘সুচেতনা’য় কবি হিংসা-অন্ধকারের যুগে মানুষের শুভ চেতনা জাগার প্রত্যাশা করেছেন।",
+      "id": "set005-b22",
+      "options": [
+        "প্রকৃতিতে ফিরে যাওয়া",
+        "নগরজীবন ত্যাগ করা",
+        "অন্ধকার ও সংকটের মধ্যেও মানবিক চেতনার আলো জাগা",
+        "অতীতের গৌরব ফিরিয়ে আনা"
+      ],
+      "question": "জীবনানন্দ দাশের ‘সুচেতনা’ কবিতায় কবির মূল প্রত্যাশা কোনটি?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সুচেতনা"
+    },
+    {
+      "answer": 0,
+      "explanation": "কবিতায় পদ্মা বাংলার প্রাণ, সৌন্দর্য ও ঐতিহ্যের প্রতীক।",
+      "id": "set005-b23",
+      "options": [
+        "বাংলার জীবন, সৌন্দর্য ও ঐতিহ্যের প্রতীক হিসেবে",
+        "শুধু ভাঙনের কারণ হিসেবে",
+        "বাণিজ্যপথ হিসেবে মাত্র",
+        "দুঃখের নদী হিসেবে"
+      ],
+      "question": "ফররুখ আহমদের ‘পদ্মা’ কবিতায় পদ্মা নদীকে মূলত কীভাবে দেখা হয়েছে?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "পদ্মা"
+    },
+    {
+      "answer": 1,
+      "explanation": "কবিতায় মা ও পূর্বপুরুষের সংগ্রাম-আত্মত্যাগকেই জাতির কিংবদন্তি বলা হয়েছে।",
+      "id": "set005-b24",
+      "options": [
+        "লোককাহিনির বর্ণনা",
+        "পূর্বপুরুষের সংগ্রাম ও আত্মত্যাগের উত্তরাধিকার",
+        "প্রকৃতির রূপ বর্ণনা",
+        "ব্যক্তিগত প্রেমের কথা"
+      ],
+      "question": "আবু জাফর ওবায়দুল্লাহর ‘আমি কিংবদন্তির কথা বলছি’ কবিতার মূল সুর কোনটি?",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "আমি কিংবদন্তির কথা বলছি"
+    },
+    {
+      "answer": 1,
+      "explanation": "The passage stresses actionable language, trusted messengers and credibility — not timing or measurements alone.",
+      "id": "set005-e01",
+      "options": [
+        "issued at least three days early",
+        "actionable, carried by trusted voices, and credible",
+        "scientific and full of measurements",
+        "broadcast only through official channels"
+      ],
+      "question": "Passage: \"When meteorologists forecast a flood three days in advance, the warning is only useful if it reaches a farmer in language he can act on. A forecast that says 'water may rise by 40 centimetres' means little; one that says 'move seedbeds to high ground before Thursday' can save a season. Researchers in Bangladesh have found that warnings travel fastest through trusted local voices — a schoolteacher, a mosque announcement, a neighbour with a radio — rather than through official messages alone. Yet speed is not enough: if the first warning proves wrong, the next one, however accurate, may be ignored. Trust, once spent, is slower to rebuild than any embankment.\" The main idea of the passage is that a flood warning works when it is —",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage"
+    },
+    {
+      "answer": 3,
+      "explanation": "'If the first warning proves wrong, the next one... may be ignored' — trust is spent.",
+      "id": "set005-e02",
+      "options": [
+        "wastes government money",
+        "floods the seedbeds anyway",
+        "slows down radio broadcasts",
+        "makes people ignore the next, real warning"
+      ],
+      "question": "Passage (flood warnings, previous question): It can be inferred that a false alarm is dangerous mainly because it —",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage"
+    },
+    {
+      "answer": 0,
+      "explanation": "Here 'spent' means used up/lost, not paid as money.",
+      "id": "set005-e03",
+      "options": [
+        "used up and lost",
+        "paid in cash",
+        "saved carefully",
+        "measured"
+      ],
+      "question": "Passage (flood warnings): The word \"spent\" in \"Trust, once spent\" is closest in meaning to —",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage"
+    },
+    {
+      "answer": 2,
+      "explanation": "The passage says warnings travel faster through local voices than official messages alone — not that official messages are useless.",
+      "id": "set005-e04",
+      "options": [
+        "a neighbour with a radio can spread a warning fast",
+        "specific advice can save a whole season",
+        "official messages by themselves are completely useless",
+        "rebuilding trust takes longer than rebuilding an embankment"
+      ],
+      "question": "Passage (flood warnings): According to the passage, all of the following are true EXCEPT —",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage"
+    },
+    {
+      "answer": 3,
+      "explanation": "shall→would, your→my, tomorrow→the next day, am→was: all four must change together.",
+      "id": "set005-e05",
+      "options": [
+        "He told me that he shall come to your house tomorrow if he is free.",
+        "He told me that he would come to your house the next day if he was free.",
+        "He said me that he would come to my house tomorrow if he was free.",
+        "He told me that he would come to my house the next day if he was free."
+      ],
+      "question": "He said to me, \"I shall come to your house tomorrow if I am free.\" — Indirect speech:",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration"
+    },
+    {
+      "answer": 0,
+      "explanation": "have lost→had lost, you→I, gave→had given, yesterday→the previous day.",
+      "id": "set005-e06",
+      "options": [
+        "She told me that she had lost the key which I had given her the previous day.",
+        "She told me that she has lost the key which I gave her yesterday.",
+        "She told me that she had lost the key which you had given her yesterday.",
+        "She told me that I had lost the key which she had given me the previous day."
+      ],
+      "question": "She said to me, \"I have lost the key which you gave me yesterday.\" — Indirect speech:",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration"
+    },
+    {
+      "answer": 2,
+      "explanation": "With neither...nor, the verb agrees with the nearer subject — 'prices' (plural) → are.",
+      "id": "set005-e07",
+      "options": [
+        "is",
+        "was",
+        "are",
+        "has been"
+      ],
+      "question": "Neither the quality nor the prices of the product ___ acceptable to the buyers.",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement"
+    },
+    {
+      "answer": 1,
+      "explanation": "The subject is 'each' (singular); 'together with...' does not change the verb → was.",
+      "id": "set005-e08",
+      "options": [
+        "were",
+        "was",
+        "are",
+        "have been"
+      ],
+      "question": "Each of the boys, together with his parents, ___ invited to the function.",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement"
+    },
+    {
+      "answer": 0,
+      "explanation": "'By + future time + for ten years' needs future perfect continuous: will have been teaching.",
+      "id": "set005-e09",
+      "options": [
+        "will have been teaching",
+        "will teach",
+        "teaches",
+        "has taught"
+      ],
+      "question": "By next June, he ___ in this school for ten years.",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb"
+    },
+    {
+      "answer": 1,
+      "explanation": "Would rather + another subject + past perfect for a past regret: had told.",
+      "id": "set005-e10",
+      "options": [
+        "tell",
+        "had told",
+        "told",
+        "would tell"
+      ],
+      "question": "I would rather you ___ me the truth yesterday.",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb"
+    },
+    {
+      "answer": 3,
+      "explanation": "A sentence beginning with 'Not only' takes inversion: did he work.",
+      "id": "set005-e11",
+      "options": [
+        "he worked",
+        "he did work",
+        "worked he",
+        "did he work"
+      ],
+      "question": "Not only ___ hard, but he also helped his classmates.",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb"
+    },
+    {
+      "answer": 2,
+      "explanation": "Bent on = determined to do something (usually harmful here).",
+      "id": "set005-e12",
+      "options": [
+        "for",
+        "to",
+        "on",
+        "with"
+      ],
+      "question": "He is bent ___ ruining his own career.",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions"
+    },
+    {
+      "answer": 2,
+      "explanation": "Absolve someone from blame/sin — the fixed collocation is 'absolved from'.",
+      "id": "set005-e13",
+      "options": [
+        "of",
+        "with",
+        "from",
+        "against"
+      ],
+      "question": "The accused was absolved ___ all blame by the court.",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions"
+    },
+    {
+      "answer": 0,
+      "explanation": "Sit on the fence = stay neutral, commit to neither side.",
+      "id": "set005-e14",
+      "options": [
+        "to remain neutral and avoid taking a side",
+        "to watch from a distance",
+        "to sit in the front row",
+        "to change sides repeatedly"
+      ],
+      "question": "During the debate he sat on the fence, refusing to support either side. 'To sit on the fence' means —",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms"
+    },
+    {
+      "answer": 1,
+      "explanation": "A storm in a teacup = great excitement over a small matter.",
+      "id": "set005-e15",
+      "options": [
+        "a serious crisis",
+        "a lot of fuss over something trivial",
+        "a sudden rainstorm",
+        "a secret meeting"
+      ],
+      "question": "Their quarrel over a missing pen was a storm in a teacup. This means it was —",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms"
+    },
+    {
+      "answer": 3,
+      "explanation": "Ephemeral = lasting a very short time; fragile (easily broken) is the trap.",
+      "id": "set005-e16",
+      "options": [
+        "eternal",
+        "transparent",
+        "fragile",
+        "short-lived"
+      ],
+      "question": "The synonym of 'ephemeral' is —",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Synonyms"
+    },
+    {
+      "answer": 3,
+      "explanation": "Frugal = careful with money; its opposite is extravagant. Economical/miserly are near-synonyms.",
+      "id": "set005-e17",
+      "options": [
+        "economical",
+        "miserly",
+        "careful",
+        "extravagant"
+      ],
+      "question": "The antonym of 'frugal' is —",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Antonyms"
+    },
+    {
+      "answer": 2,
+      "explanation": "Believe-type verbs: subject + is believed + to-infinitive → He is believed to be honest.",
+      "id": "set005-e18",
+      "options": [
+        "He is believed that he is honest.",
+        "He believed to be honest.",
+        "He is believed to be honest.",
+        "It is believed him to be honest."
+      ],
+      "question": "\"People believe that he is honest.\" — Passive voice:",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Voice"
+    },
+    {
+      "answer": 0,
+      "explanation": "Supersede is the only English word ending in -sede; the others are traps.",
+      "id": "set005-e19",
+      "options": [
+        "supersede",
+        "supercede",
+        "superseed",
+        "superceed"
+      ],
+      "question": "Which spelling is correct?",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct spelling"
+    },
+    {
+      "answer": 1,
+      "explanation": "It is time + subject + past tense (subjunctive): did.",
+      "id": "set005-e20",
+      "options": [
+        "does",
+        "did",
+        "do",
+        "has done"
+      ],
+      "question": "It is time he ___ his homework.",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures"
+    },
+    {
+      "answer": 1,
+      "explanation": "Lest is followed by should + base verb.",
+      "id": "set005-e21",
+      "options": [
+        "will",
+        "should",
+        "would",
+        "can"
+      ],
+      "question": "Walk fast lest you ___ miss the train.",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures"
+    },
+    {
+      "answer": 3,
+      "explanation": "Neither...nor takes the nearer subject 'assistants' → were. The others break agreement/comparison rules.",
+      "id": "set005-e22",
+      "options": [
+        "One of the students have lost his book.",
+        "The reason is because he was ill.",
+        "He is more smarter than his brother.",
+        "Neither the manager nor his assistants were present."
+      ],
+      "question": "Which sentence is correct?",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct sentence"
+    },
+    {
+      "answer": 2,
+      "explanation": "Misogynist hates women; misanthrope hates mankind, misogamist hates marriage.",
+      "id": "set005-e23",
+      "options": [
+        "misanthrope",
+        "misogamist",
+        "misogynist",
+        "philanthropist"
+      ],
+      "question": "A person who hates women is called a —",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "One-word substitution"
+    },
+    {
+      "answer": 0,
+      "explanation": "'Nothing' makes the statement negative, so the tag is positive: can it?",
+      "id": "set005-e24",
+      "options": [
+        "can it",
+        "can't it",
+        "doesn't it",
+        "isn't it"
+      ],
+      "question": "Nothing can stop him now, ___?",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Tag question"
+    },
+    {
+      "answer": 0,
+      "explanation": "১১ নম্বর সেক্টর (ময়মনসিংহ-টাঙ্গাইল অঞ্চল) কমান্ডার ছিলেন মেজর আবু তাহের; জিয়া ছিলেন ১ নম্বর সেক্টরে।",
+      "id": "set005-g01",
+      "options": [
+        "মেজর আবু তাহের",
+        "মেজর জিয়াউর রহমান",
+        "মেজর খালেদ মোশাররফ",
+        "মেজর সি. আর. দত্ত"
+      ],
+      "question": "মুক্তিযুদ্ধে ১১ নম্বর সেক্টরের কমান্ডার কে ছিলেন?",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "মুক্তিযুদ্ধ"
+    },
+    {
+      "answer": 2,
+      "explanation": "২৭ মার্চ ১৯৭১ চট্টগ্রামের কালুরঘাট স্বাধীন বাংলা বেতার কেন্দ্র থেকে জিয়াউর রহমান ঘোষণা পাঠ করেন।",
+      "id": "set005-g02",
+      "options": [
+        "২৬ মার্চ ১৯৭১, ঢাকা বেতার কেন্দ্র থেকে",
+        "২৫ মার্চ ১৯৭১, চট্টগ্রামের কালুরঘাট থেকে",
+        "২৭ মার্চ ১৯৭১, চট্টগ্রামের কালুরঘাট বেতার কেন্দ্র থেকে",
+        "১৭ এপ্রিল ১৯৭১, মুজিবনগর থেকে"
+      ],
+      "question": "মেজর জিয়াউর রহমান স্বাধীনতার ঘোষণা পাঠ করেন কবে ও কোথা থেকে?",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "মুক্তিযুদ্ধ/রাজনৈতিক ইতিহাস"
+    },
+    {
+      "answer": 3,
+      "explanation": "১৯৪৭ সালে ঢাকা বিশ্ববিদ্যালয়ের অধ্যাপক আবুল কাসেম তমদ্দুন মজলিস প্রতিষ্ঠা করেন।",
+      "id": "set005-g03",
+      "options": [
+        "ধীরেন্দ্রনাথ দত্ত",
+        "মওলানা ভাসানী",
+        "শামসুল হক",
+        "অধ্যাপক আবুল কাসেম"
+      ],
+      "question": "রাষ্ট্রভাষা আন্দোলনের সূচনায় ‘তমদ্দুন মজলিস’ প্রতিষ্ঠা করেন কে?",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "ভাষা আন্দোলন"
+    },
+    {
+      "answer": 1,
+      "explanation": "৩৩ = গ্রেপ্তার ও আটক; পাশাপাশি ৩১ = আইনের আশ্রয়, ৩২ = জীবন ও ব্যক্তিস্বাধীনতা।",
+      "id": "set005-g04",
+      "options": [
+        "৩১ নম্বর",
+        "৩৩ নম্বর",
+        "৩২ নম্বর",
+        "৩৫ নম্বর"
+      ],
+      "question": "গ্রেপ্তার ও আটক সম্পর্কে রক্ষাকবচ সংবিধানের কোন অনুচ্ছেদে আছে?",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংবিধান"
+    },
+    {
+      "answer": 2,
+      "explanation": "৭০ অনুচ্ছেদ: নিজ দলের বিরুদ্ধে ভোট দিলে/দল ছাড়লে আসন শূন্য হয়।",
+      "id": "set005-g05",
+      "options": [
+        "৬৬ নম্বর",
+        "৬৭ নম্বর",
+        "৭০ নম্বর",
+        "৭২ নম্বর"
+      ],
+      "question": "সংসদ সদস্যের দলত্যাগে আসন শূন্য হওয়ার বিধান (floor crossing) কোন অনুচ্ছেদে?",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংবিধান"
+    },
+    {
+      "answer": 1,
+      "explanation": "বান্দরবানের সাকা হাফং (প্রায় ১,০৫২ মি.) সর্বোচ্চ; কেওক্রাডং আগে সর্বোচ্চ মনে করা হতো।",
+      "id": "set005-g06",
+      "options": [
+        "কেওক্রাডং",
+        "সাকা হাফং",
+        "তাজিংডং",
+        "ডিম পাহাড়"
+      ],
+      "question": "বাংলাদেশের সর্বোচ্চ পর্বতশৃঙ্গ কোনটি?",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ভূগোল"
+    },
+    {
+      "answer": 0,
+      "explanation": "রংপুর বিভাগ ২০১০ সালে, ময়মনসিংহ বিভাগ ২০১৫ সালে গঠিত হয়।",
+      "id": "set005-g07",
+      "options": [
+        "রংপুর বিভাগ — ২০১০, ময়মনসিংহ বিভাগ — ২০১৫",
+        "রংপুর বিভাগ — ২০১৫, ময়মনসিংহ বিভাগ — ২০১০",
+        "রংপুর বিভাগ — ১৯৯৫, ময়মনসিংহ বিভাগ — ২০১০",
+        "রংপুর বিভাগ — ২০১০, ময়মনসিংহ বিভাগ — ১৯৯৩"
+      ],
+      "question": "কোন জুটিটি সঠিক?",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ভূগোল/বিভাগ"
+    },
+    {
+      "answer": 3,
+      "explanation": "WHO = জেনেভা, UNESCO = প্যারিস; রোমে FAO, ভিয়েনায় IAEA।",
+      "id": "set005-g08",
+      "options": [
+        "WHO — প্যারিস, UNESCO — জেনেভা",
+        "WHO — রোম, UNESCO — প্যারিস",
+        "WHO — জেনেভা, UNESCO — ভিয়েনা",
+        "WHO — জেনেভা, UNESCO — প্যারিস"
+      ],
+      "question": "WHO ও UNESCO-এর সদর দপ্তরের সঠিক জুটি কোনটি?",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "আন্তর্জাতিক সংস্থা"
+    },
+    {
+      "answer": 3,
+      "explanation": "OIC-এর সদর দপ্তর সৌদি আরবের জেদ্দায়, রাজধানী রিয়াদে নয়।",
+      "id": "set005-g09",
+      "options": [
+        "রিয়াদ",
+        "মক্কা",
+        "কায়রো",
+        "জেদ্দা"
+      ],
+      "question": "ইসলামি সহযোগিতা সংস্থা OIC-এর সদর দপ্তর কোথায়?",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "আন্তর্জাতিক সংস্থা"
+    },
+    {
+      "answer": 0,
+      "explanation": "দক্ষিণ কোরিয়া: রাজধানী সিউল, মুদ্রা ওন; ইয়েন জাপানের, ইউয়ান চীনের।",
+      "id": "set005-g10",
+      "options": [
+        "সিউল — ওন",
+        "সিউল — ইয়েন",
+        "পিয়ংইয়ং — ওন",
+        "সিউল — ইউয়ান"
+      ],
+      "question": "দক্ষিণ কোরিয়ার রাজধানী ও মুদ্রার সঠিক জুটি কোনটি?",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল/মুদ্রা"
+    },
+    {
+      "answer": 1,
+      "explanation": "এভারেস্ট নেপাল–চীন (তিব্বত) সীমান্তে অবস্থিত।",
+      "id": "set005-g11",
+      "options": [
+        "নেপাল ও ভারত",
+        "নেপাল ও চীন",
+        "ভুটান ও চীন",
+        "নেপাল ও ভুটান"
+      ],
+      "question": "মাউন্ট এভারেস্ট কোন দুটি দেশের সীমান্তে অবস্থিত?",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল"
+    },
+    {
+      "answer": 2,
+      "explanation": "রক্ত সামান্য ক্ষারীয়, pH প্রায় ৭.৩৫–৭.৪৫; নিরপেক্ষ পানির pH ৭.০।",
+      "id": "set005-g12",
+      "options": [
+        "৬.৪",
+        "৭.০",
+        "৭.৪",
+        "৮.৪"
+      ],
+      "question": "মানবদেহের রক্তের pH সাধারণত কত?",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিজ্ঞান"
+    },
+    {
+      "answer": 1,
+      "explanation": "বাইনারি হিসাবে ১ KB = ১,০২৪ বাইট (২¹⁰), ১,০০০ নয়।",
+      "id": "set005-g13",
+      "options": [
+        "১,০০০ বাইট",
+        "১,০২৪ বাইট",
+        "১,০৪৮ বাইট",
+        "৫১২ বাইট"
+      ],
+      "question": "কম্পিউটারের হিসাবে ১ কিলোবাইট (KB) সমান কত বাইট?",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "ICT"
+    },
+    {
+      "answer": 3,
+      "explanation": "১২০৪ সালে বখতিয়ার খলজি লক্ষ্মণ সেনকে পরাজিত করে নদীয়া দখল করেন।",
+      "id": "set005-g14",
+      "options": [
+        "১১৯৩ সালে, বল্লাল সেনকে",
+        "১২০৬ সালে, বিজয় সেনকে",
+        "১২২৫ সালে, দেবপালকে",
+        "১২০৪ সালে, লক্ষ্মণ সেনকে"
+      ],
+      "question": "বখতিয়ার খলজি বাংলা জয় করেন কোন সালে, কোন রাজাকে পরাজিত করে?",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "প্রাচীন/মধ্যযুগীয় বাংলা"
+    },
+    {
+      "answer": 0,
+      "explanation": "২০০০ সালের নভেম্বরে ঢাকায় ভারতের বিপক্ষে বাংলাদেশের টেস্ট অভিষেক হয়।",
+      "id": "set005-g15",
+      "options": [
+        "২০০০ সালে, ভারতের বিপক্ষে",
+        "১৯৯৯ সালে, পাকিস্তানের বিপক্ষে",
+        "২০০১ সালে, জিম্বাবুয়ের বিপক্ষে",
+        "১৯৯৭ সালে, কেনিয়ার বিপক্ষে"
+      ],
+      "question": "বাংলাদেশ প্রথম টেস্ট ক্রিকেট ম্যাচ খেলে কবে ও কার বিপক্ষে?",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "খেলাধুলা"
+    },
+    {
+      "answer": 2,
+      "explanation": "স্বাধীনতা পুরস্কার ১৯৭৭ সালে প্রবর্তিত হয়; এটি দেশের সর্বোচ্চ বেসামরিক পুরস্কার।",
+      "id": "set005-g16",
+      "options": [
+        "১৯৭২ সালে",
+        "১৯৮১ সালে",
+        "১৯৭৭ সালে",
+        "১৯৯১ সালে"
+      ],
+      "question": "বাংলাদেশে স্বাধীনতা পুরস্কার প্রবর্তিত হয় কোন সালে?",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "পুরস্কার/রাষ্ট্রীয়"
+    },
+    {
+      "answer": 2,
+      "explanation": "১৯০৫ সালে বঙ্গভঙ্গের প্রতিবাদে লেখা গানটি ‘বঙ্গদর্শন’ পত্রিকায় প্রকাশিত হয়।",
+      "id": "set005-g17",
+      "options": [
+        "সবুজপত্র",
+        "ধূমকেতু",
+        "বঙ্গদর্শন",
+        "ভারতী"
+      ],
+      "question": "‘আমার সোনার বাংলা’ গানটি প্রথম কোন পত্রিকায় প্রকাশিত হয়?",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংস্কৃতি/জাতীয় সংগীত"
+    },
+    {
+      "answer": 0,
+      "explanation": "প্রথম বিশ্বযুদ্ধ ১৯১৪–১৯১৮; ১৯৩৯–১৯৪৫ হলো দ্বিতীয় বিশ্বযুদ্ধ।",
+      "id": "set005-g18",
+      "options": [
+        "১৯১৪–১৯১৮",
+        "১৯০৫–১৯১০",
+        "১৯৩৯–১৯৪৫",
+        "১৯১৭–১৯২১"
+      ],
+      "question": "প্রথম বিশ্বযুদ্ধের সময়কাল কোনটি?",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ইতিহাস"
+    },
+    {
+      "answer": 3,
+      "explanation": "নিয়ম ×২+১, ×২+২, ×২+৩, ×২+৪ — পরেরটি ৭৪×২+৫ = ১৫৩।",
+      "id": "set005-g19",
+      "options": [
+        "148",
+        "149",
+        "155",
+        "153"
+      ],
+      "question": "ধারাটির পরের সংখ্যা কোনটি? 3, 7, 16, 35, 74, ?",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "গণিত/সিরিজ"
+    }
+  ],
+  "secondsPerQuestion": 45,
+  "title": "Set 005"
+}
