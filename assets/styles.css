@@ -67,3 +67,7 @@ ul.tight{margin:6px 0;padding-left:20px}
 ul.tight li{margin:4px 0}
 textarea{width:100%;min-height:110px;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--card);color:var(--text);font-size:14px}
 a{color:var(--accent)}
+
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin:9px 0}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:9px 13px;font-size:14px;font-weight:700;cursor:pointer;min-height:42px}
+.chip.active{background:var(--accent);color:var(--accent-text);border-color:var(--accent)}

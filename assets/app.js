@@ -3,7 +3,7 @@
 var LS_KEY = "ruPrep.v1";
 var state = {
   setsIndex: null, topicMap: null, setCache: {},
-  view: "home", attempt: null, drill: null, lastResult: null
+  view: "home", attempt: null, drill: null, lastResult: null, reviewAttempt: null, errFilter: "all", errSection: "all"
 };
 var SECTION_LABELS = { bangla: "Bangla", english: "English", gk: "GK" };
 var LETTERS = ["A", "B", "C", "D"];
@@ -77,6 +77,7 @@ function render() {
   else if (state.view === "attempt") renderAttempt(app);
   else if (state.view === "result") renderResult(app);
   else if (state.view === "errors") renderErrors(app);
+  else if (state.view === "reviewAttempt") renderReviewAttempt(app);
   else if (state.view === "drill") renderDrill(app);
   else if (state.view === "stats") renderStats(app);
   else if (state.view === "topics") renderTopics(app);
@@ -339,6 +340,69 @@ function renderResult(app) {
   };
 }
 
+
+/* Wrong-answer reading: latest status per question across attempts */
+function latestBadQuestions(store) {
+  var latest = {};
+  store.attempts.forEach(function (a) {
+    (a.perQuestion || []).forEach(function (p) {
+      latest[p.id] = { status: p.status, picked: p.picked, setTitle: a.title, at: a.at };
+    });
+  });
+  return Object.keys(latest).filter(function (id) {
+    return latest[id].status !== "correct" && store.questions[id];
+  }).map(function (id) {
+    return { q: store.questions[id], info: latest[id] };
+  }).sort(function (x, y) {
+    var order = { bangla: 0, english: 1, gk: 2 };
+    if (order[x.q.section] !== order[y.q.section]) return order[x.q.section] - order[y.q.section];
+    if (x.q.topic !== y.q.topic) return x.q.topic < y.q.topic ? -1 : 1;
+    return x.q.id < y.q.id ? -1 : 1;
+  });
+}
+function badCardHTML(item) {
+  var q = item.q, info = item.info;
+  var badge = info.status === "wrong"
+    ? '<span class="pill danger">✘ Wrong −0.25</span>'
+    : '<span class="pill warn">Skip 0</span>';
+  var opts = q.options.map(function (opt, i) {
+    var cls = "opt" + (i === q.answer ? " correct" : (info.picked === i ? " wrongpick" : ""));
+    var tag = i === q.answer ? " ✔ sothik" : (info.picked === i ? " (tomar answer)" : "");
+    return '<div class="' + cls + '"><span class="letter">' + LETTERS[i] + ".</span>" + esc(opt) + tag + "</div>";
+  }).join("");
+  return '<div class="review-q"><div class="qmeta"><span>' + SECTION_LABELS[q.section] + " · " + esc(q.topic) +
+    ' <span class="muted">(' + esc(info.setTitle) + ")</span></span>" + badge + "</div>" +
+    '<div class="qtext" style="font-size:18px">' + esc(q.question) + "</div>" + opts +
+    '<div class="rule">💡 <strong>Mone rakho:</strong> ' + esc(q.explanation) + "</div></div>";
+}
+function renderReviewAttempt(app) {
+  var rec = state.reviewAttempt;
+  if (!rec) { setView("stats"); return; }
+  var store = loadStore();
+  var qs = (rec.perQuestion || []).map(function (p) { return store.questions[p.id]; }).filter(Boolean);
+  var missing = (rec.perQuestion || []).length - qs.length;
+  app.innerHTML =
+    '<div class="card"><div class="muted">' + esc(rec.title) + " · " + new Date(rec.at).toLocaleString() + "</div>" +
+    '<div class="big">' + rec.total.marks + " / " + rec.total.maxMarks + "</div>" +
+    "<p>✔ Correct " + rec.total.correct + " · ✘ Wrong " + rec.total.wrong + " · Skip " + rec.total.skipped + "</p>" +
+    '<button class="btn secondary" id="backStats">← Stats</button>' +
+    '<button class="btn secondary" id="backErrors">Error notebook</button></div>' +
+    '<div class="card"><h2>Wrong + skipped — details shoho poro</h2>' +
+    (missing ? '<p class="muted">' + missing + ' ta question er data ei browser e nai. Set ta ekbar khulle data ashbe.</p>' : "") +
+    (rec.total.wrong + rec.total.skipped === 0 ? '<p>🎉 Ei attempt e wrong/skip nai.</p>' :
+      reviewHTML(qs, rec.perQuestion, rec.answers, true)) + "</div>" +
+    '<div class="card"><h2>Correct gula</h2><button class="btn secondary" id="showAllRev">Correct answer gulao dekho</button><div id="revAll"></div></div>';
+  $("#backStats").onclick = function () { setView("stats"); };
+  $("#backErrors").onclick = function () { setView("errors"); };
+  $("#showAllRev").onclick = function () {
+    var byId = {};
+    rec.perQuestion.forEach(function (p) { byId[p.id] = p; });
+    var correctQs = qs.filter(function (q) { return byId[q.id].status === "correct"; });
+    $("#revAll").innerHTML = correctQs.length ? reviewHTML(correctQs, rec.perQuestion, rec.answers, false) : '<p class="muted">Correct nai.</p>';
+    $("#showAllRev").hidden = true;
+  };
+}
+
 /* ---------------- Error notebook + drill ---------------- */
 function renderErrors(app) {
   var store = loadStore();
@@ -350,8 +414,36 @@ function renderErrors(app) {
     "<p>Total error: <strong>" + ids.length + "</strong> · Ajke due: <strong>" + due.length + "</strong></p>" +
     '<button class="btn" id="drillDue" ' + (due.length ? "" : "disabled") + ">Retry due errors (" + due.length + ")</button>" +
     '<button class="btn secondary" id="drillAll" ' + (ids.length ? "" : "disabled") + ">Retry all errors (" + ids.length + ")</button></div>";
+  var bad = latestBadQuestions(store);
+  var filtered = bad.filter(function (item) {
+    if (state.errFilter !== "all" && item.info.status !== state.errFilter) return false;
+    if (state.errSection !== "all" && item.q.section !== state.errSection) return false;
+    return true;
+  });
+  var wrongN = bad.filter(function (i) { return i.info.status === "wrong"; }).length;
+  var skipN = bad.length - wrongN;
+  function chip(label, active, attr, val) {
+    return '<button class="chip' + (active ? " active" : "") + '" data-' + attr + '="' + val + '">' + label + "</button>";
+  }
+  html += '<div class="card"><h2>Wrong answers poro 📖</h2>' +
+    '<p class="muted">Prottek vul/skip question ekhane details shoho ache — tomar answer, sothik answer, ar mone rakhar rule. Section ar topic onujayi sajano. Pore retry koro.</p>' +
+    "<p><strong>" + bad.length + "</strong> ta porar moto ache (✘ " + wrongN + " wrong · skip " + skipN + ")</p>" +
+    '<div class="chips">' +
+      chip("Shob (" + bad.length + ")", state.errFilter === "all", "errfilter", "all") +
+      chip("✘ Wrong (" + wrongN + ")", state.errFilter === "wrong", "errfilter", "wrong") +
+      chip("Skip (" + skipN + ")", state.errFilter === "skipped", "errfilter", "skipped") +
+    "</div>" +
+    '<div class="chips">' +
+      chip("Shob section", state.errSection === "all", "errsection", "all") +
+      chip("Bangla", state.errSection === "bangla", "errsection", "bangla") +
+      chip("English", state.errSection === "english", "errsection", "english") +
+      chip("GK", state.errSection === "gk", "errsection", "gk") +
+    "</div>" +
+    (filtered.length ? filtered.map(badCardHTML).join("") :
+      '<p class="muted">' + (bad.length ? "Ei filter e kichu nai." : "Ekhono wrong/skip nai. Set dile ekhane ashbe.") + "</p>") +
+    "</div>";
   if (ids.length) {
-    html += '<div class="card"><h3>List</h3><table><tr><th>Topic</th><th>Status</th><th>Streak</th><th>Next review</th></tr>' +
+    html += '<div class="card"><h3>Retry list</h3><table><tr><th>Topic</th><th>Status</th><th>Streak</th><th>Next review</th></tr>' +
       ids.map(function (id) {
         var q = store.questions[id], e = store.errors[id];
         if (!q) return "";
@@ -366,6 +458,12 @@ function renderErrors(app) {
   var dd = $("#drillDue"), da = $("#drillAll");
   if (dd) dd.onclick = function () { startDrill(due); };
   if (da) da.onclick = function () { startDrill(ids); };
+  app.querySelectorAll("[data-errfilter]").forEach(function (b) {
+    b.onclick = function () { state.errFilter = b.dataset.errfilter; renderErrors(app); };
+  });
+  app.querySelectorAll("[data-errsection]").forEach(function (b) {
+    b.onclick = function () { state.errSection = b.dataset.errsection; renderErrors(app); };
+  });
 }
 function startDrill(ids) {
   var store = loadStore();
@@ -454,9 +552,11 @@ function renderStats(app) {
   } else {
     html += "<h3>Attempt history</h3><table><tr><th>Set</th><th>Date</th><th>Score</th><th>✔/✘/skip</th></tr>" +
       store.attempts.slice().reverse().map(function (a) {
+        var idx = store.attempts.indexOf(a);
         return "<tr><td>" + esc(a.title) + "</td><td>" + new Date(a.at).toLocaleDateString() + "</td><td><strong>" +
-          a.total.marks + "/" + a.total.maxMarks + "</strong></td><td>" + a.total.correct + "/" + a.total.wrong + "/" + a.total.skipped + "</td></tr>";
-      }).join("") + "</table>";
+          a.total.marks + "/" + a.total.maxMarks + "</strong></td><td>" + a.total.correct + "/" + a.total.wrong + "/" + a.total.skipped +
+          '</td><td><button class="chip" data-review="' + idx + '">Wrong poro</button></td></tr>';
+      }).join("") + "</table><p class='muted'>Prottek attempt er wrong answer details shoho porte parba.</p>";
     html += "<h3>Topic accuracy</h3><p class='muted'>60% er niche = weak (lal). Kompokkhe 3 bar attempt hole weak dhora hoy.</p>" +
       "<table><tr><th>Topic</th><th>Section</th><th>Accuracy</th><th>✔/attempted</th></tr>" +
       topics.map(function (t) {
@@ -473,6 +573,13 @@ function renderStats(app) {
     '<div class="card"><h2>Reset</h2><p class="muted">Shob attempt, error ar progress muche jabe. Fera jabe na.</p>' +
     '<button class="btn danger" id="resetBtn">Reset all progress</button></div>';
   app.innerHTML = html;
+  app.querySelectorAll("[data-review]").forEach(function (b) {
+    b.onclick = function () {
+      state.reviewAttempt = store.attempts[Number(b.dataset.review)];
+      state.view = "reviewAttempt";
+      render();
+    };
+  });
   $("#copyBackup").onclick = function () {
     var box = $("#backupBox"); box.select();
     if (navigator.clipboard) navigator.clipboard.writeText(box.value).then(function () { alert("Backup copy hoyeche."); });
