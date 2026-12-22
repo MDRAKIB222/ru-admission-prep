@@ -1,0 +1,1014 @@
+{
+  "id": "set-006",
+  "number": 6,
+  "title": "Set 006",
+  "dateAdded": "2026-12-22",
+  "secondsPerQuestion": 45,
+  "questions": [
+    {
+      "id": "set006-b01",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘প্রতুল’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "অল্প",
+        "প্রচুর",
+        "দুর্লভ",
+        "সাধারণ"
+      ],
+      "answer": 1,
+      "explanation": "প্রতুল = প্রচুর/পর্যাপ্ত; বিপরীত ধারণা অপ্রতুল = অপর্যাপ্ত।"
+    },
+    {
+      "id": "set006-b02",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘অভীপ্সা’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "অনিচ্ছা",
+        "ভয়",
+        "আকাঙ্ক্ষা",
+        "অবহেলা"
+      ],
+      "answer": 2,
+      "explanation": "অভীপ্সা = পাওয়ার ইচ্ছা/আকাঙ্ক্ষা।"
+    },
+    {
+      "id": "set006-b03",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমার্থক শব্দ",
+      "question": "‘চন্দ্র’ শব্দের সমার্থক শব্দ কোনটি?",
+      "options": [
+        "ভাস্কর",
+        "পাবক",
+        "সমীরণ",
+        "শশী"
+      ],
+      "answer": 3,
+      "explanation": "শশী, সুধাকর, নিশাকর = চন্দ্র; ভাস্কর = সূর্য, পাবক = অগ্নি, সমীরণ = বাতাস।"
+    },
+    {
+      "id": "set006-b04",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিপরীত শব্দ",
+      "question": "‘অগ্রজ’ শব্দের বিপরীত শব্দ কোনটি?",
+      "options": [
+        "অনুজ",
+        "অগ্রগামী",
+        "পূর্বজ",
+        "জ্যেষ্ঠ"
+      ],
+      "answer": 0,
+      "explanation": "অগ্রজ = আগে জন্মেছে (বড় ভাই); অনুজ = পরে জন্মেছে (ছোট ভাই)।"
+    },
+    {
+      "id": "set006-b05",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘আমরণ’ কোন সমাসের উদাহরণ?",
+      "options": [
+        "দ্বন্দ্ব",
+        "অব্যয়ীভাব",
+        "বহুব্রীহি",
+        "কর্মধারয়"
+      ],
+      "answer": 1,
+      "explanation": "মরণ পর্যন্ত = আমরণ; ‘পর্যন্ত’ অর্থে আ-যোগে অব্যয়ীভাব সমাস।"
+    },
+    {
+      "id": "set006-b06",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘নিরপরাধ’ কোন সমাস?",
+      "options": [
+        "অব্যয়ীভাব",
+        "তৎপুরুষ",
+        "বহুব্রীহি",
+        "দ্বিগু"
+      ],
+      "answer": 2,
+      "explanation": "নেই অপরাধ যার = নিরপরাধ; অন্য পদের অর্থ প্রধান বলে বহুব্রীহি, অব্যয়ীভাব নয়।"
+    },
+    {
+      "id": "set006-b07",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘সঞ্চয়’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+      "options": [
+        "সন্ + চয়",
+        "সং + অয়",
+        "সম্ + অয়",
+        "সম্ + চয়"
+      ],
+      "answer": 3,
+      "explanation": "সম্ + চয় = সঞ্চয়; ম্-এর পরে চ থাকায় ম্ বদলে ঞ হয়েছে।"
+    },
+    {
+      "id": "set006-b08",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘ব্যর্থ’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+      "options": [
+        "বি + অর্থ",
+        "ব্য + অর্থ",
+        "বি + র্থ",
+        "ব্যা + অর্থ"
+      ],
+      "answer": 0,
+      "explanation": "বি + অর্থ = ব্যর্থ; ই-কারের পরে স্বরধ্বনি এলে ই বদলে য্ হয়।"
+    },
+    {
+      "id": "set006-b09",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘ইঁদুর কপালে’ বাগধারাটির অর্থ কী?",
+      "options": [
+        "অতি চালাক",
+        "হতভাগ্য",
+        "ভীরু স্বভাবের",
+        "অলস"
+      ],
+      "answer": 1,
+      "explanation": "ইঁদুর কপালে = হতভাগ্য/মন্দ কপালের লোক।"
+    },
+    {
+      "id": "set006-b10",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘ধামা চাপা দেওয়া’ বাগধারাটির অর্থ কী?",
+      "options": [
+        "ঢেকে রাখা",
+        "প্রকাশ করা",
+        "গোপন করা",
+        "অবহেলা করা"
+      ],
+      "answer": 2,
+      "explanation": "ধামা চাপা দেওয়া = কোনো বিষয় গোপন করে রাখা।"
+    },
+    {
+      "id": "set006-b11",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "কোন বানানটি শুদ্ধ?",
+      "options": [
+        "মুমুর্ষু",
+        "মূমূর্ষু",
+        "মুমূর্ষূ",
+        "মুমূর্ষু"
+      ],
+      "answer": 3,
+      "explanation": "শুদ্ধ বানান ‘মুমূর্ষু’ (মৃত্যুপ্রায়); প্রথমে হ্রস্ব উ, পরে দীর্ঘ ঊ।"
+    },
+    {
+      "id": "set006-b12",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "কোন বানানটি শুদ্ধ?",
+      "options": [
+        "স্বায়ত্তশাসন",
+        "সায়ত্তশাসন",
+        "স্বায়ত্বশাসন",
+        "স্বায়ত্তশাষন"
+      ],
+      "answer": 0,
+      "explanation": "শুদ্ধ বানান ‘স্বায়ত্তশাসন’ = স্ব + আয়ত্ত + শাসন।"
+    },
+    {
+      "id": "set006-b13",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "প্রকৃতি-প্রত্যয়",
+      "question": "‘ধার্মিক’ শব্দের প্রকৃতি-প্রত্যয় কোনটি?",
+      "options": [
+        "ধর্ম + ইক",
+        "ধার্ম + ইক",
+        "ধর্ম + ষ্ণিক",
+        "ধৃ + মিক"
+      ],
+      "answer": 2,
+      "explanation": "ধর্ম + ষ্ণিক (ইক) = ধার্মিক; ষ্ণিক প্রত্যয়ে আদি স্বরের বৃদ্ধি হয়।"
+    },
+    {
+      "id": "set006-b14",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "কারক ও বিভক্তি",
+      "question": "‘গরুতে ঘাস খায়।’ — ‘গরুতে’ কোন কারকে কোন বিভক্তি?",
+      "options": [
+        "করণে সপ্তমী",
+        "কর্তায় সপ্তমী",
+        "অধিকরণে সপ্তমী",
+        "কর্মে সপ্তমী"
+      ],
+      "answer": 1,
+      "explanation": "যে কাজ করে সে কর্তা; এখানে গরু কর্তা, তাতে সপ্তমী বিভক্তি (তে) যুক্ত হয়েছে।"
+    },
+    {
+      "id": "set006-b15",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "এক কথায় প্রকাশ",
+      "question": "‘যার কোনো শত্রু নেই’ — এক কথায় কী?",
+      "options": [
+        "অজেয়",
+        "নিরস্ত্র",
+        "অপরাজিত",
+        "অজাতশত্রু"
+      ],
+      "answer": 3,
+      "explanation": "যার শত্রু জন্মায়নি/কোনো শত্রু নেই = অজাতশত্রু।"
+    },
+    {
+      "id": "set006-b16",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "উপসর্গ",
+      "question": "‘প্রতিবাদ’ শব্দে ‘প্রতি’ উপসর্গটি কোন অর্থে ব্যবহৃত হয়েছে?",
+      "options": [
+        "বিরুদ্ধ অর্থে",
+        "সাদৃশ্য অর্থে",
+        "পশ্চাৎ অর্থে",
+        "সম্মুখ অর্থে"
+      ],
+      "answer": 0,
+      "explanation": "প্রতি উপসর্গ বিরুদ্ধ অর্থে: প্রতিবাদ, প্রতিপক্ষ; সাদৃশ্যে প্রতিমূর্তি।"
+    },
+    {
+      "id": "set006-b17",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "পদ্মা নদীর মাঝি",
+      "question": "মানিক বন্দ্যোপাধ্যায়ের ‘পদ্মা নদীর মাঝি’ উপন্যাসে হোসেন মিয়া মাঝিদের কোথায় নিয়ে যেতে চায়?",
+      "options": [
+        "আকাশগঙ্গা গ্রামে",
+        "ময়নাদ্বীপে",
+        "কেতুপুরে",
+        "আমিনপুরে"
+      ],
+      "answer": 1,
+      "explanation": "হোসেন মিয়া মাঝিদের তার গড়া ময়নাদ্বীপে বসতি গড়তে নিয়ে যেতে চায়; কুবের প্রধান চরিত্র।"
+    },
+    {
+      "id": "set006-b18",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "হাজার বছর ধরে",
+      "question": "জহির রায়হানের ‘হাজার বছর ধরে’ উপন্যাসে বৃদ্ধ মকবুলের তরুণী স্ত্রীর নাম কী?",
+      "options": [
+        "আম্বিয়া",
+        "ফাতেমা",
+        "টুনি",
+        "সালেহা"
+      ],
+      "answer": 2,
+      "explanation": "মকবুলের তরুণী স্ত্রী টুনি; গ্রামজীবনের হাজার বছরের চক্রই উপন্যাসের বিষয়।"
+    },
+    {
+      "id": "set006-b19",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "তিতাস একটি নদীর নাম",
+      "question": "অদ্বৈত মল্লবর্মণের ‘তিতাস একটি নদীর নাম’ উপন্যাসে কোন সম্প্রদায়ের জীবন প্রধানত চিত্রিত হয়েছে?",
+      "options": [
+        "কৃষক সম্প্রদায়",
+        "তাঁতি সম্প্রদায়",
+        "কুমার সম্প্রদায়",
+        "মালো (জেলে) সম্প্রদায়"
+      ],
+      "answer": 3,
+      "explanation": "তিতাসপাড়ের মালো জেলেদের জীবনসংগ্রামই উপন্যাসের কেন্দ্র।"
+    },
+    {
+      "id": "set006-b20",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সূর্য দীঘল বাড়ী",
+      "question": "আবু ইসহাকের ‘সূর্য দীঘল বাড়ী’ উপন্যাসের কেন্দ্রীয় নারী চরিত্র কে?",
+      "options": [
+        "জয়গুন",
+        "হাসু",
+        "করিমন",
+        "মায়মুনা"
+      ],
+      "answer": 0,
+      "explanation": "বিধবা জয়গুনের বেঁচে থাকার সংগ্রামই উপন্যাসের কেন্দ্র।"
+    },
+    {
+      "id": "set006-b21",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বনলতা সেন",
+      "question": "জীবনানন্দ দাশের ‘বনলতা সেন’ কবিতায় বনলতা সেন কোন শহরের বলে উল্লেখ আছে?",
+      "options": [
+        "কলকাতার",
+        "নাটোরের",
+        "ঢাকার",
+        "বরিশালের"
+      ],
+      "answer": 1,
+      "explanation": "‘নাটোরের বনলতা সেন’ — কবিতার বিখ্যাত পঙ্‌ক্তি।"
+    },
+    {
+      "id": "set006-b22",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "ঐকতান",
+      "question": "রবীন্দ্রনাথের ‘ঐকতান’ কবিতার মূল আকাঙ্ক্ষা কোনটি?",
+      "options": [
+        "প্রকৃতির রূপ বর্ণনা",
+        "অতীতের স্মৃতিচারণ",
+        "সাধারণ মানুষের জীবনের সঙ্গে কবিতার মিলন",
+        "মৃত্যুচিন্তা"
+      ],
+      "answer": 2,
+      "explanation": "কবি সাধারণ মানুষের জীবনধ্বনির সঙ্গে নিজের কবিতার ঐকতান চান।"
+    },
+    {
+      "id": "set006-b23",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "হৈমন্তী",
+      "question": "রবীন্দ্রনাথের ‘হৈমন্তী’ গল্পে হৈমন্তীর করুণ পরিণতির পেছনে প্রধান কারণ কোনটি?",
+      "options": [
+        "রোগব্যাধি",
+        "দারিদ্র্য",
+        "স্বামীর অবহেলা",
+        "যৌতুক ও শ্বশুরবাড়ির মানসিক নিপীড়ন"
+      ],
+      "answer": 3,
+      "explanation": "যৌতুকের দাবি ও শ্বশুরবাড়ির নিপীড়নেই হৈমন্তীর জীবন ভেঙে পড়ে; কথক অপু।"
+    },
+    {
+      "id": "set006-b24",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "চিলেকোঠার সেপাই",
+      "question": "আখতারুজ্জামান ইলিয়াসের ‘চিলেকোঠার সেপাই’ উপন্যাসের পটভূমি কোন সময়ের?",
+      "options": [
+        "১৯৬৯-এর গণঅভ্যুত্থান",
+        "১৯৫২-এর ভাষা আন্দোলন",
+        "১৯৭১-এর মুক্তিযুদ্ধ",
+        "১৯৪৭-এর দেশভাগ"
+      ],
+      "answer": 0,
+      "explanation": "উপন্যাসের পটভূমি ১৯৬৯-এর গণঅভ্যুত্থান; কেন্দ্রীয় চরিত্র ওসমান।"
+    },
+    {
+      "id": "set006-e01",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: \"A city street lined with trees can be several degrees cooler than a bare street nearby. Leaves shade the road, and as trees release water vapour they cool the air around them, much as sweating cools skin. Yet the benefit is uneven: wealthy neighbourhoods often have wide, leafy avenues, while poorer areas, where residents can least afford air-conditioning, frequently have the fewest trees. Planting trees is therefore not only an environmental measure but also a question of fairness.\" According to the passage, trees cool a street mainly by —",
+      "options": [
+        "blocking hot winds",
+        "shading the road and releasing water vapour",
+        "absorbing dust from the air",
+        "reducing the number of vehicles"
+      ],
+      "answer": 1,
+      "explanation": "Passage gives two mechanisms: shade + water vapour release (like sweating)."
+    },
+    {
+      "id": "set006-e02",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (city trees, previous question): It can be inferred that the writer considers tree planting a question of fairness because —",
+      "options": [
+        "trees are expensive to maintain",
+        "all neighbourhoods receive equal shade",
+        "poorer areas have fewer trees but greater need for cooling",
+        "wealthy residents dislike air-conditioning"
+      ],
+      "answer": 2,
+      "explanation": "Poorer areas have fewest trees yet can least afford AC — unequal benefit."
+    },
+    {
+      "id": "set006-e03",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (city trees): The word \"uneven\" in \"the benefit is uneven\" is closest in meaning to —",
+      "options": [
+        "rough",
+        "unexpected",
+        "temporary",
+        "unequally distributed"
+      ],
+      "answer": 3,
+      "explanation": "Uneven here = not equal across neighbourhoods."
+    },
+    {
+      "id": "set006-e04",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (city trees): According to the passage, all of the following are true EXCEPT —",
+      "options": [
+        "trees cool the air as sweating cools skin",
+        "leafy avenues are common in wealthy neighbourhoods",
+        "poorer residents easily afford air-conditioning",
+        "a tree-lined street can be cooler than a bare one"
+      ],
+      "answer": 2,
+      "explanation": "Passage says poorer residents can LEAST afford AC — the EXCEPT option reverses it."
+    },
+    {
+      "id": "set006-e05",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "He said to me, \"You had already left when I reached your house yesterday.\" — Indirect speech:",
+      "options": [
+        "He told me that I had already left when he had reached my house the previous day.",
+        "He told me that I had already left when he reached my house yesterday.",
+        "He said me that you had already left when I reached your house the previous day.",
+        "He told me that I already left when he had reached my house the previous day."
+      ],
+      "answer": 0,
+      "explanation": "Past perfect stays past perfect; yesterday -> the previous day; you->I, I->he, your->my."
+    },
+    {
+      "id": "set006-e06",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "She said, \"Alas! I have lost my purse and cannot find it anywhere.\" — Indirect speech:",
+      "options": [
+        "She exclaimed with sorrow that she lost her purse and could not find it anywhere.",
+        "She exclaimed with sorrow that she had lost her purse and could not find it anywhere.",
+        "She said with sorrow that she has lost her purse and cannot find it anywhere.",
+        "She exclaimed with sorrow that she had lost her purse and cannot find it anywhere."
+      ],
+      "answer": 1,
+      "explanation": "Present perfect -> past perfect (had lost); cannot -> could not; Alas = sorrow."
+    },
+    {
+      "id": "set006-e07",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "The manager, along with his assistants, ___ the report before the meeting.",
+      "options": [
+        "have submitted",
+        "were submitting",
+        "has submitted",
+        "are submitting"
+      ],
+      "answer": 2,
+      "explanation": "Subject is 'the manager' (singular); 'along with...' does not make it plural."
+    },
+    {
+      "id": "set006-e08",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "More than one student ___ absent from the class today.",
+      "options": [
+        "were",
+        "have been",
+        "are",
+        "is"
+      ],
+      "answer": 3,
+      "explanation": "'More than one + singular noun' takes a singular verb: is."
+    },
+    {
+      "id": "set006-e09",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "Hardly had the match started ___ it began to rain heavily.",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "answer": 0,
+      "explanation": "Hardly/Scarcely ... when; No sooner ... than. Do not mix them."
+    },
+    {
+      "id": "set006-e10",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "He behaved as though he ___ the owner of the house.",
+      "options": [
+        "is",
+        "were",
+        "has been",
+        "will be"
+      ],
+      "answer": 1,
+      "explanation": "As if/as though + unreal present -> were for all persons."
+    },
+    {
+      "id": "set006-e11",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "By the time the doctor arrived, the patient ___ .",
+      "options": [
+        "dies",
+        "has died",
+        "had died",
+        "will die"
+      ],
+      "answer": 2,
+      "explanation": "Earlier of two past actions takes past perfect: had died."
+    },
+    {
+      "id": "set006-e12",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "The committee is composed ___ teachers and students.",
+      "options": [
+        "with",
+        "from",
+        "by",
+        "of"
+      ],
+      "answer": 3,
+      "explanation": "Be composed of = made up of. (Consist of, comprise takes no preposition.)"
+    },
+    {
+      "id": "set006-e13",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "He has no aptitude ___ mathematics, though he works hard.",
+      "options": [
+        "for",
+        "in",
+        "at",
+        "to"
+      ],
+      "answer": 0,
+      "explanation": "Aptitude for a subject; good at, weak in are different patterns."
+    },
+    {
+      "id": "set006-e14",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms",
+      "question": "After years of hard work, his business finally turned the corner last year. 'To turn the corner' means —",
+      "options": [
+        "to change direction",
+        "to pass the worst stage and start improving",
+        "to close down",
+        "to move to a new place"
+      ],
+      "answer": 1,
+      "explanation": "Turn the corner = get past the difficult stage."
+    },
+    {
+      "id": "set006-e15",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms",
+      "question": "Do not count your chickens before they hatch; the result is not published yet. This warns against —",
+      "options": [
+        "being careless with money",
+        "working too slowly",
+        "assuming success before it happens",
+        "keeping secrets"
+      ],
+      "answer": 2,
+      "explanation": "Don't assume a future success as already certain."
+    },
+    {
+      "id": "set006-e16",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Synonyms",
+      "question": "The synonym of 'candid' in \"a candid reply\" is —",
+      "options": [
+        "rude",
+        "frank",
+        "clever",
+        "brief"
+      ],
+      "answer": 1,
+      "explanation": "Candid = frank, straightforward (Set 001 word recycled in context)."
+    },
+    {
+      "id": "set006-e17",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Antonyms",
+      "question": "\"The company plans to expand its business.\" The antonym of 'expand' here is —",
+      "options": [
+        "extend",
+        "enlarge",
+        "contract",
+        "spread"
+      ],
+      "answer": 2,
+      "explanation": "Expand <-> contract (Set 001 word recycled)."
+    },
+    {
+      "id": "set006-e18",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Voice",
+      "question": "\"The teacher made the students rewrite the essay.\" — Passive voice:",
+      "options": [
+        "The students were made rewrite the essay by the teacher.",
+        "The students made to rewrite the essay.",
+        "The essay was made rewrite by the students.",
+        "The students were made to rewrite the essay by the teacher."
+      ],
+      "answer": 3,
+      "explanation": "Make + object + bare infinitive becomes 'be made to + verb' in passive."
+    },
+    {
+      "id": "set006-e19",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct spelling",
+      "question": "Which spelling is correct?",
+      "options": [
+        "occassion",
+        "occasion",
+        "ocassion",
+        "occation"
+      ],
+      "answer": 1,
+      "explanation": "Occasion: double c, single s."
+    },
+    {
+      "id": "set006-e20",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "___ , he would have passed the examination.",
+      "options": [
+        "If he studied hard",
+        "Had he studied hard",
+        "If he studies hard",
+        "He had studied hard"
+      ],
+      "answer": 1,
+      "explanation": "Inverted third conditional: Had he studied = If he had studied."
+    },
+    {
+      "id": "set006-e21",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "I would rather stay at home than ___ out in this rain.",
+      "options": [
+        "to go",
+        "going",
+        "go",
+        "went"
+      ],
+      "answer": 2,
+      "explanation": "Would rather + bare infinitive ... than + bare infinitive."
+    },
+    {
+      "id": "set006-e22",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct sentence",
+      "question": "Which sentence is correct?",
+      "options": [
+        "He is one of the boys who has passed.",
+        "One of the boys have passed.",
+        "He is one of the boys who have passed.",
+        "Each of the boys have passed."
+      ],
+      "answer": 2,
+      "explanation": "'One of the boys who have...' — who refers to boys (plural)."
+    },
+    {
+      "id": "set006-e23",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "One-word substitution",
+      "question": "A person who eats both plants and meat is called an —",
+      "options": [
+        "herbivore",
+        "carnivore",
+        "omnivore",
+        "insectivore"
+      ],
+      "answer": 2,
+      "explanation": "Omnivore eats both; herbivore plants only, carnivore meat only."
+    },
+    {
+      "id": "set006-e24",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Tag question",
+      "question": "You have never been to Rajshahi, ___?",
+      "options": [
+        "haven't you",
+        "have you",
+        "did you",
+        "don't you"
+      ],
+      "answer": 1,
+      "explanation": "Never makes the statement negative, so the tag is positive: have you?"
+    },
+    {
+      "id": "set006-g01",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "মুক্তিযুদ্ধে ২ নম্বর ও ৩ নম্বর সেক্টরের কমান্ডারদের সঠিক জুটি কোনটি?",
+      "options": [
+        "২: কে এম শফিউল্লাহ, ৩: খালেদ মোশাররফ",
+        "২: খালেদ মোশাররফ, ৩: কে এম শফিউল্লাহ",
+        "২: জিয়াউর রহমান, ৩: আবু তাহের",
+        "২: আবু তাহের, ৩: জিয়াউর রহমান"
+      ],
+      "answer": 1,
+      "explanation": "২ নম্বর সেক্টর খালেদ মোশাররফ, ৩ নম্বর কে এম শফিউল্লাহ; জিয়া ১ নম্বর, আবু তাহের ১১ নম্বর।"
+    },
+    {
+      "id": "set006-g02",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বাংলাদেশের রাজনৈতিক ইতিহাস",
+      "question": "বাংলাদেশ জাতীয়তাবাদী দল (BNP) প্রতিষ্ঠিত হয় কোন সালে, কার নেতৃত্বে?",
+      "options": [
+        "১৯৭৫ সালে, জিয়াউর রহমানের নেতৃত্বে",
+        "১৯৭৭ সালে, আবদুস সাত্তারের নেতৃত্বে",
+        "১৯৭৮ সালে, জিয়াউর রহমানের নেতৃত্বে",
+        "১৯৭৯ সালে, জিয়াউর রহমানের নেতৃত্বে"
+      ],
+      "answer": 2,
+      "explanation": "BNP প্রতিষ্ঠা ১ সেপ্টেম্বর ১৯৭৮, জিয়াউর রহমানের নেতৃত্বে; বহুদলীয় রাজনীতি ফেরার ধাপ।"
+    },
+    {
+      "id": "set006-g03",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "ভাষা আন্দোলন",
+      "question": "১৯৫২ সালের ২১ ফেব্রুয়ারি শহীদদের মধ্যে ঢাকা বিশ্ববিদ্যালয়ের ছাত্র ছিলেন কে?",
+      "options": [
+        "রফিকউদ্দিন আহমদ",
+        "আবদুস সালাম",
+        "আব্দুল জব্বার",
+        "আবুল বরকত"
+      ],
+      "answer": 3,
+      "explanation": "আবুল বরকত ছিলেন ঢাকা বিশ্ববিদ্যালয়ের ছাত্র; রফিক, সালাম, জব্বার ছাত্র ছিলেন না।"
+    },
+    {
+      "id": "set006-g04",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "সংবিধান",
+      "question": "মৌলিক অধিকার বলবৎকরণের জন্য হাইকোর্ট বিভাগে যাওয়ার অধিকার সংবিধানের কোন অনুচ্ছেদে আছে?",
+      "options": [
+        "৪৪ নম্বর অনুচ্ছেদে",
+        "৩২ নম্বর অনুচ্ছেদে",
+        "২৭ নম্বর অনুচ্ছেদে",
+        "৭০ নম্বর অনুচ্ছেদে"
+      ],
+      "answer": 0,
+      "explanation": "অনুচ্ছেদ ৪৪ = মৌলিক অধিকার বলবৎকরণ; ৩২ = জীবন ও ব্যক্তি-স্বাধীনতা, ২৭ = আইনের দৃষ্টিতে সমতা।"
+    },
+    {
+      "id": "set006-g05",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "সংবিধান/রাজনৈতিক ইতিহাস",
+      "question": "সংসদীয় শাসনব্যবস্থা পুনঃপ্রবর্তিত হয় সংবিধানের কোন সংশোধনীর মাধ্যমে, কোন সালে?",
+      "options": [
+        "চতুর্থ সংশোধনী, ১৯৭৫",
+        "দ্বাদশ সংশোধনী, ১৯৯১",
+        "ত্রয়োদশ সংশোধনী, ১৯৯৬",
+        "পঞ্চদশ সংশোধনী, ২০১১"
+      ],
+      "answer": 1,
+      "explanation": "দ্বাদশ সংশোধনী (১৯৯১) সংসদীয় ব্যবস্থা ফিরিয়ে আনে; চতুর্থ (১৯৭৫) রাষ্ট্রপতি-শাসিত করেছিল, ত্রয়োদশ (১৯৯৬) তত্ত্বাবধায়ক সরকার।"
+    },
+    {
+      "id": "set006-g06",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বাংলাদেশের ভূগোল",
+      "question": "বাংলাদেশের একমাত্র পাহাড়ি দ্বীপ কোনটি?",
+      "options": [
+        "সেন্টমার্টিন",
+        "কুতুবদিয়া",
+        "মহেশখালী",
+        "নিঝুম দ্বীপ"
+      ],
+      "answer": 2,
+      "explanation": "মহেশখালী (কক্সবাজার) বাংলাদেশের একমাত্র পাহাড়ি দ্বীপ।"
+    },
+    {
+      "id": "set006-g07",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বাংলাদেশের ভূগোল/নদী",
+      "question": "কর্ণফুলী নদীর উৎপত্তিস্থল ও মোহনার সঠিক জুটি কোনটি?",
+      "options": [
+        "আসামের পাহাড় — মেঘনা মোহনা",
+        "সিকিম হিমালয় — যমুনা",
+        "ত্রিপুরার পাহাড় — ফেনী নদী",
+        "মিজোরামের লুসাই পাহাড় — বঙ্গোপসাগর (চট্টগ্রাম)"
+      ],
+      "answer": 3,
+      "explanation": "কর্ণফুলী মিজোরামের লুসাই পাহাড় থেকে এসে চট্টগ্রামের কাছে বঙ্গোপসাগরে পড়ে; হালদা এর উপনদী।"
+    },
+    {
+      "id": "set006-g08",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "আন্তর্জাতিক দিবস",
+      "question": "আন্তর্জাতিক নারী দিবস ও মানবাধিকার দিবসের সঠিক জুটি কোনটি?",
+      "options": [
+        "নারী দিবস ৮ মার্চ, মানবাধিকার দিবস ১০ ডিসেম্বর",
+        "নারী দিবস ৮ মার্চ, মানবাধিকার দিবস ২৪ অক্টোবর",
+        "নারী দিবস ১২ আগস্ট, মানবাধিকার দিবস ১০ ডিসেম্বর",
+        "নারী দিবস ৭ এপ্রিল, মানবাধিকার দিবস ৫ জুন"
+      ],
+      "answer": 0,
+      "explanation": "৮ মার্চ নারী দিবস, ১০ ডিসেম্বর মানবাধিকার দিবস; ২৪ অক্টোবর জাতিসংঘ দিবস, ৫ জুন পরিবেশ দিবস।"
+    },
+    {
+      "id": "set006-g09",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ভূগোল/প্রণালী",
+      "question": "বেরিং প্রণালী ও পক প্রণালীর সঠিক জুটি কোনটি?",
+      "options": [
+        "বেরিং: ইংল্যান্ড–ফ্রান্স, পক: ভারত–শ্রীলঙ্কা",
+        "বেরিং: রাশিয়া–আলাস্কা, পক: ভারত–শ্রীলঙ্কা",
+        "বেরিং: রাশিয়া–আলাস্কা, পক: ইরান–ওমান",
+        "বেরিং: তুরস্কের দুই পাশ, পক: ভারত–শ্রীলঙ্কা"
+      ],
+      "answer": 1,
+      "explanation": "বেরিং = রাশিয়া–আলাস্কা, পক = ভারত–শ্রীলঙ্কা; ইংল্যান্ড–ফ্রান্স ডোভার, ইরান–ওমান হরমুজ।"
+    },
+    {
+      "id": "set006-g10",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "আন্তর্জাতিক সংস্থা",
+      "question": "IMF ও WTO-এর সদর দপ্তরের সঠিক জুটি কোনটি?",
+      "options": [
+        "IMF জেনেভা, WTO ওয়াশিংটন",
+        "IMF নিউইয়র্ক, WTO জেনেভা",
+        "IMF ওয়াশিংটন, WTO জেনেভা",
+        "IMF ওয়াশিংটন, WTO প্যারিস"
+      ],
+      "answer": 2,
+      "explanation": "ওয়াশিংটন = IMF + বিশ্বব্যাংক; জেনেভা = WHO, ILO, WTO; প্যারিস = UNESCO।"
+    },
+    {
+      "id": "set006-g11",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ভূগোল/মুদ্রা",
+      "question": "মালয়েশিয়ার রাজধানী ও মুদ্রার সঠিক জুটি কোনটি?",
+      "options": [
+        "জাকার্তা — রুপিয়া",
+        "ব্যাংকক — বাথ",
+        "ম্যানিলা — পেসো",
+        "কুয়ালালামপুর — রিঙ্গিত"
+      ],
+      "answer": 3,
+      "explanation": "মালয়েশিয়া: কুয়ালালামপুর — রিঙ্গিত; ইন্দোনেশিয়া রুপিয়া, থাইল্যান্ড বাথ, ফিলিপাইন পেসো।"
+    },
+    {
+      "id": "set006-g12",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ভূগোল",
+      "question": "বিশ্বের বৃহত্তম উষ্ণ মরুভূমি কোনটি?",
+      "options": [
+        "সাহারা",
+        "গোবি",
+        "থর",
+        "আরব মরুভূমি"
+      ],
+      "answer": 0,
+      "explanation": "সাহারা (উত্তর আফ্রিকা) বৃহত্তম উষ্ণ মরুভূমি; অ্যান্টার্কটিকা মেরু মরুভূমি হিসেবে আরও বড়।"
+    },
+    {
+      "id": "set006-g13",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিজ্ঞান",
+      "question": "স্কার্ভি রোগ ও রাতকানা রোগের সঙ্গে জড়িত ভিটামিনের সঠিক জুটি কোনটি?",
+      "options": [
+        "স্কার্ভি–ভিটামিন D, রাতকানা–ভিটামিন C",
+        "স্কার্ভি–ভিটামিন C, রাতকানা–ভিটামিন A",
+        "স্কার্ভি–ভিটামিন A, রাতকানা–ভিটামিন C",
+        "স্কার্ভি–ভিটামিন B, রাতকানা–ভিটামিন D"
+      ],
+      "answer": 1,
+      "explanation": "ভিটামিন C-এর অভাবে স্কার্ভি, ভিটামিন A-এর অভাবে রাতকানা; D-এর অভাবে রিকেটস।"
+    },
+    {
+      "id": "set006-g14",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "ICT",
+      "question": "RAM ও ROM সম্পর্কে সঠিক জুটি কোনটি?",
+      "options": [
+        "RAM স্থায়ী, ROM অস্থায়ী",
+        "দুটোই স্থায়ী",
+        "RAM অস্থায়ী (volatile), ROM স্থায়ী (non-volatile)",
+        "দুটোই অস্থায়ী"
+      ],
+      "answer": 2,
+      "explanation": "বিদ্যুৎ গেলে RAM-এর তথ্য মুছে যায় (volatile); ROM-এর তথ্য থাকে (non-volatile)।"
+    },
+    {
+      "id": "set006-g15",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "প্রাচীন বাংলা",
+      "question": "কৈবর্ত বিদ্রোহ কার নেতৃত্বে, কোন পাল রাজার আমলে হয়েছিল?",
+      "options": [
+        "দিব্যের নেতৃত্বে, দ্বিতীয় মহীপালের আমলে",
+        "গোপালের নেতৃত্বে, ধর্মপালের আমলে",
+        "দিব্যের নেতৃত্বে, দেবপালের আমলে",
+        "রামপালের নেতৃত্বে, দ্বিতীয় মহীপালের আমলে"
+      ],
+      "answer": 0,
+      "explanation": "কৈবর্ত বিদ্রোহের নেতা দিব্য, পাল রাজা দ্বিতীয় মহীপালের আমলে; পরে রামপাল বরেন্দ্র পুনরুদ্ধার করেন।"
+    },
+    {
+      "id": "set006-g16",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "খেলাধুলা",
+      "question": "বাংলাদেশ প্রথম ওয়ানডে (ODI) জয় পায় কবে, কার বিপক্ষে?",
+      "options": [
+        "১৯৯৭ সালে, স্কটল্যান্ডের বিপক্ষে",
+        "১৯৯৯ সালে, পাকিস্তানের বিপক্ষে",
+        "২০০০ সালে, ভারতের বিপক্ষে",
+        "১৯৯৮ সালে, কেনিয়ার বিপক্ষে"
+      ],
+      "answer": 3,
+      "explanation": "প্রথম ODI জয় ১৭ মে ১৯৯৮, কেনিয়ার বিপক্ষে (হায়দরাবাদ); ১৯৯৯ বিশ্বকাপে পাকিস্তানকে হারানো ছিল বিখ্যাত জয়, প্রথম নয়।"
+    },
+    {
+      "id": "set006-g17",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "অর্থনীতি",
+      "question": "বাংলাদেশের অর্থবছর (fiscal year) কোন সময়কাল?",
+      "options": [
+        "১ জানুয়ারি — ৩১ ডিসেম্বর",
+        "১ জুলাই — ৩০ জুন",
+        "১ এপ্রিল — ৩১ মার্চ",
+        "১ বৈশাখ — ৩০ চৈত্র"
+      ],
+      "answer": 1,
+      "explanation": "বাংলাদেশের অর্থবছর ১ জুলাই থেকে পরের বছরের ৩০ জুন পর্যন্ত।"
+    },
+    {
+      "id": "set006-g18",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "রাজশাহী বিশ্ববিদ্যালয়",
+      "question": "ঢাকা বিশ্ববিদ্যালয় ও রাজশাহী বিশ্ববিদ্যালয় প্রতিষ্ঠার সঠিক জুটি কোনটি?",
+      "options": [
+        "ঢাকা ১৯২১, রাজশাহী ১৯৫৩",
+        "ঢাকা ১৯২১, রাজশাহী ১৯৬১",
+        "ঢাকা ১৯০৫, রাজশাহী ১৯৫৩",
+        "ঢাকা ১৯২১, রাজশাহী ১৯৪৭"
+      ],
+      "answer": 0,
+      "explanation": "ঢাকা বিশ্ববিদ্যালয় ১৯২১, রাজশাহী বিশ্ববিদ্যালয় ১৯৫৩ — দেশের দ্বিতীয় প্রাচীনতম বিশ্ববিদ্যালয়।"
+    },
+    {
+      "id": "set006-g19",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "গণিত/সিরিজ",
+      "question": "ধারাটির পরের সংখ্যা কোনটি? 2, 9, 28, 65, 126, ?",
+      "options": [
+        "180",
+        "217",
+        "200",
+        "243"
+      ],
+      "answer": 1,
+      "explanation": "প্রতিটি n³+1: 1³+1=2, 2³+1=9, 3³+1=28, 4³+1=65, 5³+1=126, তাই 6³+1=217।"
+    }
+  ]
+}
