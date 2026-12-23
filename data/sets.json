@@ -49,6 +49,14 @@
       "file": "data/set-006.json",
       "questionCount": 67,
       "status": "available"
+    },
+    {
+      "id": "set-007",
+      "number": 7,
+      "title": "Set 007",
+      "file": "data/set-007.json",
+      "questionCount": 80,
+      "status": "available"
     }
   ],
   "targetQuestions": 4000

@@ -1,0 +1,1209 @@
+{
+  "id": "set-007",
+  "number": 7,
+  "title": "Set 007",
+  "dateAdded": "2026-12-23",
+  "secondsPerQuestion": 45,
+  "questions": [
+    {
+      "id": "set007-b01",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘নিরবচ্ছিন্ন’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "সাময়িক",
+        "খণ্ডিত",
+        "বিরল",
+        "অবিরাম"
+      ],
+      "answer": 3,
+      "explanation": "নিরবচ্ছিন্ন = ছেদহীন, অবিরাম; বিপরীত ধারণা বিচ্ছিন্ন।"
+    },
+    {
+      "id": "set007-b02",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘প্রতিপত্তি’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "দুর্বলতা",
+        "অনীহা",
+        "প্রভাব ও মর্যাদা",
+        "দারিদ্র্য"
+      ],
+      "answer": 2,
+      "explanation": "প্রতিপত্তি = প্রভাব-প্রতিষ্ঠা, ক্ষমতা ও মর্যাদা।"
+    },
+    {
+      "id": "set007-b03",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমার্থক শব্দ",
+      "question": "‘অগ্নি’ শব্দের সমার্থক শব্দ কোনটি নয়?",
+      "options": [
+        "পাবক",
+        "অনল",
+        "হুতাশন",
+        "সমীরণ"
+      ],
+      "answer": 3,
+      "explanation": "অনল, পাবক, হুতাশন = আগুন; সমীরণ = বায়ু/বাতাস।"
+    },
+    {
+      "id": "set007-b04",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিপরীত শব্দ",
+      "question": "‘উৎকর্ষ’ শব্দের বিপরীত শব্দ কোনটি?",
+      "options": [
+        "উন্নতি",
+        "অপকর্ষ",
+        "প্রসার",
+        "স্থিতি"
+      ],
+      "answer": 1,
+      "explanation": "উৎকর্ষ = উন্নতি/শ্রেষ্ঠতা; বিপরীত অপকর্ষ = অবনতি।"
+    },
+    {
+      "id": "set007-b05",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘বীণাপাণি’ শব্দটি কোন সমাসের উদাহরণ?",
+      "options": [
+        "বহুব্রীহি",
+        "দ্বন্দ্ব",
+        "কর্মধারয়",
+        "তৎপুরুষ"
+      ],
+      "answer": 0,
+      "explanation": "বীণা পাণিতে যাঁর = বীণাপাণি (সরস্বতী); অন্য পদের অর্থ প্রধান, তাই বহুব্রীহি।"
+    },
+    {
+      "id": "set007-b06",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘মনমাঝি’ শব্দটি কোন সমাসের উদাহরণ?",
+      "options": [
+        "দ্বিগু",
+        "রূপক কর্মধারয়",
+        "অব্যয়ীভাব",
+        "উপমিত কর্মধারয়"
+      ],
+      "answer": 1,
+      "explanation": "মন রূপ মাঝি = মনমাঝি; অভেদ কল্পনা থাকায় রূপক কর্মধারয়।"
+    },
+    {
+      "id": "set007-b07",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘সংস্কার’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+      "options": [
+        "সম + স্কার",
+        "সন্ + কার",
+        "সম্ + কার",
+        "সং + কার"
+      ],
+      "answer": 2,
+      "explanation": "সম্ + কার = সংস্কার; এখানে ‘স’ আগম হয়েছে।"
+    },
+    {
+      "id": "set007-b08",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘দুর্যোগ’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+      "options": [
+        "দু + র্যোগ",
+        "দুর + যোগ",
+        "দুঃ + যোগ",
+        "দুঃ + যুগ"
+      ],
+      "answer": 2,
+      "explanation": "দুঃ + যোগ = দুর্যোগ; বিসর্গের জায়গায় ‘র’ হয়েছে।"
+    },
+    {
+      "id": "set007-b09",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘তাসের ঘর’ বাগধারাটির অর্থ কী?",
+      "options": [
+        "মজবুত ভিত্তি",
+        "জুয়ার আড্ডা",
+        "ক্ষণস্থায়ী ও ভঙ্গুর বস্তু",
+        "গোপন পরিকল্পনা"
+      ],
+      "answer": 2,
+      "explanation": "তাসের ঘর = যা সহজেই ভেঙে পড়ে, ক্ষণস্থায়ী বস্তু।"
+    },
+    {
+      "id": "set007-b10",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘গা ঢাকা দেওয়া’ বাগধারাটির অর্থ কী?",
+      "options": [
+        "পোশাক পরা",
+        "আত্মগোপন করা",
+        "ঘুমিয়ে পড়া",
+        "অসুস্থ হওয়া"
+      ],
+      "answer": 1,
+      "explanation": "গা ঢাকা দেওয়া = লুকিয়ে থাকা, আত্মগোপন করা।"
+    },
+    {
+      "id": "set007-b11",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "কোন বানানটি শুদ্ধ?",
+      "options": [
+        "মুহূর্ত",
+        "মুহূত্ত",
+        "মুহর্ত",
+        "মুহুর্ত"
+      ],
+      "answer": 0,
+      "explanation": "শুদ্ধ বানান মুহূর্ত — ‘হূ’ দীর্ঘ ঊ-কারযুক্ত।"
+    },
+    {
+      "id": "set007-b12",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "কোন বানানটি শুদ্ধ?",
+      "options": [
+        "আকাংখা",
+        "আকাঙ্খা",
+        "আকাঙ্ক্ষা",
+        "আকাংক্ষা"
+      ],
+      "answer": 2,
+      "explanation": "শুদ্ধ বানান আকাঙ্ক্ষা — ঙ্ক্ষ যুক্তবর্ণ হবে।"
+    },
+    {
+      "id": "set007-b13",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "প্রকৃতি-প্রত্যয়",
+      "question": "‘করণীয়’ শব্দের প্রকৃতি-প্রত্যয় কোনটি?",
+      "options": [
+        "কর্ + অনীয়",
+        "কৃ + ণীয়",
+        "করণ + ঈয়",
+        "কৃ + অনীয়"
+      ],
+      "answer": 3,
+      "explanation": "করণীয় = √কৃ + অনীয় (যা করা উচিত)।"
+    },
+    {
+      "id": "set007-b14",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "কারক ও বিভক্তি",
+      "question": "‘শিশুটি বাবাকে ভয় পায়।’ — ‘বাবাকে’ কোন কারক?",
+      "options": [
+        "সম্প্রদান কারক",
+        "করণ কারক",
+        "কর্মকারক",
+        "অপাদান কারক"
+      ],
+      "answer": 3,
+      "explanation": "ভয়ের উৎস বাবা, তাই ‘বাবাকে’ অপাদান কারক।"
+    },
+    {
+      "id": "set007-b15",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "এক কথায় প্রকাশ",
+      "question": "‘যা পূর্বে ছিল, এখন নেই’ — এক কথায় কী?",
+      "options": [
+        "অভূতপূর্ব",
+        "চিরন্তন",
+        "ভূতপূর্ব",
+        "ক্ষণস্থায়ী"
+      ],
+      "answer": 2,
+      "explanation": "ভূতপূর্ব = আগে ছিল এখন নেই; অভূতপূর্ব = আগে কখনো ঘটেনি।"
+    },
+    {
+      "id": "set007-b16",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "উপসর্গ",
+      "question": "‘অভিযান’ শব্দে ‘অভি’ উপসর্গটি কোন অর্থে ব্যবহৃত হয়েছে?",
+      "options": [
+        "সহিত অর্থে",
+        "সম্মুখে/দিকে অর্থে",
+        "বিপরীত অর্থে",
+        "অভাব অর্থে"
+      ],
+      "answer": 1,
+      "explanation": "অভিযান = সম্মুখের দিকে যাত্রা; ‘অভি’ এখানে দিকে/সম্মুখে অর্থে।"
+    },
+    {
+      "id": "set007-b17",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "পারিভাষিক শব্দ",
+      "question": "‘Audit’ শব্দের বাংলা পারিভাষিক রূপ কোনটি?",
+      "options": [
+        "মূল্যায়ন",
+        "তদন্ত",
+        "নিরীক্ষা",
+        "পরিদর্শন"
+      ],
+      "answer": 2,
+      "explanation": "Audit = হিসাব নিরীক্ষা; পরিদর্শন = inspection।"
+    },
+    {
+      "id": "set007-b18",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "ধ্বনি ও বর্ণ",
+      "question": "‘ক্ষ’ যুক্তবর্ণটি কোন দুটি বর্ণের সমন্বয়ে গঠিত?",
+      "options": [
+        "ক + স",
+        "খ + ষ",
+        "ক + ষ",
+        "ক্ষ + অ"
+      ],
+      "answer": 2,
+      "explanation": "ক্ষ = ক + ষ; উচ্চারণে অনেক সময় ‘ক্খ’ শোনালেও গঠন ক+ষ।"
+    },
+    {
+      "id": "set007-b19",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "গৃহ",
+      "question": "রোকেয়া সাখাওয়াত হোসেনের ‘গৃহ’ প্রবন্ধের মূল বক্তব্য কোনটি?",
+      "options": [
+        "গ্রামজীবনের সরলতা",
+        "গৃহনির্মাণের কৌশল",
+        "নারীর নিজস্ব গৃহ ও আত্মমর্যাদার অধিকার",
+        "যৌথ পরিবারের সুবিধা"
+      ],
+      "answer": 2,
+      "explanation": "‘গৃহ’-তে রোকেয়া নারীর নিজের গৃহ ও স্বাধীন মর্যাদার দাবি তুলেছেন।"
+    },
+    {
+      "id": "set007-b20",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "আহ্বান",
+      "question": "‘আহ্বান’ গল্পের লেখক কে?",
+      "options": [
+        "বিভূতিভূষণ বন্দ্যোপাধ্যায়",
+        "তারাশঙ্কর বন্দ্যোপাধ্যায়",
+        "মানিক বন্দ্যোপাধ্যায়",
+        "শরৎচন্দ্র চট্টোপাধ্যায়"
+      ],
+      "answer": 0,
+      "explanation": "‘আহ্বান’ বিভূতিভূষণ বন্দ্যোপাধ্যায়ের গল্প; বৃদ্ধার স্নেহের ডাকই এর কেন্দ্র।"
+    },
+    {
+      "id": "set007-b21",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "মানব ধর্ম",
+      "question": "লালন শাহের ‘মানব ধর্ম’ গানে মূলত কোন ধারণা প্রকাশ পেয়েছে?",
+      "options": [
+        "জাতপাতের ঊর্ধ্বে মানবধর্মই বড়",
+        "গুরুবাদই একমাত্র সত্য",
+        "সংসার ত্যাগই ধর্ম",
+        "ধর্মীয় আচারই মুক্তির পথ"
+      ],
+      "answer": 0,
+      "explanation": "লালন জাত-ধর্মের ভেদের ঊর্ধ্বে মানুষের ধর্মকেই বড় বলেছেন।"
+    },
+    {
+      "id": "set007-b22",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "লোক-লোকান্তর",
+      "question": "‘লোক লোকান্তর’ (১৯৬৩) কোন কবির প্রথম কাব্যগ্রন্থ?",
+      "options": [
+        "আল মাহমুদ",
+        "নির্মলেন্দু গুণ",
+        "শামসুর রাহমান",
+        "হেলাল হাফিজ"
+      ],
+      "answer": 0,
+      "explanation": "আল মাহমুদের প্রথম কাব্যগ্রন্থ ‘লোক লোকান্তর’ (১৯৬৩)।"
+    },
+    {
+      "id": "set007-b23",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "অপরিচিতা",
+      "question": "‘অপরিচিতা’ গল্পের শেষে কল্যাণী কোন সিদ্ধান্তে অটল থাকে?",
+      "options": [
+        "অনুপমকে বিয়ে করে",
+        "বিয়ে না করে দেশসেবা ও শিক্ষায় আত্মনিয়োগ করে",
+        "অন্য পাত্রকে বিয়ে করে",
+        "সংসার ছেড়ে সন্ন্যাস নেয়"
+      ],
+      "answer": 1,
+      "explanation": "কল্যাণী বিয়ে প্রত্যাখ্যান করে মাতৃমন্দিরে শিক্ষা ও দেশসেবায় জীবন দেয়।"
+    },
+    {
+      "id": "set007-b24",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিলাসী",
+      "question": "‘বিলাসী’ গল্পে বিলাসীর পরিণতি কী হয়?",
+      "options": [
+        "মৃত্যুঞ্জয়ের মৃত্যুর পর সে আত্মহত্যা করে",
+        "সে গ্রাম ছেড়ে চলে যায়",
+        "সে আবার বিয়ে করে",
+        "সে সাপুড়ের দলে যোগ দেয়"
+      ],
+      "answer": 0,
+      "explanation": "সাপের কামড়ে মৃত্যুঞ্জয় মারা গেলে বিলাসী বিষপানে আত্মহত্যা করে।"
+    },
+    {
+      "id": "set007-b25",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিদ্রোহী",
+      "question": "নজরুলের ‘বিদ্রোহী’ কবিতা প্রথম কোন পত্রিকায় প্রকাশিত হয়?",
+      "options": [
+        "সবুজপত্র",
+        "বিজলী",
+        "লাঙল",
+        "ধূমকেতু"
+      ],
+      "answer": 1,
+      "explanation": "‘বিদ্রোহী’ প্রথম প্রকাশিত হয় সাপ্তাহিক ‘বিজলী’-তে (৬ জানুয়ারি ১৯২২); পরে ‘অগ্নিবীণা’-য় সংকলিত।"
+    },
+    {
+      "id": "set007-b26",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সোনার তরী",
+      "question": "‘সোনার তরী’ কবিতাটি রবীন্দ্রনাথের কোন কাব্যগ্রন্থে সংকলিত?",
+      "options": [
+        "বলাকা",
+        "চিত্রা",
+        "সোনার তরী",
+        "ক্ষণিকা"
+      ],
+      "answer": 2,
+      "explanation": "কবিতাটি ‘সোনার তরী’ (১৮৯৪) কাব্যগ্রন্থের নাম-কবিতা।"
+    },
+    {
+      "id": "set007-b27",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "রেইনকোট",
+      "question": "‘রেইনকোট’ গল্পের শেষে বৃষ্টিতে ভিজে নুরুল হুদার মধ্যে কী জাগে?",
+      "options": [
+        "ঢাকা ছাড়ার পরিকল্পনা",
+        "মিন্টুর প্রতি রাগ",
+        "চাকরি ছাড়ার ইচ্ছা",
+        "মুক্তিযুদ্ধে যোগ দেওয়ার আকাঙ্ক্ষা ও সাহস"
+      ],
+      "answer": 3,
+      "explanation": "মিন্টুর রেইনকোট পরে ভিজতে ভিজতে নুরুল হুদার মধ্যে মুক্তিযুদ্ধে যোগের সাহস জাগে।"
+    },
+    {
+      "id": "set007-b28",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "লালসালু",
+      "question": "‘লালসালু’ উপন্যাসে মজিদের ক্ষমতার ভিত্তি কী?",
+      "options": [
+        "জমিদারি সম্পত্তি",
+        "শিক্ষাগত যোগ্যতা",
+        "রাজনৈতিক দল",
+        "অজ্ঞাত কবরকে মাজার বানিয়ে ধর্মব্যবসা"
+      ],
+      "answer": 3,
+      "explanation": "মজিদ অজ্ঞাত কবরকে পীরের মাজার সাজিয়ে ধর্মের নামে গ্রামে ক্ষমতা কায়েম করে।"
+    },
+    {
+      "id": "set007-e01",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: \"In the dry Barind tract, farmers once saved seed from their own harvest, choosing the hardiest plants each year. When hybrid seed arrived, yields rose, but the seed could not be replanted with the same result, so farmers had to buy fresh seed every season. A community seed bank now collects local varieties from older farmers, stores them in clay pots with neem leaves to keep insects away, and lends them out at sowing time. Borrowers return twice the amount after harvest. The bank does not reject hybrid seed; it simply keeps a local alternative alive, so that a failed market or a drought does not leave a family with nothing to sow.\" What is the main idea of the passage?",
+      "options": [
+        "Neem leaves are better than chemical insecticides",
+        "A community seed bank keeps local seed varieties available as a safeguard",
+        "Older farmers know more than young farmers",
+        "Hybrid seed should be banned in the Barind tract"
+      ],
+      "answer": 1,
+      "explanation": "The bank keeps a local alternative alive; it does not reject hybrid seed."
+    },
+    {
+      "id": "set007-e02",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (seed bank, previous question): Why do borrowers return twice the amount of seed?",
+      "options": [
+        "To pay interest to the bank owners",
+        "So that the stock grows and can cover losses and more borrowers",
+        "Because hybrid seed is expensive",
+        "To feed the insects kept away by neem"
+      ],
+      "answer": 1,
+      "explanation": "Returning double keeps the stock growing so more families can borrow."
+    },
+    {
+      "id": "set007-e03",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (seed bank): The word \"hardiest\" is closest in meaning to —",
+      "options": [
+        "most able to survive difficult conditions",
+        "most expensive",
+        "earliest to ripen",
+        "tallest"
+      ],
+      "answer": 0,
+      "explanation": "Hardy = strong and able to survive harsh conditions."
+    },
+    {
+      "id": "set007-e04",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (seed bank): According to the passage, all of the following are true EXCEPT —",
+      "options": [
+        "Farmers once saved seed from their own harvest",
+        "Seed is stored in clay pots with neem leaves",
+        "The bank forbids farmers to use hybrid seed",
+        "Hybrid seed cannot be replanted with the same result"
+      ],
+      "answer": 2,
+      "explanation": "The passage says the bank does not reject hybrid seed."
+    },
+    {
+      "id": "set007-e05",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "He said, \"I will finish the work tomorrow.\" The indirect speech is —",
+      "options": [
+        "He said that he would finish the work tomorrow.",
+        "He said that I would finish the work the next day.",
+        "He said that he will finish the work tomorrow.",
+        "He said that he would finish the work the next day."
+      ],
+      "answer": 3,
+      "explanation": "will → would and tomorrow → the next day in indirect speech."
+    },
+    {
+      "id": "set007-e06",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "\"Why did you not come yesterday?\" she asked me. The indirect speech is —",
+      "options": [
+        "She asked me why I had not come the previous day.",
+        "She asked me why you had not come yesterday.",
+        "She asked me why I did not come yesterday.",
+        "She asked me why had I not come the previous day."
+      ],
+      "answer": 0,
+      "explanation": "Question word + subject + verb order; past simple → past perfect, yesterday → the previous day."
+    },
+    {
+      "id": "set007-e07",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "The number of applicants ___ risen sharply this year.",
+      "options": [
+        "were",
+        "has",
+        "are",
+        "have"
+      ],
+      "answer": 1,
+      "explanation": "'The number of' takes a singular verb; 'a number of' takes plural."
+    },
+    {
+      "id": "set007-e08",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "The jury ___ divided in their opinions.",
+      "options": [
+        "were",
+        "was",
+        "has",
+        "is"
+      ],
+      "answer": 0,
+      "explanation": "When members act separately (divided opinions), 'jury' takes a plural verb."
+    },
+    {
+      "id": "set007-e09",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "By the time we reached the station, the train ___.",
+      "options": [
+        "leaves",
+        "had left",
+        "has left",
+        "left"
+      ],
+      "answer": 1,
+      "explanation": "The earlier of two past actions takes the past perfect."
+    },
+    {
+      "id": "set007-e10",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "If I ___ you, I would not sign that paper.",
+      "options": [
+        "am",
+        "were",
+        "was",
+        "had been"
+      ],
+      "answer": 1,
+      "explanation": "Unreal condition: 'If I were you' is the fixed form."
+    },
+    {
+      "id": "set007-e11",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "He speaks as if he ___ everything.",
+      "options": [
+        "knows",
+        "knew",
+        "will know",
+        "has known"
+      ],
+      "answer": 1,
+      "explanation": "After 'as if' for an unreal idea, use the past form 'knew'."
+    },
+    {
+      "id": "set007-e12",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "She is married ___ a doctor.",
+      "options": [
+        "by",
+        "with",
+        "to",
+        "for"
+      ],
+      "answer": 2,
+      "explanation": "'Married to' a person; 'married with' is wrong."
+    },
+    {
+      "id": "set007-e13",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "The manager was accused ___ negligence.",
+      "options": [
+        "for",
+        "of",
+        "with",
+        "against"
+      ],
+      "answer": 1,
+      "explanation": "'Accused of' + noun/gerund is the fixed collocation."
+    },
+    {
+      "id": "set007-e14",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms",
+      "question": "After months of losses, the shop finally turned the corner. Here 'turned the corner' means —",
+      "options": [
+        "began to improve",
+        "closed down",
+        "moved to a new street",
+        "changed its owner"
+      ],
+      "answer": 0,
+      "explanation": "To turn the corner = to begin to improve after a difficult period."
+    },
+    {
+      "id": "set007-e15",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms",
+      "question": "He let the cat out of the bag about the surprise party. This means he —",
+      "options": [
+        "kept the secret well",
+        "cancelled the party",
+        "bought a cat",
+        "revealed the secret"
+      ],
+      "answer": 3,
+      "explanation": "To let the cat out of the bag = to reveal a secret by mistake."
+    },
+    {
+      "id": "set007-e16",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Synonyms",
+      "question": "The synonym of 'meticulous' is —",
+      "options": [
+        "hurried",
+        "ordinary",
+        "careless",
+        "very careful"
+      ],
+      "answer": 3,
+      "explanation": "Meticulous = showing great attention to detail."
+    },
+    {
+      "id": "set007-e17",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Antonyms",
+      "question": "The antonym of 'transparent' is —",
+      "options": [
+        "bright",
+        "fragile",
+        "clear",
+        "opaque"
+      ],
+      "answer": 3,
+      "explanation": "Transparent lets light through; opaque does not."
+    },
+    {
+      "id": "set007-e18",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Voice",
+      "question": "'Someone has stolen my pen.' The passive form is —",
+      "options": [
+        "My pen has been stolen.",
+        "My pen has stolen.",
+        "My pen was being stolen.",
+        "My pen is stolen by someone yesterday."
+      ],
+      "answer": 0,
+      "explanation": "Present perfect passive: has been + past participle."
+    },
+    {
+      "id": "set007-e19",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct spelling",
+      "question": "Which spelling is correct?",
+      "options": [
+        "ocurrence",
+        "occurrance",
+        "ocurrance",
+        "occurrence"
+      ],
+      "answer": 3,
+      "explanation": "Occurrence has double c and double r."
+    },
+    {
+      "id": "set007-e20",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "___ had he seen the police than he ran away.",
+      "options": [
+        "As soon",
+        "Hardly",
+        "No sooner",
+        "Scarcely"
+      ],
+      "answer": 2,
+      "explanation": "'No sooner ... than' is the pair; hardly/scarcely take 'when'."
+    },
+    {
+      "id": "set007-e21",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "The more you practise, ___ you become.",
+      "options": [
+        "the best",
+        "the better",
+        "better",
+        "more better"
+      ],
+      "answer": 1,
+      "explanation": "Double comparative: The more ..., the better ..."
+    },
+    {
+      "id": "set007-e22",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct sentence",
+      "question": "Which sentence is correct?",
+      "options": [
+        "I have lived here for ten years.",
+        "They discussed about the matter.",
+        "He did not went to college yesterday.",
+        "She has been working since three hours."
+      ],
+      "answer": 0,
+      "explanation": "'For' + period of time; 'discuss' takes no 'about'; did not + base verb."
+    },
+    {
+      "id": "set007-e23",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "One-word substitution",
+      "question": "A person who compiles dictionaries is called a —",
+      "options": [
+        "lexicographer",
+        "cartographer",
+        "calligrapher",
+        "biographer"
+      ],
+      "answer": 0,
+      "explanation": "Lexicographer = dictionary compiler; cartographer makes maps."
+    },
+    {
+      "id": "set007-e24",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Tag question",
+      "question": "Let's go for a walk, ___?",
+      "options": [
+        "shall we",
+        "do we",
+        "will we",
+        "aren't we"
+      ],
+      "answer": 0,
+      "explanation": "After 'Let's', the tag is 'shall we'."
+    },
+    {
+      "id": "set007-e25",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Phrasal verbs",
+      "question": "He ___ smoking last year for the sake of his health.",
+      "options": [
+        "gave in",
+        "gave off",
+        "gave up",
+        "gave away"
+      ],
+      "answer": 2,
+      "explanation": "Give up = stop doing something; give in = surrender."
+    },
+    {
+      "id": "set007-e26",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Articles",
+      "question": "He is ___ university student.",
+      "options": [
+        "a",
+        "no article",
+        "an",
+        "the"
+      ],
+      "answer": 0,
+      "explanation": "'University' begins with a 'yoo' consonant sound, so 'a', not 'an'."
+    },
+    {
+      "id": "set007-e27",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Degree",
+      "question": "He is taller than ___ in the class.",
+      "options": [
+        "every boys",
+        "any boy",
+        "any other boy",
+        "all boy"
+      ],
+      "answer": 2,
+      "explanation": "Comparative within a group needs 'any other' to exclude himself."
+    },
+    {
+      "id": "set007-e28",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Vocabulary in context",
+      "question": "The new law will curb air pollution in the city. Here 'curb' means —",
+      "options": [
+        "ignore",
+        "measure",
+        "restrain",
+        "increase"
+      ],
+      "answer": 2,
+      "explanation": "Curb = to restrain or keep under control."
+    },
+    {
+      "id": "set007-g01",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "মুক্তিযুদ্ধে ৬ নম্বর সেক্টরের কমান্ডার কে ছিলেন?",
+      "options": [
+        "এম. খাদেমুল বাশার",
+        "সি. আর. দত্ত",
+        "এম. এ. জলিল",
+        "মীর শওকত আলী"
+      ],
+      "answer": 0,
+      "explanation": "সেক্টর ৬-এর কমান্ডার এম. খাদেমুল বাশার; মীর শওকত আলী ছিলেন সেক্টর ৫-এর।"
+    },
+    {
+      "id": "set007-g02",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "‘অপারেশন সার্চলাইট’ শুরু হয় কবে?",
+      "options": [
+        "১৬ ডিসেম্বর ১৯৭১",
+        "২৬ মার্চ ১৯৭১ সকালে",
+        "৭ মার্চ ১৯৭১",
+        "২৫ মার্চ ১৯৭১ রাতে"
+      ],
+      "answer": 3,
+      "explanation": "২৫ মার্চ ১৯৭১ রাতে পাকিস্তানি বাহিনী অপারেশন সার্চলাইট শুরু করে।"
+    },
+    {
+      "id": "set007-g03",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের রাজনৈতিক ইতিহাস",
+      "question": "জিয়াউর রহমান নিহত হন কবে ও কোথায়?",
+      "options": [
+        "৩০ মে ১৯৮১, ঢাকায়",
+        "৩০ মে ১৯৮১, চট্টগ্রামে",
+        "৭ নভেম্বর ১৯৭৫, চট্টগ্রামে",
+        "১৫ আগস্ট ১৯৭৫, ঢাকায়"
+      ],
+      "answer": 1,
+      "explanation": "রাষ্ট্রপতি জিয়াউর রহমান ৩০ মে ১৯৮১ চট্টগ্রামে নিহত হন।"
+    },
+    {
+      "id": "set007-g04",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "ভাষা আন্দোলন",
+      "question": "প্রথম শহিদ মিনার নির্মাণ করা হয় কবে?",
+      "options": [
+        "২১ ফেব্রুয়ারি ১৯৫২",
+        "২৬ ফেব্রুয়ারি ১৯৫২",
+        "১৬ ডিসেম্বর ১৯৭১",
+        "২৩ ফেব্রুয়ারি ১৯৫২"
+      ],
+      "answer": 3,
+      "explanation": "২৩ ফেব্রুয়ারি ১৯৫২ রাতে ছাত্ররা প্রথম শহিদ মিনার গড়ে; ২৬ ফেব্রুয়ারি তা ভেঙে ফেলা হয়।"
+    },
+    {
+      "id": "set007-g05",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংবিধান",
+      "question": "সংবিধানের কোন অনুচ্ছেদে ‘আইনের দৃষ্টিতে সমতা’র কথা বলা হয়েছে?",
+      "options": [
+        "২৭ নম্বর অনুচ্ছেদ",
+        "৪৪ নম্বর অনুচ্ছেদ",
+        "৩২ নম্বর অনুচ্ছেদ",
+        "৩৯ নম্বর অনুচ্ছেদ"
+      ],
+      "answer": 0,
+      "explanation": "অনুচ্ছেদ ২৭ = আইনের দৃষ্টিতে সব নাগরিক সমান; ৩২ = জীবন ও ব্যক্তিস্বাধীনতা।"
+    },
+    {
+      "id": "set007-g06",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংবিধান",
+      "question": "প্রধানমন্ত্রীকে নিয়োগ দেন কে এবং সংবিধানের কোন অনুচ্ছেদ অনুযায়ী?",
+      "options": [
+        "স্পিকার, ৭৪ অনুচ্ছেদ",
+        "প্রধান বিচারপতি, ৯৫ অনুচ্ছেদ",
+        "রাষ্ট্রপতি, ৪৮ অনুচ্ছেদ",
+        "রাষ্ট্রপতি, ৫৬ অনুচ্ছেদ"
+      ],
+      "answer": 3,
+      "explanation": "অনুচ্ছেদ ৫৬ অনুযায়ী রাষ্ট্রপতি সংসদ সদস্যদের মধ্য থেকে প্রধানমন্ত্রী নিয়োগ দেন।"
+    },
+    {
+      "id": "set007-g07",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ভূগোল",
+      "question": "বাংলাদেশের সবচেয়ে বড় দ্বীপ কোনটি?",
+      "options": [
+        "কুতুবদিয়া",
+        "মহেশখালী",
+        "ভোলা",
+        "সন্দ্বীপ"
+      ],
+      "answer": 2,
+      "explanation": "ভোলা বাংলাদেশের সবচেয়ে বড় দ্বীপ; মহেশখালী একমাত্র পাহাড়ি দ্বীপ।"
+    },
+    {
+      "id": "set007-g08",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ভূগোল/নদী",
+      "question": "তিস্তা নদী কোন জেলা দিয়ে বাংলাদেশে প্রবেশ করেছে?",
+      "options": [
+        "লালমনিরহাট",
+        "নীলফামারী",
+        "কুড়িগ্রাম",
+        "রংপুর"
+      ],
+      "answer": 1,
+      "explanation": "তিস্তা নীলফামারীর ডিমলা দিয়ে বাংলাদেশে ঢুকে ব্রহ্মপুত্রে মিশেছে।"
+    },
+    {
+      "id": "set007-g09",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "আন্তর্জাতিক সংস্থা",
+      "question": "ASEAN-এর সদর দপ্তর কোথায়?",
+      "options": [
+        "ব্যাংকক",
+        "ম্যানিলা",
+        "জাকার্তা",
+        "কুয়ালালামপুর"
+      ],
+      "answer": 2,
+      "explanation": "ASEAN সচিবালয় ইন্দোনেশিয়ার রাজধানী জাকার্তায়।"
+    },
+    {
+      "id": "set007-g10",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল/নদী",
+      "question": "নীল নদ কোন সাগরে পতিত হয়েছে?",
+      "options": [
+        "কৃষ্ণ সাগর",
+        "আরব সাগর",
+        "ভূমধ্যসাগর",
+        "লোহিত সাগর"
+      ],
+      "answer": 2,
+      "explanation": "নীল নদ মিশরের মধ্য দিয়ে ভূমধ্যসাগরে পড়েছে (capsule recall)।"
+    },
+    {
+      "id": "set007-g11",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল",
+      "question": "গ্রিনল্যান্ড কোন দেশের অধীন স্বায়ত্তশাসিত অঞ্চল?",
+      "options": [
+        "নরওয়ে",
+        "ডেনমার্ক",
+        "কানাডা",
+        "আইসল্যান্ড"
+      ],
+      "answer": 1,
+      "explanation": "গ্রিনল্যান্ড ডেনমার্কের অধীন স্বায়ত্তশাসিত অঞ্চল।"
+    },
+    {
+      "id": "set007-g12",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব মুদ্রা",
+      "question": "জাপানের মুদ্রার নাম কী?",
+      "options": [
+        "ওন",
+        "বাথ",
+        "ইউয়ান",
+        "ইয়েন"
+      ],
+      "answer": 3,
+      "explanation": "জাপান = ইয়েন, চীন = ইউয়ান, দক্ষিণ কোরিয়া = ওন, থাইল্যান্ড = বাথ (capsule recall)।"
+    },
+    {
+      "id": "set007-g13",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিজ্ঞান",
+      "question": "রক্তে অক্সিজেন বহন করে কোন উপাদান?",
+      "options": [
+        "প্লাজমা",
+        "শ্বেতকণিকা",
+        "অণুচক্রিকা",
+        "হিমোগ্লোবিন"
+      ],
+      "answer": 3,
+      "explanation": "লোহিত কণিকার হিমোগ্লোবিন অক্সিজেন বহন করে।"
+    },
+    {
+      "id": "set007-g14",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিজ্ঞান",
+      "question": "শব্দের বেগ সবচেয়ে বেশি কোন মাধ্যমে?",
+      "options": [
+        "পানিতে",
+        "কঠিন পদার্থে",
+        "শূন্য মাধ্যমে",
+        "বাতাসে"
+      ],
+      "answer": 1,
+      "explanation": "শব্দ কঠিনে সবচেয়ে দ্রুত যায়; শূন্য মাধ্যমে শব্দ চলেই না।"
+    },
+    {
+      "id": "set007-g15",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "ICT",
+      "question": "World Wide Web (WWW)-এর উদ্ভাবক কে?",
+      "options": [
+        "মার্ক জাকারবার্গ",
+        "বিল গেটস",
+        "স্টিভ জবস",
+        "টিম বার্নার্স-লি"
+      ],
+      "answer": 3,
+      "explanation": "টিম বার্নার্স-লি ১৯৮৯ সালে CERN-এ WWW উদ্ভাবন করেন।"
+    },
+    {
+      "id": "set007-g16",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "প্রাচীন/মধ্যযুগীয় বাংলা",
+      "question": "কৌলীন্য প্রথার প্রবর্তক কে?",
+      "options": [
+        "শশাঙ্ক",
+        "গোপাল",
+        "লক্ষ্মণ সেন",
+        "বল্লাল সেন"
+      ],
+      "answer": 3,
+      "explanation": "সেন রাজা বল্লাল সেন কৌলীন্য প্রথা প্রবর্তন করেন।"
+    },
+    {
+      "id": "set007-g17",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "খেলাধুলা",
+      "question": "বাংলাদেশ প্রথম ক্রিকেট বিশ্বকাপে অংশ নেয় কোন সালে?",
+      "options": [
+        "২০০৭",
+        "১৯৯৯",
+        "২০০৩",
+        "১৯৯৬"
+      ],
+      "answer": 1,
+      "explanation": "১৯৯৯ সালে ইংল্যান্ড বিশ্বকাপে বাংলাদেশের প্রথম অংশগ্রহণ।"
+    },
+    {
+      "id": "set007-g18",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "অর্থনীতি",
+      "question": "স্বাধীন বাংলাদেশের প্রথম বাজেট পেশ করেন কে?",
+      "options": [
+        "কামরুল ইসলাম",
+        "আবুল মাল আবদুল মুহিত",
+        "এম. সাইফুর রহমান",
+        "তাজউদ্দীন আহমদ"
+      ],
+      "answer": 3,
+      "explanation": "অর্থমন্ত্রী তাজউদ্দীন আহমদ ১৯৭২ সালে প্রথম বাজেট পেশ করেন।"
+    },
+    {
+      "id": "set007-g19",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "রাজশাহী বিশ্ববিদ্যালয়",
+      "question": "‘সাবাস বাংলাদেশ’ ভাস্কর্যটি কোথায় অবস্থিত এবং ভাস্কর কে?",
+      "options": [
+        "রাজশাহী বিশ্ববিদ্যালয় — নিতুন কুণ্ডু",
+        "ঢাকা বিশ্ববিদ্যালয় — শামীম শিকদার",
+        "চট্টগ্রাম বিশ্ববিদ্যালয় — নিতুন কুণ্ডু",
+        "জাহাঙ্গীরনগর বিশ্ববিদ্যালয় — হামিদুজ্জামান খান"
+      ],
+      "answer": 0,
+      "explanation": "‘সাবাস বাংলাদেশ’ রাজশাহী বিশ্ববিদ্যালয়ে, ভাস্কর নিতুন কুণ্ডু।"
+    },
+    {
+      "id": "set007-g20",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ইতিহাস",
+      "question": "বার্লিন প্রাচীরের পতন ঘটে কোন সালে?",
+      "options": [
+        "১৯৮৫",
+        "১৯৮৯",
+        "১৯৭৯",
+        "১৯৯১"
+      ],
+      "answer": 1,
+      "explanation": "৯ নভেম্বর ১৯৮৯ বার্লিন প্রাচীরের পতন ঘটে।"
+    },
+    {
+      "id": "set007-g21",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "পুরস্কার/রাষ্ট্রীয়",
+      "question": "একুশে পদক প্রবর্তন করা হয় কোন সালে?",
+      "options": [
+        "১৯৭৭",
+        "১৯৭২",
+        "১৯৮০",
+        "১৯৭৬"
+      ],
+      "answer": 3,
+      "explanation": "একুশে পদক ১৯৭৬ সালে প্রবর্তিত; স্বাধীনতা পুরস্কার ১৯৭৭ সালে।"
+    },
+    {
+      "id": "set007-g22",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের অবকাঠামো",
+      "question": "যমুনা নদীর ওপর নির্মিত বঙ্গবন্ধু সেতুর দৈর্ঘ্য কত?",
+      "options": [
+        "৪.৮ কিলোমিটার",
+        "৩.৫ কিলোমিটার",
+        "৬.১৫ কিলোমিটার",
+        "৫.৬ কিলোমিটার"
+      ],
+      "answer": 0,
+      "explanation": "বঙ্গবন্ধু সেতু ৪.৮ কিমি; ৬.১৫ কিমি হলো পদ্মা সেতু।"
+    },
+    {
+      "id": "set007-g23",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "পরিবেশ",
+      "question": "সুন্দরবন UNESCO বিশ্ব ঐতিহ্য তালিকায় অন্তর্ভুক্ত হয় কোন সালে?",
+      "options": [
+        "১৯৯৭",
+        "২০০৫",
+        "১৯৮৭",
+        "১৯৯২"
+      ],
+      "answer": 0,
+      "explanation": "বাংলাদেশ অংশের সুন্দরবন ১৯৯৭ সালে বিশ্ব ঐতিহ্য হয়।"
+    },
+    {
+      "id": "set007-g24",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "গণিত/সিরিজ",
+      "question": "2, 6, 12, 20, 30, ? — পরের সংখ্যাটি কত?",
+      "options": [
+        "36",
+        "40",
+        "42",
+        "44"
+      ],
+      "answer": 2,
+      "explanation": "পার্থক্য 4, 6, 8, 10, এরপর 12; 30 + 12 = 42।"
+    }
+  ]
+}
