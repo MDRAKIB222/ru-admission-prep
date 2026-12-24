@@ -1,0 +1,1209 @@
+{
+  "id": "set-008",
+  "number": 8,
+  "title": "Set 008",
+  "dateAdded": "2026-12-24",
+  "secondsPerQuestion": 45,
+  "questions": [
+    {
+      "id": "set008-b01",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘দুর্নিবার’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "যা সহজে থামানো যায়",
+        "যা নিবারণ করা কঠিন",
+        "যা বারবার ঘটে",
+        "যা দেখা যায় না"
+      ],
+      "answer": 1,
+      "explanation": "দুর্নিবার = যা নিবারণ/প্রতিরোধ করা কঠিন।"
+    },
+    {
+      "id": "set008-b02",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘অভিপ্রায়’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "অভিযোগ",
+        "উদ্দেশ্য",
+        "অভ্যাস",
+        "অনুমান"
+      ],
+      "answer": 1,
+      "explanation": "অভিপ্রায় মানে উদ্দেশ্য বা ইচ্ছা।"
+    },
+    {
+      "id": "set008-b03",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমার্থক শব্দ",
+      "question": "‘চন্দ্র’ শব্দের সমার্থক শব্দ কোনটি নয়?",
+      "options": [
+        "শশী",
+        "সুধাকর",
+        "নিশাকর",
+        "ভাস্কর"
+      ],
+      "answer": 3,
+      "explanation": "ভাস্কর মানে সূর্য; বাকি তিনটি চাঁদের নাম।"
+    },
+    {
+      "id": "set008-b04",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিপরীত শব্দ",
+      "question": "‘কৃত্রিম’ শব্দের বিপরীত শব্দ কোনটি?",
+      "options": [
+        "স্বাভাবিক",
+        "নকল",
+        "বানানো",
+        "কৃতজ্ঞ"
+      ],
+      "answer": 0,
+      "explanation": "কৃত্রিমের বিপরীত স্বাভাবিক/প্রাকৃতিক।"
+    },
+    {
+      "id": "set008-b05",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘সিংহাসন’ শব্দটি কোন সমাসের উদাহরণ?",
+      "options": [
+        "দ্বন্দ্ব",
+        "মধ্যপদলোপী কর্মধারয়",
+        "বহুব্রীহি",
+        "তৎপুরুষ"
+      ],
+      "answer": 1,
+      "explanation": "সিংহ চিহ্নিত আসন = সিংহাসন; মাঝের ‘চিহ্নিত’ লোপ পেয়েছে।"
+    },
+    {
+      "id": "set008-b06",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘হাতে-কলমে’ শব্দটি কোন সমাসের উদাহরণ?",
+      "options": [
+        "অলুক দ্বন্দ্ব",
+        "কর্মধারয়",
+        "অব্যয়ীভাব",
+        "ষষ্ঠী তৎপুরুষ"
+      ],
+      "answer": 0,
+      "explanation": "হাতে ও কলমে — বিভক্তি লোপ না পাওয়ায় অলুক দ্বন্দ্ব।"
+    },
+    {
+      "id": "set008-b07",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘উজ্জ্বল’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+      "options": [
+        "উজ্ + জ্বল",
+        "উৎ + জ্বল",
+        "উজ্জ + অল",
+        "উৎ + জল"
+      ],
+      "answer": 1,
+      "explanation": "উৎ + জ্বল = উজ্জ্বল (ব্যঞ্জন সন্ধি)।"
+    },
+    {
+      "id": "set008-b08",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘ষড়যন্ত্র’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+      "options": [
+        "ষড় + যন্ত্র",
+        "ষট্ + যন্ত্র",
+        "ষট + ষন্ত্র",
+        "ষড়য + ন্ত্র"
+      ],
+      "answer": 1,
+      "explanation": "ষট্ + যন্ত্র = ষড়যন্ত্র।"
+    },
+    {
+      "id": "set008-b09",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘অন্ধের যষ্টি’ বাগধারাটির অর্থ কী?",
+      "options": [
+        "অন্ধের লাঠি",
+        "একমাত্র অবলম্বন",
+        "দুর্বল মানুষ",
+        "অন্ধ বিশ্বাস"
+      ],
+      "answer": 1,
+      "explanation": "অন্ধের যষ্টি = একমাত্র ভরসা/অবলম্বন।"
+    },
+    {
+      "id": "set008-b10",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘কেঁচে গণ্ডূষ’ বাগধারাটির অর্থ কী?",
+      "options": [
+        "সব শেষ করা",
+        "নতুন করে শুরু করা",
+        "ভুল স্বীকার করা",
+        "ধীরে চলা"
+      ],
+      "answer": 1,
+      "explanation": "কেঁচে গণ্ডূষ মানে আবার গোড়া থেকে শুরু করা।"
+    },
+    {
+      "id": "set008-b11",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "কোন বানানটি শুদ্ধ?",
+      "options": [
+        "মুমুর্ষু",
+        "মূমূর্ষু",
+        "মুমূর্ষু",
+        "মুমূর্ষূ"
+      ],
+      "answer": 2,
+      "explanation": "শুদ্ধ বানান: মুমূর্ষু (মৃতপ্রায়)।"
+    },
+    {
+      "id": "set008-b12",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "কোন বানানটি শুদ্ধ?",
+      "options": [
+        "নিরিক্ষণ",
+        "নীরীক্ষণ",
+        "নিরীক্ষন",
+        "নিরীক্ষণ"
+      ],
+      "answer": 3,
+      "explanation": "শুদ্ধ বানান: নিরীক্ষণ (ণ-ত্ব)।"
+    },
+    {
+      "id": "set008-b13",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "প্রকৃতি-প্রত্যয়",
+      "question": "‘দর্শনীয়’ শব্দের প্রকৃতি-প্রত্যয় কোনটি?",
+      "options": [
+        "দর্শন + ঈয়",
+        "দৃশ্ + অনীয়",
+        "দর্শ + নীয়",
+        "দৃশ্ + ঈয়"
+      ],
+      "answer": 1,
+      "explanation": "দৃশ্ ধাতু + অনীয় প্রত্যয় = দর্শনীয়।"
+    },
+    {
+      "id": "set008-b14",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "কারক ও বিভক্তি",
+      "question": "‘গাছ থেকে পাতা ঝরে।’ — ‘গাছ থেকে’ কোন কারক?",
+      "options": [
+        "করণ",
+        "অপাদান",
+        "অধিকরণ",
+        "সম্প্রদান"
+      ],
+      "answer": 1,
+      "explanation": "যা থেকে বিচ্যুতি/পতন বোঝায় তা অপাদান কারক।"
+    },
+    {
+      "id": "set008-b15",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "এক কথায় প্রকাশ",
+      "question": "‘যা বলা হয়নি’ — এক কথায় কী?",
+      "options": [
+        "অব্যক্ত",
+        "অনুক্ত",
+        "অশ্রুত",
+        "অকথ্য"
+      ],
+      "answer": 1,
+      "explanation": "যা বলা হয়নি = অনুক্ত; অব্যক্ত = যা প্রকাশ পায়নি।"
+    },
+    {
+      "id": "set008-b16",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "উপসর্গ",
+      "question": "‘প্রতিদিন’ শব্দে ‘প্রতি’ উপসর্গটি কোন অর্থে ব্যবহৃত হয়েছে?",
+      "options": [
+        "বিপরীত",
+        "বীপ্সা (প্রত্যেক)",
+        "নিকট",
+        "সম্মুখ"
+      ],
+      "answer": 1,
+      "explanation": "প্রতিদিন = প্রত্যেক দিন; এখানে ‘প্রতি’ বীপ্সা অর্থে।"
+    },
+    {
+      "id": "set008-b17",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "পারিভাষিক শব্দ",
+      "question": "‘Subsidy’ শব্দের বাংলা পারিভাষিক রূপ কোনটি?",
+      "options": [
+        "শুল্ক",
+        "ভর্তুকি",
+        "ঋণ",
+        "কর"
+      ],
+      "answer": 1,
+      "explanation": "Subsidy = ভর্তুকি (সরকারি আর্থিক সহায়তা)।"
+    },
+    {
+      "id": "set008-b18",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "ধ্বনি ও বর্ণ",
+      "question": "কোনটি ঘোষ মহাপ্রাণ ধ্বনি?",
+      "options": [
+        "খ",
+        "ঝ",
+        "চ",
+        "ট"
+      ],
+      "answer": 1,
+      "explanation": "ঝ ঘোষ মহাপ্রাণ; খ অঘোষ মহাপ্রাণ।"
+    },
+    {
+      "id": "set008-b19",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "অপরিচিতা",
+      "question": "‘অপরিচিতা’ গল্পের শুরুতে অনুপম নিজের বয়স কত বলে?",
+      "options": [
+        "২৩ বছর",
+        "২৫ বছর",
+        "২৭ বছর",
+        "৩০ বছর"
+      ],
+      "answer": 2,
+      "explanation": "অনুপম বলে, ‘আজ আমার বয়স সাতাশ মাত্র।’"
+    },
+    {
+      "id": "set008-b20",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিলাসী",
+      "question": "‘বিলাসী’ গল্পে মৃত্যুঞ্জয় কোন পেশা গ্রহণ করে?",
+      "options": [
+        "কেরানি",
+        "সাপুড়ে",
+        "শিক্ষক",
+        "ব্যবসায়ী"
+      ],
+      "answer": 1,
+      "explanation": "বিলাসীর পরিবারের সাপুড়ে পেশাই মৃত্যুঞ্জয় গ্রহণ করে।"
+    },
+    {
+      "id": "set008-b21",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "আমার পথ",
+      "question": "‘আমার পথ’ প্রবন্ধে নজরুলের মূলমন্ত্র কোনটি?",
+      "options": [
+        "পরের উপর নির্ভর",
+        "সত্য ও আত্মনির্ভরতার পথ",
+        "ধর্মের পথ",
+        "রাজনীতির পথ"
+      ],
+      "answer": 1,
+      "explanation": "নজরুলের পথ সত্যের পথ, কর্ণধার তিনি নিজেই।"
+    },
+    {
+      "id": "set008-b22",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "মানব-কল্যাণ",
+      "question": "‘মানব-কল্যাণ’ প্রবন্ধে আবুল ফজল কোন ধরনের রাষ্ট্রের পক্ষে মত দেন?",
+      "options": [
+        "সামরিক রাষ্ট্র",
+        "কল্যাণমূলক রাষ্ট্র",
+        "ধর্মরাষ্ট্র",
+        "রাজতন্ত্র"
+      ],
+      "answer": 1,
+      "explanation": "প্রবন্ধের কেন্দ্রে কল্যাণমূলক রাষ্ট্রের ধারণা।"
+    },
+    {
+      "id": "set008-b23",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "মাসি-পিসি",
+      "question": "‘মাসি-পিসি’ গল্পে আহ্লাদির স্বামীর নাম কী?",
+      "options": [
+        "গোকুল",
+        "কৈলাশ",
+        "জগু",
+        "রহমান"
+      ],
+      "answer": 2,
+      "explanation": "আহ্লাদির স্বামী জগু; মাসি-পিসি তাকে রক্ষা করে।"
+    },
+    {
+      "id": "set008-b24",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "রেইনকোট",
+      "question": "‘রেইনকোট’ গল্পে নুরুল হুদা কোন বিষয়ের শিক্ষক?",
+      "options": [
+        "বাংলা",
+        "রসায়ন",
+        "ইতিহাস",
+        "গণিত"
+      ],
+      "answer": 1,
+      "explanation": "নুরুল হুদা ঢাকা কলেজের রসায়নের শিক্ষক।"
+    },
+    {
+      "id": "set008-b25",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "নেকলেস",
+      "question": "‘নেকলেস’ গল্পে মাতিলদা কত বছর ধরে ঋণ শোধ করে?",
+      "options": [
+        "৫ বছর",
+        "৭ বছর",
+        "১০ বছর",
+        "১৫ বছর"
+      ],
+      "answer": 2,
+      "explanation": "হারানো নেকলেসের ঋণ শোধে তাদের দশ বছর লাগে; শেষে জানা যায় ওটি ছিল নকল।"
+    },
+    {
+      "id": "set008-b26",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিদ্রোহী",
+      "question": "‘বল বীর— বল উন্নত মম শির!’ চরণে মূলত কী প্রকাশ পেয়েছে?",
+      "options": [
+        "অহংকার",
+        "আত্মবিশ্বাস ও মর্যাদা",
+        "ক্রোধ",
+        "দুঃখ"
+      ],
+      "answer": 1,
+      "explanation": "চরণটি আত্মমর্যাদা ও আত্মবিশ্বাসের ঘোষণা।"
+    },
+    {
+      "id": "set008-b27",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সোনার তরী",
+      "question": "‘সোনার তরী’ কবিতায় মহাকাল (তরী) কী গ্রহণ করে, আর কী ফেলে যায়?",
+      "options": [
+        "মানুষকে নেয়, কর্ম ফেলে",
+        "কর্মফল নেয়, মানুষকে ফেলে যায়",
+        "সোনা নেয়, ধান ফেলে",
+        "ধান নেয়, সোনা ফেলে"
+      ],
+      "answer": 1,
+      "explanation": "রূপক: মহাকাল মানুষের কর্ম/সৃষ্টি গ্রহণ করে, ব্যক্তিকে নয়।"
+    },
+    {
+      "id": "set008-b28",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "আঠারো বছর বয়স",
+      "question": "‘আঠারো বছর বয়স’ কবিতায় এই বয়সের বৈশিষ্ট্য কোনটি?",
+      "options": [
+        "ভয়ে পিছিয়ে যাওয়া",
+        "বিপদে ঝাঁপিয়ে পড়া ও আত্মদান",
+        "কাঁদতে জানা",
+        "সাবধানে চলা"
+      ],
+      "answer": 1,
+      "explanation": "সুকান্তের আঠারো বছর বয়স রক্তদান ও বিপদে এগিয়ে যাওয়ার বয়স।"
+    },
+    {
+      "id": "set008-e01",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: \"In many villages, the night sky was once a free clock and calendar. Farmers read the seasons from the stars, and travellers found their way by them. Today, bright electric lights wash out the faint stars above towns, and children may grow up seeing only a handful. Astronomers call this light pollution. It wastes energy, disturbs night birds and insects, and hides the sky that every earlier generation knew. Shielded lamps that point downward can light a road without lighting the clouds.\" The passage suggests that light pollution is —",
+      "options": [
+        "only a problem for astronomers",
+        "a loss for nature, energy use and people",
+        "caused by the stars growing faint",
+        "impossible to reduce"
+      ],
+      "answer": 1,
+      "explanation": "Passage lists energy waste, harm to night creatures and loss of the sky — and a remedy exists."
+    },
+    {
+      "id": "set008-e02",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (night sky, previous question): Farmers once used the stars mainly to —",
+      "options": [
+        "predict rain exactly",
+        "tell seasons and direction",
+        "count their cattle",
+        "measure land"
+      ],
+      "answer": 1,
+      "explanation": "'read the seasons from the stars' and travellers found their way by them."
+    },
+    {
+      "id": "set008-e03",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (night sky): The word 'shielded' is closest in meaning to —",
+      "options": [
+        "covered so light does not spread upward",
+        "made of metal",
+        "very bright",
+        "switched off"
+      ],
+      "answer": 0,
+      "explanation": "Shielded lamps point downward, blocking light from spreading up."
+    },
+    {
+      "id": "set008-e04",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (night sky): According to the passage, all of the following are true EXCEPT —",
+      "options": [
+        "light pollution disturbs night birds",
+        "downward lamps can light roads",
+        "children in towns may see few stars",
+        "electric lights make faint stars brighter"
+      ],
+      "answer": 3,
+      "explanation": "Lights wash out faint stars; they do not make them brighter."
+    },
+    {
+      "id": "set008-e05",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "\"Do not waste your time,\" the teacher said to us. The indirect speech is —",
+      "options": [
+        "The teacher told us do not waste our time.",
+        "The teacher advised us not to waste our time.",
+        "The teacher advised us to not waste your time.",
+        "The teacher said us not waste time."
+      ],
+      "answer": 1,
+      "explanation": "Imperative negative: advised + object + not to + verb; your→our."
+    },
+    {
+      "id": "set008-e06",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "\"Alas! I have lost my purse,\" she said. The indirect speech is —",
+      "options": [
+        "She exclaimed with sorrow that she had lost her purse.",
+        "She said alas she has lost her purse.",
+        "She exclaimed that alas she lost purse.",
+        "She told with sorrow she have lost her purse."
+      ],
+      "answer": 0,
+      "explanation": "Alas → exclaimed with sorrow; have lost → had lost."
+    },
+    {
+      "id": "set008-e07",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "Bread and butter ___ his usual breakfast.",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "have been"
+      ],
+      "answer": 1,
+      "explanation": "Bread and butter as one dish takes a singular verb: is."
+    },
+    {
+      "id": "set008-e08",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "Ten miles ___ a long distance to walk in one day.",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "have"
+      ],
+      "answer": 1,
+      "explanation": "A distance as one unit takes singular: is."
+    },
+    {
+      "id": "set008-e09",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "I wish I ___ the answer yesterday.",
+      "options": [
+        "know",
+        "knew",
+        "had known",
+        "have known"
+      ],
+      "answer": 2,
+      "explanation": "I wish + past perfect for a past regret: had known."
+    },
+    {
+      "id": "set008-e10",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "He is used to ___ up early in the morning.",
+      "options": [
+        "get",
+        "getting",
+        "got",
+        "gets"
+      ],
+      "answer": 1,
+      "explanation": "be used to + verb-ing: used to getting up."
+    },
+    {
+      "id": "set008-e11",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "By next June, he ___ his degree.",
+      "options": [
+        "will complete",
+        "will have completed",
+        "completes",
+        "completed"
+      ],
+      "answer": 1,
+      "explanation": "By + future time → future perfect: will have completed."
+    },
+    {
+      "id": "set008-e12",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "We must not complain ___ our fate.",
+      "options": [
+        "for",
+        "of",
+        "at",
+        "with"
+      ],
+      "answer": 1,
+      "explanation": "complain of (something); complain to a person, about a matter."
+    },
+    {
+      "id": "set008-e13",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "She prefers tea ___ coffee.",
+      "options": [
+        "than",
+        "to",
+        "from",
+        "over than"
+      ],
+      "answer": 1,
+      "explanation": "prefer X to Y — never 'prefer than'."
+    },
+    {
+      "id": "set008-e14",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms",
+      "question": "He burnt the midnight oil before the admission test. Here 'burnt the midnight oil' means he —",
+      "options": [
+        "wasted oil",
+        "studied late at night",
+        "slept early",
+        "lit a lamp"
+      ],
+      "answer": 1,
+      "explanation": "Burn the midnight oil = work/study late into the night."
+    },
+    {
+      "id": "set008-e15",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms",
+      "question": "The new manager broke the ice at the first meeting. This means she —",
+      "options": [
+        "broke something frozen",
+        "made people feel relaxed and start talking",
+        "ended the meeting",
+        "spoke angrily"
+      ],
+      "answer": 1,
+      "explanation": "Break the ice = ease initial awkwardness."
+    },
+    {
+      "id": "set008-e16",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Synonyms",
+      "question": "The synonym of 'reluctant' is —",
+      "options": [
+        "eager",
+        "unwilling",
+        "ready",
+        "quick"
+      ],
+      "answer": 1,
+      "explanation": "Reluctant = unwilling, hesitant."
+    },
+    {
+      "id": "set008-e17",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Antonyms",
+      "question": "The antonym of 'scarce' is —",
+      "options": [
+        "rare",
+        "abundant",
+        "little",
+        "costly"
+      ],
+      "answer": 1,
+      "explanation": "Scarce (in short supply) ↔ abundant."
+    },
+    {
+      "id": "set008-e18",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Voice",
+      "question": "'Do it at once.' The passive form is —",
+      "options": [
+        "It is done at once.",
+        "Let it be done at once.",
+        "It was done at once.",
+        "Do it be done at once."
+      ],
+      "answer": 1,
+      "explanation": "Imperative passive: Let + object + be + past participle."
+    },
+    {
+      "id": "set008-e19",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct spelling",
+      "question": "Which spelling is correct?",
+      "options": [
+        "accomodate",
+        "acommodate",
+        "accommodate",
+        "accommodete"
+      ],
+      "answer": 2,
+      "explanation": "Accommodate: double c, double m."
+    },
+    {
+      "id": "set008-e20",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "Would you mind ___ the window?",
+      "options": [
+        "to open",
+        "opening",
+        "open",
+        "opened"
+      ],
+      "answer": 1,
+      "explanation": "Would you mind + verb-ing."
+    },
+    {
+      "id": "set008-e21",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "It is high time we ___ for the station.",
+      "options": [
+        "leave",
+        "left",
+        "will leave",
+        "are leaving"
+      ],
+      "answer": 1,
+      "explanation": "It is high time + past simple: we left."
+    },
+    {
+      "id": "set008-e22",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct sentence",
+      "question": "Which sentence is correct?",
+      "options": [
+        "He denied to steal the money.",
+        "He denied that he had stolen the money.",
+        "He denied steal the money.",
+        "He denied for stealing the money."
+      ],
+      "answer": 1,
+      "explanation": "Deny takes a that-clause or verb-ing, not to-infinitive."
+    },
+    {
+      "id": "set008-e23",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "One-word substitution",
+      "question": "A person who loves and collects books is called a —",
+      "options": [
+        "bibliophile",
+        "philanthropist",
+        "lexicographer",
+        "cartographer"
+      ],
+      "answer": 0,
+      "explanation": "Bibliophile = book lover/collector."
+    },
+    {
+      "id": "set008-e24",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Tag question",
+      "question": "I am late today, ___?",
+      "options": [
+        "amn't I",
+        "aren't I",
+        "isn't I",
+        "don't I"
+      ],
+      "answer": 1,
+      "explanation": "Tag for 'I am' is 'aren't I?'"
+    },
+    {
+      "id": "set008-e25",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Phrasal verbs",
+      "question": "The meeting was put off because of heavy rain. Here 'put off' means —",
+      "options": [
+        "cancelled forever",
+        "postponed",
+        "started",
+        "attended"
+      ],
+      "answer": 1,
+      "explanation": "Put off = postpone."
+    },
+    {
+      "id": "set008-e26",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Articles",
+      "question": "He is ___ honest man.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "answer": 1,
+      "explanation": "Honest begins with a vowel sound (h silent) → an."
+    },
+    {
+      "id": "set008-e27",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Degree",
+      "question": "He is the ___ of the two brothers.",
+      "options": [
+        "eldest",
+        "elder",
+        "oldest",
+        "most old"
+      ],
+      "answer": 1,
+      "explanation": "For two persons use elder; eldest for three or more."
+    },
+    {
+      "id": "set008-e28",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Vocabulary in context",
+      "question": "Failure is inevitable if you never practise. Here 'inevitable' means —",
+      "options": [
+        "avoidable",
+        "certain to happen",
+        "unlikely",
+        "shameful"
+      ],
+      "answer": 1,
+      "explanation": "Inevitable = unavoidable, certain to happen."
+    },
+    {
+      "id": "set008-g01",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "মুক্তিযুদ্ধে ৭ নম্বর সেক্টরের কমান্ডার কে ছিলেন?",
+      "options": [
+        "মেজর খালেদ মোশাররফ",
+        "মেজর কাজী নুরুজ্জামান",
+        "মেজর আবু তাহের",
+        "মেজর জিয়াউর রহমান"
+      ],
+      "answer": 1,
+      "explanation": "৭ নম্বর সেক্টর: মেজর কাজী নুরুজ্জামান; খালেদ মোশাররফ ২ নম্বর, আবু তাহের ১১ নম্বর।"
+    },
+    {
+      "id": "set008-g02",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "১৯৭১ সালের ১৬ ডিসেম্বর পাকিস্তানি বাহিনী কার কাছে আত্মসমর্পণ করে?",
+      "options": [
+        "জেনারেল ওসমানী",
+        "লেফটেন্যান্ট জেনারেল জগজিৎ সিং অরোরা",
+        "জেনারেল নিয়াজি",
+        "মেজর জেনারেল খালেদ মোশাররফ"
+      ],
+      "answer": 1,
+      "explanation": "ঢাকার রেসকোর্স ময়দানে নিয়াজি অরোরার কাছে আত্মসমর্পণ করেন।"
+    },
+    {
+      "id": "set008-g03",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের রাজনৈতিক ইতিহাস",
+      "question": "SAARC গঠিত হয় কোন সালে ও কোথায়?",
+      "options": [
+        "১৯৮৩, কলম্বো",
+        "১৯৮৫, ঢাকা",
+        "১৯৮৭, কাঠমান্ডু",
+        "১৯৯০, নয়াদিল্লি"
+      ],
+      "answer": 1,
+      "explanation": "জিয়াউর রহমানের উদ্যোগের ধারাবাহিকতায় ১৯৮৫ সালে ঢাকায় SAARC গঠিত হয়।"
+    },
+    {
+      "id": "set008-g04",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "ভাষা আন্দোলন",
+      "question": "১৯৫২ সালের ২১ ফেব্রুয়ারি ঢাকায় ছাত্ররা কোন নিষেধাজ্ঞা ভঙ্গ করে মিছিল বের করে?",
+      "options": [
+        "কারফিউ",
+        "১৪৪ ধারা",
+        "সান্ধ্য আইন",
+        "সমাবেশ নিষেধাজ্ঞা মাত্র"
+      ],
+      "answer": 1,
+      "explanation": "১৪৪ ধারা ভঙ্গ করে মিছিল বের হলে গুলিতে শহিদ হন সালাম, বরকত প্রমুখ।"
+    },
+    {
+      "id": "set008-g05",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংবিধান",
+      "question": "বাংলাদেশের সংবিধানে রাষ্ট্রপতি নির্বাচনের কথা কোন অনুচ্ছেদে বলা হয়েছে?",
+      "options": [
+        "৪৮",
+        "৫০",
+        "৫৬",
+        "৬৫"
+      ],
+      "answer": 0,
+      "explanation": "অনুচ্ছেদ ৪৮: রাষ্ট্রপতি; ৫৬: প্রধানমন্ত্রী নিয়োগ, ৬৫: জাতীয় সংসদ।"
+    },
+    {
+      "id": "set008-g06",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংবিধান",
+      "question": "সংবিধানের কোন অংশে মৌলিক অধিকার বর্ণিত হয়েছে?",
+      "options": [
+        "প্রথম ভাগ",
+        "তৃতীয় ভাগ (অনুচ্ছেদ ২৬–৪৭)",
+        "পঞ্চম ভাগ",
+        "সপ্তম ভাগ"
+      ],
+      "answer": 1,
+      "explanation": "তৃতীয় ভাগে অনুচ্ছেদ ২৬–৪৭ মৌলিক অধিকার।"
+    },
+    {
+      "id": "set008-g07",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ভূগোল",
+      "question": "বাংলাদেশের সবচেয়ে বড় হাওর কোনটি?",
+      "options": [
+        "টাঙ্গুয়ার হাওর",
+        "হাকালুকি হাওর",
+        "চলন বিল",
+        "ডাকাতিয়া বিল"
+      ],
+      "answer": 1,
+      "explanation": "হাকালুকি হাওর (মৌলভীবাজার-সিলেট) দেশের বৃহত্তম হাওর।"
+    },
+    {
+      "id": "set008-g08",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ভূগোল/নদী",
+      "question": "পদ্মা ও মেঘনা নদী কোথায় মিলিত হয়েছে?",
+      "options": [
+        "গোয়ালন্দে",
+        "চাঁদপুরে",
+        "ভৈরবে",
+        "নারায়ণগঞ্জে"
+      ],
+      "answer": 1,
+      "explanation": "পদ্মা-মেঘনা মিলেছে চাঁদপুরে; যমুনা-পদ্মা গোয়ালন্দে।"
+    },
+    {
+      "id": "set008-g09",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ভূগোল",
+      "question": "বরিশাল ও সিলেট বিভাগ গঠিত হয় যথাক্রমে কোন সালে?",
+      "options": [
+        "১৯৯৩ ও ১৯৯৫",
+        "১৯৯৫ ও ১৯৯৩",
+        "২০১০ ও ২০১৫",
+        "১৯৯৩ ও ২০১০"
+      ],
+      "answer": 0,
+      "explanation": "বরিশাল ১৯৯৩, সিলেট ১৯৯৫; রংপুর ২০১০, ময়মনসিংহ ২০১৫।"
+    },
+    {
+      "id": "set008-g10",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল/রাজধানী",
+      "question": "কানাডা ও তুরস্কের রাজধানী যথাক্রমে কোন দুটি?",
+      "options": [
+        "টরন্টো ও ইস্তাম্বুল",
+        "অটোয়া ও আঙ্কারা",
+        "অটোয়া ও ইস্তাম্বুল",
+        "টরন্টো ও আঙ্কারা"
+      ],
+      "answer": 1,
+      "explanation": "কানাডা: অটোয়া (টরন্টো নয়); তুরস্ক: আঙ্কারা (ইস্তাম্বুল নয়)।"
+    },
+    {
+      "id": "set008-g11",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "আন্তর্জাতিক সংস্থা",
+      "question": "BIMSTEC-এর সদর দপ্তর কোথায়?",
+      "options": [
+        "কাঠমান্ডু",
+        "ঢাকা",
+        "ব্যাংকক",
+        "কলম্বো"
+      ],
+      "answer": 1,
+      "explanation": "BIMSTEC সচিবালয় ঢাকায়; SAARC সচিবালয় কাঠমান্ডুতে।"
+    },
+    {
+      "id": "set008-g12",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল/নদী",
+      "question": "আমাজন নদী কোন মহাসাগরে পতিত হয়েছে?",
+      "options": [
+        "প্রশান্ত মহাসাগর",
+        "আটলান্টিক মহাসাগর",
+        "ভারত মহাসাগর",
+        "ক্যারিবিয়ান সাগর"
+      ],
+      "answer": 1,
+      "explanation": "আমাজন আটলান্টিক মহাসাগরে পড়েছে; নীলনদ ভূমধ্যসাগরে।"
+    },
+    {
+      "id": "set008-g13",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব মুদ্রা",
+      "question": "ইন্দোনেশিয়ার মুদ্রার নাম কী?",
+      "options": [
+        "রিঙ্গিত",
+        "রুপিয়া",
+        "পেসো",
+        "বাথ"
+      ],
+      "answer": 1,
+      "explanation": "ইন্দোনেশিয়া: রুপিয়া; মালয়েশিয়া: রিঙ্গিত, থাইল্যান্ড: বাথ।"
+    },
+    {
+      "id": "set008-g14",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিজ্ঞান",
+      "question": "মানবদেহে ইনসুলিন হরমোন নিঃসৃত হয় কোথা থেকে?",
+      "options": [
+        "যকৃৎ",
+        "অগ্ন্যাশয়",
+        "পিটুইটারি গ্রন্থি",
+        "থাইরয়েড গ্রন্থি"
+      ],
+      "answer": 1,
+      "explanation": "অগ্ন্যাশয়ের আইলেটস অব ল্যাঙ্গারহান্স থেকে ইনসুলিন নিঃসৃত হয়।"
+    },
+    {
+      "id": "set008-g15",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিজ্ঞান",
+      "question": "ভিটামিন D-এর অভাবে শিশুদের কোন রোগ হয়?",
+      "options": [
+        "স্কার্ভি",
+        "রিকেটস",
+        "বেরিবেরি",
+        "রাতকানা"
+      ],
+      "answer": 1,
+      "explanation": "ভিটামিন D-এর অভাবে রিকেটস; C-এর অভাবে স্কার্ভি, A-এর অভাবে রাতকানা।"
+    },
+    {
+      "id": "set008-g16",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "ICT",
+      "question": "URL-এর পূর্ণরূপ কোনটি?",
+      "options": [
+        "Uniform Resource Locator",
+        "Universal Resource Link",
+        "Uniform Record Locator",
+        "United Resource Locator"
+      ],
+      "answer": 0,
+      "explanation": "URL = Uniform Resource Locator।"
+    },
+    {
+      "id": "set008-g17",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "প্রাচীন/মধ্যযুগীয় বাংলা",
+      "question": "শশাঙ্কের রাজধানী কোথায় ছিল?",
+      "options": [
+        "পুণ্ড্রনগর",
+        "কর্ণসুবর্ণ",
+        "সোনারগাঁও",
+        "বিক্রমপুর"
+      ],
+      "answer": 1,
+      "explanation": "গৌড়ের রাজা শশাঙ্কের রাজধানী কর্ণসুবর্ণ (মুর্শিদাবাদ অঞ্চল)।"
+    },
+    {
+      "id": "set008-g18",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "খেলাধুলা",
+      "question": "২০২৬ সালের ফিফা বিশ্বকাপ যৌথভাবে আয়োজন করবে কোন তিনটি দেশ?",
+      "options": [
+        "যুক্তরাষ্ট্র, কানাডা ও মেক্সিকো",
+        "যুক্তরাষ্ট্র, ব্রাজিল ও আর্জেন্টিনা",
+        "কানাডা, মেক্সিকো ও ব্রাজিল",
+        "যুক্তরাষ্ট্র, কানাডা ও জার্মানি"
+      ],
+      "answer": 0,
+      "explanation": "২০২৬ ফিফা বিশ্বকাপ: যুক্তরাষ্ট্র, কানাডা ও মেক্সিকো।"
+    },
+    {
+      "id": "set008-g19",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "অর্থনীতি",
+      "question": "বাংলাদেশ ব্যাংক প্রতিষ্ঠিত হয় কবে?",
+      "options": [
+        "২৬ মার্চ ১৯৭১",
+        "১৬ ডিসেম্বর ১৯৭১",
+        "১ জানুয়ারি ১৯৭২",
+        "১০ এপ্রিল ১৯৭১"
+      ],
+      "answer": 1,
+      "explanation": "বাংলাদেশ ব্যাংক প্রতিষ্ঠিত হয় ১৬ ডিসেম্বর ১৯৭১।"
+    },
+    {
+      "id": "set008-g20",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "রাজশাহী বিশ্ববিদ্যালয়",
+      "question": "রাজশাহী বিশ্ববিদ্যালয়ের প্রথম উপাচার্য কে ছিলেন?",
+      "options": [
+        "ড. ইত্রাত হোসেন জুবেরী",
+        "ড. মুহম্মদ শহীদুল্লাহ",
+        "ড. কুদরাত-এ-খুদা",
+        "প্রফেসর আবদুল হাই"
+      ],
+      "answer": 0,
+      "explanation": "RU-এর (১৯৫৩) প্রথম উপাচার্য ড. ইত্রাত হোসেন জুবেরী।"
+    },
+    {
+      "id": "set008-g21",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ইতিহাস",
+      "question": "জাতিসংঘ (UN) প্রতিষ্ঠিত হয় কোন সালে?",
+      "options": [
+        "১৯৪৩",
+        "১৯৪৫",
+        "১৯৪৮",
+        "১৯৫০"
+      ],
+      "answer": 1,
+      "explanation": "জাতিসংঘ ১৯৪৫ সালে প্রতিষ্ঠিত; সদর দপ্তর নিউইয়র্কে।"
+    },
+    {
+      "id": "set008-g22",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংস্কৃতি/প্রতিষ্ঠান",
+      "question": "বাংলা একাডেমি প্রতিষ্ঠিত হয় কোন সালে?",
+      "options": [
+        "১৯৪৮",
+        "১৯৫২",
+        "১৯৫৫",
+        "১৯৬১"
+      ],
+      "answer": 2,
+      "explanation": "বাংলা একাডেমি প্রতিষ্ঠিত হয় ১৯৫৫ সালের ৩ ডিসেম্বর।"
+    },
+    {
+      "id": "set008-g23",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের অবকাঠামো",
+      "question": "পদ্মা সেতুর দৈর্ঘ্য কত এবং এটি উদ্বোধন হয় কবে?",
+      "options": [
+        "৪.৮ কিমি, ২০২১",
+        "৬.১৫ কিমি, ২৫ জুন ২০২২",
+        "৬.১৫ কিমি, ২০২০",
+        "৫.৫ কিমি, ২৫ জুন ২০২২"
+      ],
+      "answer": 1,
+      "explanation": "পদ্মা সেতু ৬.১৫ কিমি, উদ্বোধন ২৫ জুন ২০২২; বঙ্গবন্ধু সেতু ৪.৮ কিমি।"
+    },
+    {
+      "id": "set008-g24",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "গণিত/সিরিজ",
+      "question": "2, 5, 10, 17, 26, ? — পরের সংখ্যাটি কত?",
+      "options": [
+        "35",
+        "37",
+        "39",
+        "41"
+      ],
+      "answer": 1,
+      "explanation": "পার্থক্য +3,+5,+7,+9, এরপর +11 = 37।"
+    }
+  ]
+}
