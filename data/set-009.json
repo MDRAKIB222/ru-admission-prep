@@ -1,0 +1,1209 @@
+{
+  "id": "set-009",
+  "number": 9,
+  "title": "Set 009",
+  "dateAdded": "2026-12-25",
+  "secondsPerQuestion": 45,
+  "questions": [
+    {
+      "id": "set009-b01",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘অনিবার্য’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "যা এড়ানো যায়",
+        "যা এড়ানো যায় না",
+        "যা বারবার ঘটে",
+        "যা নিষেধ করা হয়েছে"
+      ],
+      "answer": 1,
+      "explanation": "অনিবার্য = যা কোনোভাবেই এড়ানো বা ঠেকানো যায় না।"
+    },
+    {
+      "id": "set009-b02",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘প্রত্যয়’ শব্দের অর্থ কোনটি নয়?",
+      "options": [
+        "বিশ্বাস",
+        "দৃঢ় ধারণা",
+        "প্রমাণ",
+        "অবিশ্বাস"
+      ],
+      "answer": 3,
+      "explanation": "প্রত্যয় মানে বিশ্বাস/দৃঢ় ধারণা; অবিশ্বাস তার বিপরীত।"
+    },
+    {
+      "id": "set009-b03",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমার্থক শব্দ",
+      "question": "‘সূর্য’ শব্দের সমার্থক শব্দ কোনটি নয়?",
+      "options": [
+        "রবি",
+        "ভানু",
+        "দিবাকর",
+        "নিশাকর"
+      ],
+      "answer": 3,
+      "explanation": "নিশাকর = চাঁদ; রবি, ভানু, দিবাকর সূর্যের সমার্থক।"
+    },
+    {
+      "id": "set009-b04",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিপরীত শব্দ",
+      "question": "‘স্থাবর’ শব্দের বিপরীত শব্দ কোনটি?",
+      "options": [
+        "অস্থাবর",
+        "জঙ্গম",
+        "চলমান",
+        "সবগুলোই"
+      ],
+      "answer": 3,
+      "explanation": "স্থাবর (অচল সম্পত্তি)-এর বিপরীত অস্থাবর/জঙ্গম/চলমান — তিনটিই ব্যবহৃত হয়।"
+    },
+    {
+      "id": "set009-b05",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘দেশপ্রেম’ শব্দটি কোন সমাসের উদাহরণ?",
+      "options": [
+        "দ্বন্দ্ব",
+        "ষষ্ঠী তৎপুরুষ",
+        "কর্মধারয়",
+        "বহুব্রীহি"
+      ],
+      "answer": 1,
+      "explanation": "দেশের প্রেম = ষষ্ঠী তৎপুরুষ সমাস।"
+    },
+    {
+      "id": "set009-b06",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘হাতেখড়ি’ শব্দটি কোন সমাসের উদাহরণ?",
+      "options": [
+        "তৎপুরুষ",
+        "দ্বন্দ্ব",
+        "অলুক তৎপুরুষ",
+        "কর্মধারয়"
+      ],
+      "answer": 2,
+      "explanation": "হাতে খড়ি — পূর্বপদে বিভক্তি লোপ পায়নি, তাই অলুক তৎপুরুষ।"
+    },
+    {
+      "id": "set009-b07",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘মনোযোগ’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+      "options": [
+        "মনঃ + যোগ",
+        "মনো + যোগ",
+        "মন + ওযোগ",
+        "মনঃ + ওযোগ"
+      ],
+      "answer": 0,
+      "explanation": "মনঃ + যোগ = মনোযোগ (বিসর্গ সন্ধি)।"
+    },
+    {
+      "id": "set009-b08",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘যদ্যপি’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+      "options": [
+        "যদি + অপি",
+        "যদ্য + পি",
+        "যদি + পি",
+        "যদ্ + অপি"
+      ],
+      "answer": 0,
+      "explanation": "যদি + অপি = যদ্যপি (ই-কারের পর স্বর এলে য-ফলা হয়)।"
+    },
+    {
+      "id": "set009-b09",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘আকাশকুসুম’ বাগধারাটির অর্থ কী?",
+      "options": [
+        "সুন্দর ফুল",
+        "অসম্ভব কল্পনা",
+        "উঁচু আশা",
+        "বিরল বস্তু"
+      ],
+      "answer": 1,
+      "explanation": "আকাশকুসুম = অসম্ভব/অবাস্তব কল্পনা।"
+    },
+    {
+      "id": "set009-b10",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘ঢাকের কাঠি’ বাগধারাটির অর্থ কী?",
+      "options": [
+        "বাদ্যযন্ত্রের অংশ",
+        "মোশাহেব/চাটুকার",
+        "শক্ত লাঠি",
+        "অকেজো জিনিস"
+      ],
+      "answer": 1,
+      "explanation": "ঢাকের কাঠি = মোশাহেব, যে অন্যের তালে তাল মেলায়।"
+    },
+    {
+      "id": "set009-b11",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "কোন বানানটি শুদ্ধ?",
+      "options": [
+        "মুমুর্ষু",
+        "মুমূর্ষু",
+        "মুমুর্ষূ",
+        "মূমুর্ষু"
+      ],
+      "answer": 1,
+      "explanation": "শুদ্ধ বানান: মুমূর্ষু (দীর্ঘ ঊ)।"
+    },
+    {
+      "id": "set009-b12",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "কোন বানানটি শুদ্ধ?",
+      "options": [
+        "স্বাতন্ত্র",
+        "স্বাতন্ত্র্য",
+        "সাতন্ত্র্য",
+        "স্বাতন্ত্য"
+      ],
+      "answer": 1,
+      "explanation": "শুদ্ধ বানান: স্বাতন্ত্র্য।"
+    },
+    {
+      "id": "set009-b13",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "প্রকৃতি-প্রত্যয়",
+      "question": "‘গায়ক’ শব্দের প্রকৃতি-প্রত্যয় কোনটি?",
+      "options": [
+        "গা + য়ক",
+        "গৈ + অক (ণক)",
+        "গায় + ক",
+        "গা + অক"
+      ],
+      "answer": 1,
+      "explanation": "গৈ ধাতু + ণক (অক) প্রত্যয় = গায়ক।"
+    },
+    {
+      "id": "set009-b14",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "কারক ও বিভক্তি",
+      "question": "‘মায়ের কাছে টাকা চাইলাম।’ — ‘মায়ের কাছে’ কোন কারক?",
+      "options": [
+        "কর্ম",
+        "অপাদান",
+        "সম্প্রদান",
+        "অধিকরণ"
+      ],
+      "answer": 1,
+      "explanation": "যার কাছ থেকে কিছু নেওয়া/চাওয়া হয় তা অপাদান কারক।"
+    },
+    {
+      "id": "set009-b15",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "এক কথায় প্রকাশ",
+      "question": "‘যা আগে কখনো দেখা যায়নি’ — এক কথায় কী?",
+      "options": [
+        "অদৃষ্টপূর্ব",
+        "অভূতপূর্ব",
+        "অশ্রুতপূর্ব",
+        "অনন্যপূর্ব"
+      ],
+      "answer": 0,
+      "explanation": "অদৃষ্টপূর্ব = আগে দেখা যায়নি; অভূতপূর্ব = আগে ঘটেনি।"
+    },
+    {
+      "id": "set009-b16",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "উপসর্গ",
+      "question": "‘উপকার’ শব্দে ‘উপ’ উপসর্গটি কোন অর্থে ব্যবহৃত হয়েছে?",
+      "options": [
+        "নিকট",
+        "সাহায্য/কল্যাণ",
+        "ক্ষুদ্র",
+        "বিপরীত"
+      ],
+      "answer": 1,
+      "explanation": "উপকারে ‘উপ’ সাহায্য বা কল্যাণ অর্থে ব্যবহৃত।"
+    },
+    {
+      "id": "set009-b17",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "পারিভাষিক শব্দ",
+      "question": "‘Revenue’ শব্দের বাংলা পারিভাষিক রূপ কোনটি?",
+      "options": [
+        "ব্যয়",
+        "রাজস্ব",
+        "মুনাফা",
+        "ঋণ"
+      ],
+      "answer": 1,
+      "explanation": "Revenue = রাজস্ব।"
+    },
+    {
+      "id": "set009-b18",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "ধ্বনি ও বর্ণ",
+      "question": "কোনটি অঘোষ মহাপ্রাণ ধ্বনি?",
+      "options": [
+        "খ",
+        "গ",
+        "ঘ",
+        "ঙ"
+      ],
+      "answer": 0,
+      "explanation": "খ অঘোষ মহাপ্রাণ; গ ঘোষ অল্পপ্রাণ, ঘ ঘোষ মহাপ্রাণ, ঙ নাসিক্য।"
+    },
+    {
+      "id": "set009-b19",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "ফেব্রুয়ারি ১৯৬৯",
+      "question": "‘ফেব্রুয়ারি ১৯৬৯’ কবিতায় কৃষ্ণচূড়ার রঙকে কবি কিসের সঙ্গে তুলনা করেছেন?",
+      "options": [
+        "আগুনের শিখা",
+        "শহিদের রক্ত",
+        "সূর্যাস্তের আভা",
+        "বসন্তের আনন্দ"
+      ],
+      "answer": 1,
+      "explanation": "শামসুর রাহমান কৃষ্ণচূড়ার লাল রঙে শহিদের রক্তের স্মৃতি দেখেছেন।"
+    },
+    {
+      "id": "set009-b20",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "তাহারেই পড়ে মনে",
+      "question": "‘তাহারেই পড়ে মনে’ কবিতায় কোন ঋতুর আগমনে কবির প্রিয়জনের কথা মনে পড়ে?",
+      "options": [
+        "শীত",
+        "বসন্ত",
+        "বর্ষা",
+        "হেমন্ত"
+      ],
+      "answer": 1,
+      "explanation": "সুফিয়া কামালের কবিতায় বসন্তের আগমনে মৃত স্বামীর স্মৃতি জাগে।"
+    },
+    {
+      "id": "set009-b21",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিভীষণের প্রতি মেঘনাদ",
+      "question": "‘বিভীষণের প্রতি মেঘনাদ’ অংশটি কোন কাব্যগ্রন্থ থেকে নেওয়া?",
+      "options": [
+        "মেঘনাদবধ কাব্য",
+        "ব্রজাঙ্গনা কাব্য",
+        "বীরাঙ্গনা কাব্য",
+        "তিলোত্তমাসম্ভব কাব্য"
+      ],
+      "answer": 0,
+      "explanation": "মাইকেল মধুসূদন দত্তের মেঘনাদবধ কাব্যের ষষ্ঠ সর্গের অংশ।"
+    },
+    {
+      "id": "set009-b22",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "নূরলদীনের কথা মনে পড়ে যায়",
+      "question": "‘নূরলদীনের কথা মনে পড়ে যায়’ কবিতার পটভূমি কোন বিদ্রোহ?",
+      "options": [
+        "সিপাহি বিদ্রোহ",
+        "রংপুরের প্রজা বিদ্রোহ",
+        "ফকির-সন্ন্যাসী বিদ্রোহ",
+        "তেভাগা আন্দোলন"
+      ],
+      "answer": 1,
+      "explanation": "সৈয়দ শামসুল হকের কবিতা ১৭৮৩ সালের রংপুর প্রজা বিদ্রোহের নূরলদীনকে নিয়ে।"
+    },
+    {
+      "id": "set009-b23",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "মহাজাগতিক কিউরেটর",
+      "question": "‘মহাজাগতিক কিউরেটর’ গল্পের লেখক কে?",
+      "options": [
+        "হুমায়ূন আহমেদ",
+        "মুহম্মদ জাফর ইকবাল",
+        "আখতারুজ্জামান ইলিয়াস",
+        "হাসান আজিজুল হক"
+      ],
+      "answer": 1,
+      "explanation": "বিজ্ঞান কল্পকাহিনি ‘মহাজাগতিক কিউরেটর’ মুহম্মদ জাফর ইকবালের লেখা।"
+    },
+    {
+      "id": "set009-b24",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সিরাজউদ্দৌলা",
+      "question": "‘সিরাজউদ্দৌলা’ নাটকের রচয়িতা কে?",
+      "options": [
+        "মুনীর চৌধুরী",
+        "সিকান্দার আবু জাফর",
+        "দ্বিজেন্দ্রলাল রায়",
+        "নুরুল মোমেন"
+      ],
+      "answer": 1,
+      "explanation": "সিকান্দার আবু জাফরের ঐতিহাসিক নাটক ‘সিরাজউদ্দৌলা’।"
+    },
+    {
+      "id": "set009-b25",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "গৃহ",
+      "question": "‘গৃহ’ প্রবন্ধে রোকেয়া সাখাওয়াত হোসেন মূলত কোন বিষয়ের সমালোচনা করেছেন?",
+      "options": [
+        "নারীর শিক্ষাহীনতা ও পরনির্ভরতা",
+        "গ্রাম্য জীবন",
+        "ধর্মীয় আচার",
+        "শহুরে সংস্কৃতি"
+      ],
+      "answer": 0,
+      "explanation": "রোকেয়া নারীর নিজস্ব গৃহ/স্বাধীন অবস্থান না থাকার সমালোচনা করেছেন।"
+    },
+    {
+      "id": "set009-b26",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "লোক-লোকান্তর",
+      "question": "আল মাহমুদের ‘লোক লোকান্তর’ কাব্যগ্রন্থটি প্রকাশিত হয় কোন সালে?",
+      "options": [
+        "১৯৫৩",
+        "১৯৬৩",
+        "১৯৭৩",
+        "১৯৮৩"
+      ],
+      "answer": 1,
+      "explanation": "আল মাহমুদের প্রথম কাব্যগ্রন্থ ‘লোক লোকান্তর’ প্রকাশিত হয় ১৯৬৩ সালে।"
+    },
+    {
+      "id": "set009-b27",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "মানব ধর্ম",
+      "question": "লালন শাহের ‘মানব ধর্ম’ গানে মানুষের পরিচয় কীসের ঊর্ধ্বে রাখা হয়েছে?",
+      "options": [
+        "ধন-সম্পদ",
+        "জাত-ধর্মের ভেদ",
+        "শিক্ষা",
+        "বয়স"
+      ],
+      "answer": 1,
+      "explanation": "লালনের মানব ধর্মে জাত-ধর্মের ভেদের ঊর্ধ্বে মানুষই বড়।"
+    },
+    {
+      "id": "set009-b28",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "পদ্মা",
+      "question": "‘পদ্মা’ কবিতাটি কোন কবির রচনা?",
+      "options": [
+        "জীবনানন্দ দাশ",
+        "ফররুখ আহমদ",
+        "কাজী নজরুল ইসলাম",
+        "আহসান হাবীব"
+      ],
+      "answer": 1,
+      "explanation": "‘পদ্মা’ কবিতা ফররুখ আহমদের রচনা।"
+    },
+    {
+      "id": "set009-e01",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: \"In the wetlands of Barishal, farmers grow vegetables on floating beds made of water hyacinth and mud. When the monsoon floods the fields, these beds rise with the water instead of drowning. After the season, the rotting bed becomes fertiliser for the next crop. Visitors often call the system old-fashioned, yet it needs no imported fertiliser and leaves the water cleaner than it found it.\" The main advantage of the floating beds during the monsoon is that they —",
+      "options": [
+        "stay dry above the flood",
+        "rise with the water and survive",
+        "need no labour at all",
+        "produce rice instead of vegetables"
+      ],
+      "answer": 1,
+      "explanation": "The passage says the beds rise with the water instead of drowning."
+    },
+    {
+      "id": "set009-e02",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (floating beds, previous question): The writer's attitude to the system is best described as —",
+      "options": [
+        "dismissive",
+        "admiring",
+        "uncertain",
+        "angry"
+      ],
+      "answer": 1,
+      "explanation": "The writer defends it against the 'old-fashioned' label, so the attitude is admiring."
+    },
+    {
+      "id": "set009-e03",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (floating beds): The word 'rotting' is closest in meaning to —",
+      "options": [
+        "growing fast",
+        "decaying",
+        "floating away",
+        "drying up"
+      ],
+      "answer": 1,
+      "explanation": "Rotting means decaying; the decayed bed becomes fertiliser."
+    },
+    {
+      "id": "set009-e04",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (floating beds): According to the passage, all of the following are true EXCEPT —",
+      "options": [
+        "the beds are made of water hyacinth and mud",
+        "the beds become fertiliser after the season",
+        "the system depends on imported fertiliser",
+        "the water is left cleaner"
+      ],
+      "answer": 2,
+      "explanation": "The passage says it needs NO imported fertiliser, so that option is false."
+    },
+    {
+      "id": "set009-e05",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "He said to me, \"You have done well.\" The indirect speech is —",
+      "options": [
+        "He told me that I had done well.",
+        "He told me that you had done well.",
+        "He said me that I have done well.",
+        "He told to me that I had done well."
+      ],
+      "answer": 0,
+      "explanation": "'You' becomes 'I' (the listener) and present perfect shifts to past perfect."
+    },
+    {
+      "id": "set009-e06",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "\"Let us go out for a walk,\" he said to his friend. The indirect speech is —",
+      "options": [
+        "He proposed to his friend that they should go out for a walk.",
+        "He ordered his friend to go out for a walk.",
+        "He told his friend let us go out for a walk.",
+        "He proposed his friend to go out for a walk."
+      ],
+      "answer": 0,
+      "explanation": "'Let us' proposals use proposed/suggested + that + should."
+    },
+    {
+      "id": "set009-e07",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "Either the teacher or the students ___ responsible for the delay.",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "has been"
+      ],
+      "answer": 1,
+      "explanation": "With either...or, the verb agrees with the nearer subject (students = are)."
+    },
+    {
+      "id": "set009-e08",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "A number of books ___ missing from the shelf.",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "has"
+      ],
+      "answer": 1,
+      "explanation": "'A number of' + plural noun takes a plural verb (contrast 'the number of')."
+    },
+    {
+      "id": "set009-e09",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "He ___ in this town since 2015.",
+      "options": [
+        "lives",
+        "is living",
+        "has been living",
+        "lived"
+      ],
+      "answer": 2,
+      "explanation": "Since + point of time with continuing action takes present perfect continuous."
+    },
+    {
+      "id": "set009-e10",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "No sooner had the bell rung than the students ___ out.",
+      "options": [
+        "rush",
+        "rushed",
+        "had rushed",
+        "have rushed"
+      ],
+      "answer": 1,
+      "explanation": "No sooner had + past participle ... than + simple past."
+    },
+    {
+      "id": "set009-e11",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "If he had studied harder, he ___ the scholarship.",
+      "options": [
+        "would get",
+        "would have got",
+        "will get",
+        "gets"
+      ],
+      "answer": 1,
+      "explanation": "Third conditional: if + past perfect, would have + past participle."
+    },
+    {
+      "id": "set009-e12",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "He is good ___ mathematics but weak in English.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "for"
+      ],
+      "answer": 1,
+      "explanation": "Good at + subject/skill."
+    },
+    {
+      "id": "set009-e13",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "The committee consists ___ seven members.",
+      "options": [
+        "of",
+        "with",
+        "in",
+        "from"
+      ],
+      "answer": 0,
+      "explanation": "Consist of = be made up of."
+    },
+    {
+      "id": "set009-e14",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms",
+      "question": "After the quarrel, they decided to bury the hatchet. Here 'bury the hatchet' means —",
+      "options": [
+        "hide a weapon",
+        "make peace",
+        "forget the past completely by leaving",
+        "start a new fight"
+      ],
+      "answer": 1,
+      "explanation": "To bury the hatchet means to end a quarrel and make peace."
+    },
+    {
+      "id": "set009-e15",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms",
+      "question": "He passed the exam by the skin of his teeth. This means he —",
+      "options": [
+        "passed easily",
+        "barely passed",
+        "failed narrowly",
+        "cheated"
+      ],
+      "answer": 1,
+      "explanation": "By the skin of one's teeth = only just, barely."
+    },
+    {
+      "id": "set009-e16",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Synonyms",
+      "question": "The synonym of 'abundant' is —",
+      "options": [
+        "scarce",
+        "plentiful",
+        "rare",
+        "tiny"
+      ],
+      "answer": 1,
+      "explanation": "Abundant means plentiful, existing in large quantities."
+    },
+    {
+      "id": "set009-e17",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Antonyms",
+      "question": "The antonym of 'ancient' is —",
+      "options": [
+        "old",
+        "modern",
+        "antique",
+        "primitive"
+      ],
+      "answer": 1,
+      "explanation": "Ancient (very old) contrasts with modern."
+    },
+    {
+      "id": "set009-e18",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Voice",
+      "question": "'They are building a new bridge.' The passive form is —",
+      "options": [
+        "A new bridge is built by them.",
+        "A new bridge is being built by them.",
+        "A new bridge was being built by them.",
+        "A new bridge has been built by them."
+      ],
+      "answer": 1,
+      "explanation": "Present continuous passive: is being + past participle."
+    },
+    {
+      "id": "set009-e19",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct spelling",
+      "question": "Which spelling is correct?",
+      "options": [
+        "enviroment",
+        "environment",
+        "envirenment",
+        "enviornment"
+      ],
+      "answer": 1,
+      "explanation": "Correct spelling: environment."
+    },
+    {
+      "id": "set009-e20",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "Hardly had I reached home ___ it began to rain.",
+      "options": [
+        "than",
+        "when",
+        "then",
+        "that"
+      ],
+      "answer": 1,
+      "explanation": "Hardly/scarcely ... when; no sooner ... than."
+    },
+    {
+      "id": "set009-e21",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "I would rather you ___ the truth now.",
+      "options": [
+        "tell",
+        "told",
+        "will tell",
+        "have told"
+      ],
+      "answer": 1,
+      "explanation": "Would rather + subject + past subjunctive (told) for present preference about another person."
+    },
+    {
+      "id": "set009-e22",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct sentence",
+      "question": "Which sentence is correct?",
+      "options": [
+        "He is more smarter than his brother.",
+        "He is smarter than his brother.",
+        "He is most smart than his brother.",
+        "He is smarter then his brother."
+      ],
+      "answer": 1,
+      "explanation": "Comparative of smart is smarter; no double comparative, and 'than' not 'then'."
+    },
+    {
+      "id": "set009-e23",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "One-word substitution",
+      "question": "A person who studies the stars and planets is called an —",
+      "options": [
+        "astrologer",
+        "astronomer",
+        "geologist",
+        "botanist"
+      ],
+      "answer": 1,
+      "explanation": "An astronomer studies celestial bodies scientifically; an astrologer claims to foretell fate."
+    },
+    {
+      "id": "set009-e24",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Tag question",
+      "question": "Nobody called, ___?",
+      "options": [
+        "did they",
+        "didn't they",
+        "does he",
+        "wasn't it"
+      ],
+      "answer": 0,
+      "explanation": "Nobody is negative in sense, so the tag is positive: did they?"
+    },
+    {
+      "id": "set009-e25",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Phrasal verbs",
+      "question": "The fire brigade put ___ the fire within an hour.",
+      "options": [
+        "off",
+        "out",
+        "up",
+        "down"
+      ],
+      "answer": 1,
+      "explanation": "Put out = extinguish a fire (put off = postpone)."
+    },
+    {
+      "id": "set009-e26",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Articles",
+      "question": "___ water in this pond is not safe to drink.",
+      "options": [
+        "A",
+        "An",
+        "The",
+        "No article"
+      ],
+      "answer": 2,
+      "explanation": "Specific water (in this pond) takes 'the'."
+    },
+    {
+      "id": "set009-e27",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Degree",
+      "question": "This is ___ interesting book I have ever read.",
+      "options": [
+        "the most",
+        "more",
+        "most",
+        "much"
+      ],
+      "answer": 0,
+      "explanation": "Superlative with 'ever' takes 'the most'."
+    },
+    {
+      "id": "set009-e28",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Vocabulary in context",
+      "question": "The medicine will relieve your pain within minutes. Here 'relieve' means —",
+      "options": [
+        "increase",
+        "lessen",
+        "cause",
+        "ignore"
+      ],
+      "answer": 1,
+      "explanation": "Relieve means to lessen or remove pain."
+    },
+    {
+      "id": "set009-g01",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "মুক্তিযুদ্ধে ৪ নম্বর সেক্টর ও ৯ নম্বর সেক্টরের কমান্ডার যথাক্রমে কে ছিলেন?",
+      "options": [
+        "সি আর দত্ত ও এম এ জলিল",
+        "এম এ জলিল ও সি আর দত্ত",
+        "খালেদ মোশাররফ ও আবু তাহের",
+        "কাজী নুরুজ্জামান ও খাদেমুল বাশার"
+      ],
+      "answer": 0,
+      "explanation": "৪ নম্বর সেক্টর সি আর দত্ত (সিলেট), ৯ নম্বর সেক্টর এম এ জলিল (বরিশাল অঞ্চল)।"
+    },
+    {
+      "id": "set009-g02",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বাংলাদেশের রাজনৈতিক ইতিহাস",
+      "question": "জিয়াউর রহমানের খাল খনন কর্মসূচির সূচনা হয় কোন খাল দিয়ে?",
+      "options": [
+        "উলশী খাল",
+        "তিস্তা খাল",
+        "গড়াই খাল",
+        "মধুমতি খাল"
+      ],
+      "answer": 0,
+      "explanation": "১৯৭৬ সালে যশোরের উলশী খাল খননের মাধ্যমে কর্মসূচি শুরু হয়।"
+    },
+    {
+      "id": "set009-g03",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "ভাষা আন্দোলন",
+      "question": "প্রথম রাষ্ট্রভাষা সংগ্রাম পরিষদ গঠিত হয় কোন সালে?",
+      "options": [
+        "১৯৪৭",
+        "১৯৪৮",
+        "১৯৫০",
+        "১৯৫২"
+      ],
+      "answer": 0,
+      "explanation": "১৯৪৭ সালের অক্টোবরে প্রথম রাষ্ট্রভাষা সংগ্রাম পরিষদ গঠিত হয়।"
+    },
+    {
+      "id": "set009-g04",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "সংবিধান",
+      "question": "সম্পত্তির অধিকার ও সুপ্রিম কোর্ট প্রতিষ্ঠার কথা যথাক্রমে সংবিধানের কোন কোন অনুচ্ছেদে আছে?",
+      "options": [
+        "৪২ ও ৯৪",
+        "৩২ ও ৬৫",
+        "২৭ ও ৪৮",
+        "৩৯ ও ৭০"
+      ],
+      "answer": 0,
+      "explanation": "অনুচ্ছেদ ৪২ সম্পত্তির অধিকার, অনুচ্ছেদ ৯৪ সুপ্রিম কোর্ট।"
+    },
+    {
+      "id": "set009-g05",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বাংলাদেশের ভূগোল",
+      "question": "বাংলাদেশের সবচেয়ে বড় বিল কোনটি?",
+      "options": [
+        "চলন বিল",
+        "হাকালুকি হাওর",
+        "টাঙ্গুয়ার হাওর",
+        "বিল ডাকাতিয়া"
+      ],
+      "answer": 0,
+      "explanation": "চলন বিল দেশের সবচেয়ে বড় বিল; হাকালুকি সবচেয়ে বড় হাওর।"
+    },
+    {
+      "id": "set009-g06",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "আন্তর্জাতিক সংস্থা",
+      "question": "WHO ও FAO-এর সদর দপ্তর যথাক্রমে কোন কোন শহরে?",
+      "options": [
+        "জেনেভা ও রোম",
+        "রোম ও জেনেভা",
+        "প্যারিস ও জেনেভা",
+        "জেনেভা ও ভিয়েনা"
+      ],
+      "answer": 0,
+      "explanation": "WHO জেনেভা (সুইজারল্যান্ড), FAO রোম (ইতালি) — শহর ধরে মনে রাখো: জেনেভা=WHO/ILO/WTO, রোম=FAO।"
+    },
+    {
+      "id": "set009-g07",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ভূগোল/প্রণালী",
+      "question": "হরমুজ প্রণালী ও বাব এল-মান্দেব প্রণালী যথাক্রমে কোন কোন সাগর/উপসাগরকে যুক্ত করেছে?",
+      "options": [
+        "পারস্য উপসাগর–ওমান উপসাগর ও লোহিত সাগর–এডেন উপসাগর",
+        "লোহিত সাগর–এডেন উপসাগর ও পারস্য উপসাগর–ওমান উপসাগর",
+        "ভূমধ্যসাগর–আটলান্টিক ও কৃষ্ণ সাগর–মারমারা",
+        "ভারত মহাসাগর–প্রশান্ত মহাসাগর ও আটলান্টিক–প্রশান্ত"
+      ],
+      "answer": 0,
+      "explanation": "হরমুজ ইরান-ওমানের মাঝে পারস্য উপসাগরের মুখে; বাব এল-মান্দেব লোহিত সাগরকে এডেন উপসাগরে মেলায়।"
+    },
+    {
+      "id": "set009-g08",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ভূগোল/মরুভূমি",
+      "question": "গোবি মরুভূমি ও আতাকামা মরুভূমি যথাক্রমে কোথায় অবস্থিত?",
+      "options": [
+        "মঙ্গোলিয়া-চীন ও চিলি",
+        "চিলি ও মঙ্গোলিয়া-চীন",
+        "আর্জেন্টিনা ও অস্ট্রেলিয়া",
+        "সৌদি আরব ও ভারত-পাকিস্তান"
+      ],
+      "answer": 0,
+      "explanation": "গোবি মঙ্গোলিয়া-চীনে, আতাকামা চিলিতে (পৃথিবীর শুষ্কতম)।"
+    },
+    {
+      "id": "set009-g09",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ভূগোল/রাজধানী",
+      "question": "মিয়ানমার ও কাজাখস্তানের রাজধানী যথাক্রমে কোন দুটি?",
+      "options": [
+        "নেপিডো ও আস্তানা",
+        "ইয়াঙ্গুন ও আলমাটি",
+        "নেপিডো ও আলমাটি",
+        "ইয়াঙ্গুন ও আস্তানা"
+      ],
+      "answer": 0,
+      "explanation": "মিয়ানমারের রাজধানী নেপিডো (ইয়াঙ্গুন নয়), কাজাখস্তানের আস্তানা (আলমাটি নয়)।"
+    },
+    {
+      "id": "set009-g10",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব মুদ্রা",
+      "question": "ফিলিপাইনের মুদ্রার নাম কী?",
+      "options": [
+        "পেসো",
+        "বাথ",
+        "রিঙ্গিত",
+        "কিয়াট"
+      ],
+      "answer": 0,
+      "explanation": "ফিলিপাইন পেসো; বাথ থাইল্যান্ড, রিঙ্গিত মালয়েশিয়া, কিয়াট মিয়ানমার।"
+    },
+    {
+      "id": "set009-g11",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিজ্ঞান",
+      "question": "প্রকৃতিতে সবচেয়ে কঠিন পদার্থ কোনটি?",
+      "options": [
+        "লোহা",
+        "হীরা",
+        "কোয়ার্টজ",
+        "টাংস্টেন"
+      ],
+      "answer": 1,
+      "explanation": "হীরা (কার্বনের রূপ) প্রকৃতির সবচেয়ে কঠিন পদার্থ।"
+    },
+    {
+      "id": "set009-g12",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিজ্ঞান",
+      "question": "মানবদেহের সবচেয়ে বড় অঙ্গ কোনটি?",
+      "options": [
+        "যকৃত",
+        "ত্বক",
+        "হৃৎপিণ্ড",
+        "মস্তিষ্ক"
+      ],
+      "answer": 1,
+      "explanation": "ত্বক দেহের সবচেয়ে বড় অঙ্গ; যকৃত সবচেয়ে বড় অভ্যন্তরীণ গ্রন্থি।"
+    },
+    {
+      "id": "set009-g13",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "ICT",
+      "question": "কম্পিউটারের মস্তিষ্ক বলা হয় কোনটিকে?",
+      "options": [
+        "RAM",
+        "CPU",
+        "হার্ড ডিস্ক",
+        "মাদারবোর্ড"
+      ],
+      "answer": 1,
+      "explanation": "CPU (Central Processing Unit) কম্পিউটারের মস্তিষ্ক।"
+    },
+    {
+      "id": "set009-g14",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "প্রাচীন/মধ্যযুগীয় বাংলা",
+      "question": "বাংলায় সেন বংশের প্রতিষ্ঠাতা কে?",
+      "options": [
+        "বিজয় সেন",
+        "বল্লাল সেন",
+        "লক্ষ্মণ সেন",
+        "সামন্ত সেন"
+      ],
+      "answer": 0,
+      "explanation": "বিজয় সেন সেন বংশের প্রকৃত প্রতিষ্ঠাতা; বল্লাল তাঁর পুত্র।"
+    },
+    {
+      "id": "set009-g15",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "খেলাধুলা",
+      "question": "বাংলাদেশ প্রথম অলিম্পিকে অংশ নেয় কোন সালে?",
+      "options": [
+        "১৯৮৪",
+        "১৯৯২",
+        "২০০০",
+        "১৯৭৬"
+      ],
+      "answer": 0,
+      "explanation": "১৯৮৪ সালের লস অ্যাঞ্জেলেস অলিম্পিকে বাংলাদেশের প্রথম অংশগ্রহণ।"
+    },
+    {
+      "id": "set009-g16",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "অর্থনীতি",
+      "question": "জাতীয় রাজস্ব বোর্ড (NBR)-এর প্রধান কাজ কোনটি?",
+      "options": [
+        "মুদ্রা ছাপানো",
+        "কর ও শুল্ক আদায়",
+        "ব্যাংক তদারকি",
+        "বাজেট পেশ"
+      ],
+      "answer": 1,
+      "explanation": "NBR আয়কর, ভ্যাট ও শুল্ক আদায় করে; মুদ্রা ছাপায় বাংলাদেশ ব্যাংক।"
+    },
+    {
+      "id": "set009-g17",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "শিক্ষা/প্রতিষ্ঠান",
+      "question": "জাতীয় বিশ্ববিদ্যালয় প্রতিষ্ঠিত হয় কোন সালে ও কোথায়?",
+      "options": [
+        "১৯৯২, গাজীপুর",
+        "১৯৮৫, ঢাকা",
+        "১৯৯২, ঢাকা",
+        "২০০১, গাজীপুর"
+      ],
+      "answer": 0,
+      "explanation": "জাতীয় বিশ্ববিদ্যালয় ১৯৯২ সালে গাজীপুরে প্রতিষ্ঠিত।"
+    },
+    {
+      "id": "set009-g18",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ইতিহাস",
+      "question": "মহাত্মা গান্ধী নিহত হন কোন সালে?",
+      "options": [
+        "১৯৪৭",
+        "১৯৪৮",
+        "১৯৫০",
+        "১৯৪৫"
+      ],
+      "answer": 1,
+      "explanation": "১৯৪৮ সালের ৩০ জানুয়ারি গান্ধী নিহত হন।"
+    },
+    {
+      "id": "set009-g19",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "পুরস্কার/রাষ্ট্রীয়",
+      "question": "বাংলা একাডেমি পুরস্কার প্রবর্তন করা হয় কোন সালে?",
+      "options": [
+        "১৯৫৫",
+        "১৯৬০",
+        "১৯৭৬",
+        "১৯৭৭"
+      ],
+      "answer": 1,
+      "explanation": "বাংলা একাডেমি পুরস্কার ১৯৬০ সাল থেকে; একাডেমি প্রতিষ্ঠা ১৯৫৫।"
+    },
+    {
+      "id": "set009-g20",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বাংলাদেশের অবকাঠামো",
+      "question": "ঢাকা মেট্রোরেল (MRT-6) উদ্বোধন হয় কবে?",
+      "options": [
+        "২৮ ডিসেম্বর ২০২২",
+        "২৫ জুন ২০২২",
+        "১৬ ডিসেম্বর ২০২১",
+        "২৬ মার্চ ২০২৩"
+      ],
+      "answer": 0,
+      "explanation": "MRT-6 (উত্তরা–মতিঝিল) উদ্বোধন ২৮ ডিসেম্বর ২০২২; ২৫ জুন ২০২২ পদ্মা সেতু।"
+    },
+    {
+      "id": "set009-g21",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বাংলাদেশের ভূগোল/নদী",
+      "question": "সুরমা ও কুশিয়ারা নদী মিলিত হয়ে কোন নদীর সৃষ্টি করেছে?",
+      "options": [
+        "মেঘনা",
+        "যমুনা",
+        "পদ্মা",
+        "ব্রহ্মপুত্র"
+      ],
+      "answer": 0,
+      "explanation": "সুরমা+কুশিয়ারা মিলে মেঘনা নদী গঠন করেছে।"
+    },
+    {
+      "id": "set009-g22",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "আন্তর্জাতিক সংস্থা",
+      "question": "ইউরোপীয় ইউনিয়ন (EU)-এর সদর দপ্তর কোথায়?",
+      "options": [
+        "প্যারিস",
+        "ব্রাসেলস",
+        "বার্লিন",
+        "জেনেভা"
+      ],
+      "answer": 1,
+      "explanation": "EU-এর সদর দপ্তর বেলজিয়ামের ব্রাসেলসে।"
+    },
+    {
+      "id": "set009-g23",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিজ্ঞান",
+      "question": "DNA-এর দ্বি-হেলিক্স (double helix) মডেল দেন কোন দুই বিজ্ঞানী?",
+      "options": [
+        "ওয়াটসন ও ক্রিক",
+        "ডারউইন ও ল্যামার্ক",
+        "নিউটন ও আইনস্টাইন",
+        "পাস্তুর ও ফ্লেমিং"
+      ],
+      "answer": 0,
+      "explanation": "১৯৫৩ সালে ওয়াটসন ও ক্রিক DNA-এর double helix মডেল দেন।"
+    },
+    {
+      "id": "set009-g24",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "গণিত/সিরিজ",
+      "question": "5, 11, 23, 47, 95, ? — পরের সংখ্যাটি কত?",
+      "options": [
+        "143",
+        "191",
+        "190",
+        "187"
+      ],
+      "answer": 1,
+      "explanation": "প্রতিবার ×2+1: 95×2+1 = 191।"
+    }
+  ]
+}
