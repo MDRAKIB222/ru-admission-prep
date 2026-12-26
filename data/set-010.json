@@ -1,0 +1,1209 @@
+{
+  "id": "set-010",
+  "number": 10,
+  "title": "Set 010",
+  "dateAdded": "2026-12-26",
+  "secondsPerQuestion": 45,
+  "questions": [
+    {
+      "id": "set010-b01",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘নিরন্তর’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "নীরব",
+        "মাঝে মাঝে",
+        "অন্তহীন পথ",
+        "অবিরাম"
+      ],
+      "answer": 3,
+      "explanation": "নিরন্তর = বিরামহীন, অবিরাম।"
+    },
+    {
+      "id": "set010-b02",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘সংশয়’ শব্দের অর্থ কোনটি নয়?",
+      "options": [
+        "সন্দেহ",
+        "নিশ্চয়তা",
+        "দ্বিধা",
+        "অনিশ্চয়তা"
+      ],
+      "answer": 1,
+      "explanation": "সংশয় মানে সন্দেহ/দ্বিধা; নিশ্চয়তা তার উল্টো।"
+    },
+    {
+      "id": "set010-b03",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমার্থক শব্দ",
+      "question": "‘বায়ু’ শব্দের সমার্থক শব্দ কোনটি?",
+      "options": [
+        "অনিল",
+        "অর্ণব",
+        "অম্বর",
+        "অনল"
+      ],
+      "answer": 0,
+      "explanation": "অনিল = বাতাস; অনল = আগুন, অর্ণব = সাগর, অম্বর = আকাশ।"
+    },
+    {
+      "id": "set010-b04",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিপরীত শব্দ",
+      "question": "‘কৃপণ’ শব্দের বিপরীত শব্দ কোনটি?",
+      "options": [
+        "ধনী",
+        "দাতা",
+        "উদার",
+        "ব্যয়ী"
+      ],
+      "answer": 2,
+      "explanation": "কৃপণের বিপরীত উদার — দাতা হলেও মূল বিপরীত অর্থ উদারতায়।"
+    },
+    {
+      "id": "set010-b05",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘সিংহাসন’ কোন সমাসের উদাহরণ?",
+      "options": [
+        "কর্মধারয়",
+        "তৎপুরুষ",
+        "মধ্যপদলোপী কর্মধারয়",
+        "বহুব্রীহি"
+      ],
+      "answer": 2,
+      "explanation": "সিংহচিহ্নিত আসন — মাঝের ‘চিহ্নিত’ পদ লোপ পেয়েছে, তাই মধ্যপদলোপী কর্মধারয়।"
+    },
+    {
+      "id": "set010-b06",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘প্রতিদিন’ কোন সমাস?",
+      "options": [
+        "দ্বন্দ্ব",
+        "বহুব্রীহি",
+        "তৎপুরুষ",
+        "অব্যয়ীভাব"
+      ],
+      "answer": 3,
+      "explanation": "দিনে দিনে = প্রতিদিন; পূর্বপদ ‘প্রতি’ অব্যয় প্রধান, তাই অব্যয়ীভাব।"
+    },
+    {
+      "id": "set010-b07",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘দিগন্ত’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+      "options": [
+        "দিগ + অন্ত",
+        "দিক্ + ণ্ত",
+        "দি + গন্ত",
+        "দিক্ + অন্ত"
+      ],
+      "answer": 3,
+      "explanation": "দিক্ + অন্ত = দিগন্ত (ক্ + স্বর → গ)।"
+    },
+    {
+      "id": "set010-b08",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘নিরীক্ষণ’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+      "options": [
+        "নি + রীক্ষণ",
+        "নিরী + ক্ষণ",
+        "নিঃ + ঈক্ষণ",
+        "নির + ঈক্ষণ"
+      ],
+      "answer": 2,
+      "explanation": "নিঃ + ঈক্ষণ = নিরীক্ষণ (বিসর্গ → র)।"
+    },
+    {
+      "id": "set010-b09",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘আষাঢ়ে গল্প’ বাগধারাটির অর্থ কী?",
+      "options": [
+        "দীর্ঘ গল্প",
+        "বর্ষার গল্প",
+        "লোককথা",
+        "অবিশ্বাস্য/অলীক কাহিনি"
+      ],
+      "answer": 3,
+      "explanation": "আষাঢ়ে গল্প = অবিশ্বাস্য, বানানো কাহিনি।"
+    },
+    {
+      "id": "set010-b10",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘তীর্থের কাক’ বাগধারাটির অর্থ কী?",
+      "options": [
+        "চালাক লোক",
+        "ভ্রমণপ্রিয়",
+        "ধার্মিক ব্যক্তি",
+        "প্রত্যাশায় অপেক্ষমাণ ব্যক্তি"
+      ],
+      "answer": 3,
+      "explanation": "তীর্থের কাক = কিছু পাওয়ার আশায় অপেক্ষা করে থাকা ব্যক্তি।"
+    },
+    {
+      "id": "set010-b11",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "কোন বানানটি শুদ্ধ?",
+      "options": [
+        "মুমুর্ষু",
+        "মুমূর্ষূ",
+        "মুমূর্ষু",
+        "মূমূর্ষু"
+      ],
+      "answer": 2,
+      "explanation": "শুদ্ধ বানান ‘মুমূর্ষু’ (মু + মূ + র্ষু)।"
+    },
+    {
+      "id": "set010-b12",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "কোন বানানটি শুদ্ধ?",
+      "options": [
+        "সত্তা",
+        "স্বত্তা",
+        "সত্বা",
+        "স্বত্বা"
+      ],
+      "answer": 0,
+      "explanation": "শুদ্ধ বানান ‘সত্তা’ (সৎ + তা)।"
+    },
+    {
+      "id": "set010-b13",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "প্রকৃতি-প্রত্যয়",
+      "question": "‘শ্রবণ’ শব্দের প্রকৃতি-প্রত্যয় কোনটি?",
+      "options": [
+        "শ্রু + অণ",
+        "শ্রু + অন",
+        "শ্রো + অন",
+        "শ্রব + অন"
+      ],
+      "answer": 1,
+      "explanation": "শ্রু ধাতু + অন প্রত্যয় = শ্রবণ।"
+    },
+    {
+      "id": "set010-b14",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "কারক ও বিভক্তি",
+      "question": "‘ছেলেটি বল খেলে।’ — ‘বল’ কোন কারক?",
+      "options": [
+        "অপাদান",
+        "করণ",
+        "কর্ম",
+        "কর্তা"
+      ],
+      "answer": 2,
+      "explanation": "কী খেলে? — বল; ক্রিয়ার বিষয় বলে কর্মকারক (শূন্য বিভক্তি)।"
+    },
+    {
+      "id": "set010-b15",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "এক কথায় প্রকাশ",
+      "question": "‘যা মাটি ভেদ করে ওপরে ওঠে’ — এক কথায় কী?",
+      "options": [
+        "বৃক্ষ",
+        "উদ্ভিদ",
+        "শস্য",
+        "অঙ্কুর"
+      ],
+      "answer": 1,
+      "explanation": "মাটি ভেদ করে ওঠে বলে উদ্ভিদ।"
+    },
+    {
+      "id": "set010-b16",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "উপসর্গ",
+      "question": "‘অভিযোগ’ শব্দে ‘অভি’ উপসর্গটি কোন অর্থে ব্যবহৃত হয়েছে?",
+      "options": [
+        "ভালোভাবে",
+        "কাছে",
+        "বিরুদ্ধে/দিকে",
+        "পরে"
+      ],
+      "answer": 2,
+      "explanation": "অভিযোগে ‘অভি’ বিরুদ্ধে/উদ্দেশ্যে অর্থে এসেছে।"
+    },
+    {
+      "id": "set010-b17",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "পারিভাষিক শব্দ",
+      "question": "‘Subsidy’ শব্দের বাংলা পারিভাষিক রূপ কোনটি?",
+      "options": [
+        "ভর্তুকি",
+        "কর",
+        "ঋণ",
+        "মুনাফা"
+      ],
+      "answer": 0,
+      "explanation": "Subsidy = ভর্তুকি (সরকারি আর্থিক সহায়তা)।"
+    },
+    {
+      "id": "set010-b18",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "ধ্বনি ও বর্ণ",
+      "question": "কোনটি ঘোষ অল্পপ্রাণ ধ্বনি?",
+      "options": [
+        "খ",
+        "ক",
+        "গ",
+        "ঘ"
+      ],
+      "answer": 2,
+      "explanation": "গ = ঘোষ অল্পপ্রাণ; ঘ ঘোষ মহাপ্রাণ, ক/খ অঘোষ।"
+    },
+    {
+      "id": "set010-b19",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "পদ্মা নদীর মাঝি",
+      "question": "‘পদ্মা নদীর মাঝি’ উপন্যাসের কেন্দ্রীয় মাঝি চরিত্র কোনটি?",
+      "options": [
+        "গণেশ",
+        "রাসু",
+        "হোসেন মিয়া",
+        "কুবের"
+      ],
+      "answer": 3,
+      "explanation": "কুবের উপন্যাসের কেন্দ্রীয় মাঝি; হোসেন মিয়া ময়নাদ্বীপের স্বপ্ন দেখায়।"
+    },
+    {
+      "id": "set010-b20",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বনলতা সেন",
+      "question": "‘পাখির নীড়ের মতো চোখ তুলে’ — এখানে চোখের উপমায় মূল ভাব কোনটি?",
+      "options": [
+        "কৌতূহল",
+        "ক্লান্তি",
+        "আশ্রয় ও প্রশান্তি",
+        "ভয়"
+      ],
+      "answer": 2,
+      "explanation": "নীড় আশ্রয়ের প্রতীক — বনলতার চোখে কবি আশ্রয় ও প্রশান্তি খুঁজে পান।"
+    },
+    {
+      "id": "set010-b21",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "হৈমন্তী",
+      "question": "‘হৈমন্তী’ গল্পে হৈমন্তীর বাবার নাম কী?",
+      "options": [
+        "অপু",
+        "গৌরীশঙ্কর",
+        "বনমালী",
+        "শম্ভুনাথ"
+      ],
+      "answer": 1,
+      "explanation": "হৈমন্তীর বাবা গৌরীশঙ্কর; যৌতুকের বাকি টাকা নিয়ে শ্বশুরবাড়ির চাপই গল্পের সংকট।"
+    },
+    {
+      "id": "set010-b22",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "তিতাস একটি নদীর নাম",
+      "question": "‘তিতাস একটি নদীর নাম’ উপন্যাসের একটি প্রধান চরিত্র কোনটি?",
+      "options": [
+        "কুবের",
+        "অপু",
+        "কিশোর",
+        "মজিদ"
+      ],
+      "answer": 2,
+      "explanation": "কিশোর তিতাস-পারের মালো জীবনের প্রধান চরিত্রদের একজন।"
+    },
+    {
+      "id": "set010-b23",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সূর্য দীঘল বাড়ী",
+      "question": "‘সূর্য দীঘল বাড়ী’ উপন্যাসের পটভূমিতে কোন ঐতিহাসিক সংকট প্রধান?",
+      "options": [
+        "১৯৪৩-এর দুর্ভিক্ষ",
+        "দেশভাগ",
+        "ভাষা আন্দোলন",
+        "মুক্তিযুদ্ধ"
+      ],
+      "answer": 0,
+      "explanation": "আবু ইসহাকের উপন্যাসটি ১৯৪৩-এর দুর্ভিক্ষ-পরবর্তী গ্রামবাংলার দারিদ্র্য নিয়ে।"
+    },
+    {
+      "id": "set010-b24",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "চিলেকোঠার সেপাই",
+      "question": "‘চিলেকোঠার সেপাই’ উপন্যাসের কেন্দ্রীয় চরিত্র কে?",
+      "options": [
+        "খিজির",
+        "আনোয়ার",
+        "ওসমান",
+        "হাড্ডি খিজির"
+      ],
+      "answer": 2,
+      "explanation": "কেন্দ্রীয় চরিত্র ওসমান; ১৯৬৯-এর গণঅভ্যুত্থান তার চারপাশে ঘটে।"
+    },
+    {
+      "id": "set010-b25",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "অর্ধাঙ্গী",
+      "question": "রোকেয়া সাখাওয়াত হোসেনের ‘অর্ধাঙ্গী’ প্রবন্ধের মূল দাবি কোনটি?",
+      "options": [
+        "বাল্যবিবাহ সমর্থন",
+        "পর্দা প্রথা জোরদার",
+        "নারীর শিক্ষা ও সমান মর্যাদা",
+        "নারীর গৃহকর্মে সীমাবদ্ধতা"
+      ],
+      "answer": 2,
+      "explanation": "‘অর্ধাঙ্গী’তে রোকেয়া নারীকে পুরুষের সমান মর্যাদা ও শিক্ষার অধিকার দাবি করেন।"
+    },
+    {
+      "id": "set010-b26",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "প্রতিদান",
+      "question": "জসীমউদ্দীনের ‘প্রতিদান’ কবিতার মূল ভাব কোনটি?",
+      "options": [
+        "প্রতিশোধ",
+        "ক্ষতির বদলে নিঃস্বার্থ ভালোবাসা",
+        "ধনসম্পদ",
+        "প্রকৃতি বর্ণনা"
+      ],
+      "answer": 1,
+      "explanation": "যে ঘর ভেঙেছে তাকে ঘর বেঁধে দেওয়ার মধ্য দিয়ে নিঃস্বার্থ ভালোবাসাই কবিতার ভাব।"
+    },
+    {
+      "id": "set010-b27",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "লালসালু",
+      "question": "‘লালসালু’ উপন্যাসে মজিদ কোন গ্রামে মাজার প্রতিষ্ঠা করে?",
+      "options": [
+        "নোয়াখালী",
+        "মহব্বতনগর",
+        "আমতলী",
+        "ময়নাদ্বীপ"
+      ],
+      "answer": 1,
+      "explanation": "মজিদ মহব্বতনগর গ্রামে অজ্ঞাত কবরকে মাজার বানিয়ে ধর্মব্যবসা চালায়।"
+    },
+    {
+      "id": "set010-b28",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "ঐকতান",
+      "question": "রবীন্দ্রনাথের ‘ঐকতান’ কবিতায় কবি কাদের জীবনের গান গাইতে চান?",
+      "options": [
+        "সাধারণ মানুষের",
+        "কবিদের",
+        "দেবতাদের",
+        "রাজাদের"
+      ],
+      "answer": 0,
+      "explanation": "‘ঐকতান’-এ কবি সাধারণ মানুষের জীবনের সুর নিজের কবিতায় ধরতে চান।"
+    },
+    {
+      "id": "set010-e01",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: In many dense cities, rooftop gardens have moved from a hobby to a quiet tool of survival. Plants shade the roof, so rooms below stay cooler and fans run for fewer hours. Soil also holds rain for a while, slowing the rush of water into drains during heavy showers. Yet a green roof is not a magic cure: weak structures can be damaged by extra weight, and in dry months the garden may drink more water than it saves. Cities that succeed usually begin with strong public buildings, train caretakers, and choose plants that already survive on little water.\nQ1. The author's main point is that rooftop gardens —",
+      "options": [
+        "should replace all parks",
+        "always save water",
+        "are mainly a hobby",
+        "help cities, but only when planned carefully"
+      ],
+      "answer": 3,
+      "explanation": "Benefits are real but conditional on structure, water and caretakers."
+    },
+    {
+      "id": "set010-e02",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Q2. According to the passage, soil on a roof helps during heavy rain by —",
+      "options": [
+        "making rain fall less",
+        "training caretakers",
+        "cooling the rooms",
+        "holding water and slowing drainage"
+      ],
+      "answer": 3,
+      "explanation": "Soil holds rain, slowing the rush into drains."
+    },
+    {
+      "id": "set010-e03",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Q3. The phrase 'not a magic cure' suggests that rooftop gardens —",
+      "options": [
+        "have no benefits",
+        "are a kind of trick",
+        "need magic to grow",
+        "cannot solve every city problem alone"
+      ],
+      "answer": 3,
+      "explanation": "It warns against expecting a complete solution."
+    },
+    {
+      "id": "set010-e04",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Q4. Which of the following is NOT mentioned as part of a successful plan?",
+      "options": [
+        "Building taller drains",
+        "Starting with strong public buildings",
+        "Choosing low-water plants",
+        "Training caretakers"
+      ],
+      "answer": 0,
+      "explanation": "Strong buildings, caretakers and low-water plants are mentioned; taller drains are not."
+    },
+    {
+      "id": "set010-e05",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "He said to me, \"You were absent yesterday, weren't you?\" — Indirect speech:",
+      "options": [
+        "He asked me if I had been absent the previous day.",
+        "He said that I had been absent the day before, wasn't I.",
+        "He told me that I was absent yesterday, weren't I.",
+        "He asked me whether you had been absent yesterday."
+      ],
+      "answer": 0,
+      "explanation": "Tag question becomes if-clause; you→I, yesterday→the previous day, past→past perfect."
+    },
+    {
+      "id": "set010-e06",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "\"How foolish I have been!\" he said. — Indirect speech:",
+      "options": [
+        "He told that he was very foolish.",
+        "He said how foolish he has been.",
+        "He exclaimed how foolish I had been.",
+        "He exclaimed that he had been very foolish."
+      ],
+      "answer": 3,
+      "explanation": "Exclamatory how + adjective → exclaimed that ... very; present perfect → past perfect."
+    },
+    {
+      "id": "set010-e07",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "Neither the teacher nor the students ___ aware of the change.",
+      "options": [
+        "has been",
+        "was",
+        "were",
+        "is"
+      ],
+      "answer": 2,
+      "explanation": "With neither...nor the verb agrees with the nearer subject, students (plural)."
+    },
+    {
+      "id": "set010-e08",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "The colour of his eyes ___ light brown.",
+      "options": [
+        "are",
+        "have been",
+        "were",
+        "is"
+      ],
+      "answer": 3,
+      "explanation": "Subject is colour (singular); 'of his eyes' is only a modifier."
+    },
+    {
+      "id": "set010-e09",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "By the time he arrived, we ___ dinner.",
+      "options": [
+        "had finished",
+        "finishes",
+        "finish",
+        "have finished"
+      ],
+      "answer": 0,
+      "explanation": "Earlier of two past actions takes past perfect: had finished."
+    },
+    {
+      "id": "set010-e10",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "If he ___ more carefully, he would not have made the mistake.",
+      "options": [
+        "had worked",
+        "worked",
+        "will work",
+        "works"
+      ],
+      "answer": 0,
+      "explanation": "Third conditional: If + past perfect, would have + past participle."
+    },
+    {
+      "id": "set010-e11",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "She is used to ___ early in the morning.",
+      "options": [
+        "get up",
+        "getting up",
+        "gets up",
+        "got up"
+      ],
+      "answer": 1,
+      "explanation": "'Be used to' is followed by verb-ing: used to getting up."
+    },
+    {
+      "id": "set010-e12",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "He is indifferent ___ praise and blame alike.",
+      "options": [
+        "for",
+        "to",
+        "of",
+        "with"
+      ],
+      "answer": 1,
+      "explanation": "Indifferent to = not caring about."
+    },
+    {
+      "id": "set010-e13",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "The committee consists ___ five members.",
+      "options": [
+        "with",
+        "from",
+        "of",
+        "in"
+      ],
+      "answer": 2,
+      "explanation": "Consist of = be made up of."
+    },
+    {
+      "id": "set010-e14",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms",
+      "question": "After months of delay, the two sides finally saw eye to eye. Here 'saw eye to eye' means —",
+      "options": [
+        "agreed completely",
+        "argued bitterly",
+        "looked at each other",
+        "met secretly"
+      ],
+      "answer": 0,
+      "explanation": "See eye to eye = agree fully."
+    },
+    {
+      "id": "set010-e15",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms",
+      "question": "Do not count your chickens before they hatch — the advice is to —",
+      "options": [
+        "buy more chickens",
+        "not assume success too early",
+        "work on a farm",
+        "count carefully"
+      ],
+      "answer": 1,
+      "explanation": "Do not assume a result before it actually happens."
+    },
+    {
+      "id": "set010-e16",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Synonyms",
+      "question": "Choose the closest meaning of 'candid' in: 'His candid answer surprised everyone.'",
+      "options": [
+        "brief",
+        "frank",
+        "rude",
+        "clever"
+      ],
+      "answer": 1,
+      "explanation": "Candid = frank, honest and direct."
+    },
+    {
+      "id": "set010-e17",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Antonyms",
+      "question": "Choose the opposite of 'expand'.",
+      "options": [
+        "spread",
+        "enlarge",
+        "extend",
+        "contract"
+      ],
+      "answer": 3,
+      "explanation": "Expand ↔ contract (shrink)."
+    },
+    {
+      "id": "set010-e18",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Voice",
+      "question": "\"Who broke the window?\" — Passive voice:",
+      "options": [
+        "By whom is the window broken?",
+        "Who was the window broken by him?",
+        "The window was broken by who?",
+        "By whom was the window broken?"
+      ],
+      "answer": 3,
+      "explanation": "Who + past simple active → By whom was + object + past participle?"
+    },
+    {
+      "id": "set010-e19",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct spelling",
+      "question": "Which spelling is correct?",
+      "options": [
+        "necesary",
+        "neccessary",
+        "necessery",
+        "necessary"
+      ],
+      "answer": 3,
+      "explanation": "Necessary: one c, double s — 'one collar, two sleeves'."
+    },
+    {
+      "id": "set010-e20",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "Hardly had he entered the room ___ the phone rang.",
+      "options": [
+        "that",
+        "than",
+        "when",
+        "then"
+      ],
+      "answer": 2,
+      "explanation": "Hardly/Scarcely ... when; No sooner ... than."
+    },
+    {
+      "id": "set010-e21",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "I would rather she ___ home before dark.",
+      "options": [
+        "will go",
+        "went",
+        "has gone",
+        "go"
+      ],
+      "answer": 1,
+      "explanation": "Would rather + subject + past simple for a present preference about another person."
+    },
+    {
+      "id": "set010-e22",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct sentence",
+      "question": "Which sentence is correct?",
+      "options": [
+        "Each of the boys have a pen.",
+        "Each of the boy has a pen.",
+        "Each of the boys are having a pen.",
+        "Each of the boys has a pen."
+      ],
+      "answer": 3,
+      "explanation": "'Each' is singular, so has."
+    },
+    {
+      "id": "set010-e23",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "One-word substitution",
+      "question": "A person who studies the stars and planets scientifically is an —",
+      "options": [
+        "astrologer",
+        "meteorologist",
+        "geologist",
+        "astronomer"
+      ],
+      "answer": 3,
+      "explanation": "Astronomer studies celestial bodies scientifically; astrologer claims influence on fate."
+    },
+    {
+      "id": "set010-e24",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Tag question",
+      "question": "He seldom comes here, ___?",
+      "options": [
+        "isn't he",
+        "doesn't he",
+        "did he",
+        "does he"
+      ],
+      "answer": 3,
+      "explanation": "Seldom is negative in sense, so the tag is positive: does he?"
+    },
+    {
+      "id": "set010-e25",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Phrasal verbs",
+      "question": "The fire was put ___ before it spread to the next house.",
+      "options": [
+        "up",
+        "out",
+        "off",
+        "down"
+      ],
+      "answer": 1,
+      "explanation": "Put out = extinguish a fire; put off = postpone."
+    },
+    {
+      "id": "set010-e26",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Articles",
+      "question": "He is ___ honest man, though not ___ university graduate.",
+      "options": [
+        "an, an",
+        "a, an",
+        "an, a",
+        "a, a"
+      ],
+      "answer": 2,
+      "explanation": "An honest (vowel sound), a university (yu- sound)."
+    },
+    {
+      "id": "set010-e27",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Degree",
+      "question": "Dhaka is larger than ___ city in Bangladesh.",
+      "options": [
+        "any",
+        "all",
+        "every",
+        "any other"
+      ],
+      "answer": 3,
+      "explanation": "Comparative with a member of the group needs 'any other'."
+    },
+    {
+      "id": "set010-e28",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Vocabulary in context",
+      "question": "Dictionary order: which sequence is correct?",
+      "options": [
+        "bright, bridge, brick, bring",
+        "brick, bridge, bright, bring",
+        "bridge, brick, bright, bring",
+        "bring, bright, brick, bridge"
+      ],
+      "answer": 1,
+      "explanation": "Compare letter by letter: brick (bric-k) < bridge (brid) < bright (brig-h) < bring (brin)."
+    },
+    {
+      "id": "set010-g01",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "মুক্তিযুদ্ধে ৫ নম্বর ও ৮ নম্বর সেক্টরের কমান্ডার যথাক্রমে কে ছিলেন?",
+      "options": [
+        "কাজী নুরুজ্জামান ও খাদেমুল বাশার",
+        "আবু তাহের ও খালেদ মোশাররফ",
+        "জিয়াউর রহমান ও এম এ জলিল",
+        "মীর শওকত আলী ও আবু ওসমান চৌধুরী"
+      ],
+      "answer": 3,
+      "explanation": "সেক্টর ৫: মীর শওকত আলী; সেক্টর ৮: আবু ওসমান চৌধুরী।"
+    },
+    {
+      "id": "set010-g02",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "বীরশ্রেষ্ঠ উপাধি পেয়েছেন মোট কতজন, এবং তাঁদের মধ্যে নৌবাহিনীর সদস্য কে?",
+      "options": [
+        "৫ জন; হামিদুর রহমান",
+        "১০ জন; রুহুল আমিন",
+        "৭ জন; মোস্তফা কামাল",
+        "৭ জন; রুহুল আমিন"
+      ],
+      "answer": 3,
+      "explanation": "বীরশ্রেষ্ঠ ৭ জন; একমাত্র নৌসেনা মোহাম্মদ রুহুল আমিন।"
+    },
+    {
+      "id": "set010-g03",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বাংলাদেশের রাজনৈতিক ইতিহাস",
+      "question": "হুসেইন মুহাম্মদ এরশাদ রাষ্ট্রপতির দায়িত্ব নেন কোন সালে?",
+      "options": [
+        "১৯৯০",
+        "১৯৮২",
+        "১৯৮৬",
+        "১৯৮৩"
+      ],
+      "answer": 3,
+      "explanation": "এরশাদ ১৯৮২-তে ক্ষমতা দখল করেন, রাষ্ট্রপতি হন ১১ ডিসেম্বর ১৯৮৩।"
+    },
+    {
+      "id": "set010-g04",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "ভাষা আন্দোলন",
+      "question": "১৯৫২ সালের ২১ ফেব্রুয়ারি ছাত্রদের ঐতিহাসিক সভা কোথায় হয়েছিল?",
+      "options": [
+        "পল্টন ময়দানে",
+        "কার্জন হলে",
+        "ঢাকা মেডিকেল কলেজ হোস্টেলে",
+        "ঢাকা বিশ্ববিদ্যালয়ের আমতলায়"
+      ],
+      "answer": 3,
+      "explanation": "১৪৪ ধারা ভাঙার সিদ্ধান্ত হয় ঢাকা বিশ্ববিদ্যালয়ের আমতলার সভায়।"
+    },
+    {
+      "id": "set010-g05",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "সংবিধান",
+      "question": "বিনামূল্যে ও বাধ্যতামূলক শিক্ষার কথা সংবিধানের কোন অনুচ্ছেদে আছে?",
+      "options": [
+        "১৭",
+        "২৭",
+        "৩৯",
+        "১৫"
+      ],
+      "answer": 0,
+      "explanation": "অনুচ্ছেদ ১৭: অবৈতনিক ও বাধ্যতামূলক শিক্ষা; ১৫ মৌলিক প্রয়োজন।"
+    },
+    {
+      "id": "set010-g06",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "সংবিধান",
+      "question": "পঞ্চদশ সংশোধনী (২০১১) দিয়ে কোন ব্যবস্থা বাতিল করা হয়?",
+      "options": [
+        "তত্ত্বাবধায়ক সরকার ব্যবস্থা",
+        "দ্বিকক্ষ সংসদ",
+        "সংসদীয় ব্যবস্থা",
+        "রাষ্ট্রপতি শাসন"
+      ],
+      "answer": 0,
+      "explanation": "২০১১ সালের পঞ্চদশ সংশোধনীতে তত্ত্বাবধায়ক সরকার বাতিল হয়।"
+    },
+    {
+      "id": "set010-g07",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বাংলাদেশের ভূগোল",
+      "question": "বাংলাদেশের আয়তনে সবচেয়ে বড় ও সবচেয়ে ছোট জেলার সঠিক জুটি কোনটি?",
+      "options": [
+        "রাঙামাটি ও নারায়ণগঞ্জ",
+        "রাঙামাটি ও ঢাকা",
+        "খাগড়াছড়ি ও নারায়ণগঞ্জ",
+        "বান্দরবান ও মুন্সীগঞ্জ"
+      ],
+      "answer": 0,
+      "explanation": "সবচেয়ে বড় রাঙামাটি, সবচেয়ে ছোট নারায়ণগঞ্জ।"
+    },
+    {
+      "id": "set010-g08",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বাংলাদেশের ভূগোল/নদী",
+      "question": "গড়াই নদী কোন নদীর শাখা নদী?",
+      "options": [
+        "যমুনা",
+        "ব্রহ্মপুত্র",
+        "পদ্মা",
+        "মেঘনা"
+      ],
+      "answer": 2,
+      "explanation": "গড়াই পদ্মার শাখা নদী, কুষ্টিয়া অঞ্চল দিয়ে প্রবাহিত।"
+    },
+    {
+      "id": "set010-g09",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ভূগোল/পর্বতশৃঙ্গ",
+      "question": "এভারেস্ট ও K2 শৃঙ্গের অবস্থানের সঠিক জুটি কোনটি?",
+      "options": [
+        "চীন-ভারত ও নেপাল-চীন",
+        "ভুটান-চীন ও পাকিস্তান-আফগানিস্তান",
+        "নেপাল-চীন ও পাকিস্তান-চীন",
+        "নেপাল-ভারত ও পাকিস্তান-ভারত"
+      ],
+      "answer": 2,
+      "explanation": "এভারেস্ট নেপাল-চীন সীমান্তে (৮,৮৪৮.৮৬ মি.), K2 পাকিস্তান-চীন সীমান্তে।"
+    },
+    {
+      "id": "set010-g10",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ভূগোল/পর্বতশৃঙ্গ",
+      "question": "কিলিমাঞ্জারো ও আকনকাগুয়া যথাক্রমে কোন কোন দেশে?",
+      "options": [
+        "ইথিওপিয়া ও আর্জেন্টিনা",
+        "তানজানিয়া ও আর্জেন্টিনা",
+        "তানজানিয়া ও পেরু",
+        "কেনিয়া ও চিলি"
+      ],
+      "answer": 1,
+      "explanation": "কিলিমাঞ্জারো তানজানিয়ায় (আফ্রিকার সর্বোচ্চ), আকনকাগুয়া আর্জেন্টিনায় (দক্ষিণ আমেরিকার সর্বোচ্চ)।"
+    },
+    {
+      "id": "set010-g11",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ভূগোল/প্রণালী",
+      "question": "বসফরাস ও দার্দানেলিস প্রণালী যথাক্রমে কোন কোন সাগরকে যুক্ত করেছে?",
+      "options": [
+        "কৃষ্ণসাগর-এজিয়ান ও মারমারা-ভূমধ্য",
+        "কৃষ্ণসাগর-মারমারা ও মারমারা-এজিয়ান",
+        "ভূমধ্যসাগর-লোহিত ও কৃষ্ণসাগর-মারমারা",
+        "মারমারা-এজিয়ান ও কৃষ্ণসাগর-মারমারা"
+      ],
+      "answer": 1,
+      "explanation": "বসফরাস: কৃষ্ণসাগর↔মারমারা; দার্দানেলিস: মারমারা↔এজিয়ান — দুটোই তুরস্কে।"
+    },
+    {
+      "id": "set010-g12",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "অর্থনীতি/আন্তর্জাতিক",
+      "question": "বাংলাদেশের স্বল্পোন্নত দেশ (LDC) থেকে উত্তরণের নির্ধারিত তারিখ কোনটি?",
+      "options": [
+        "২৪ নভেম্বর ২০২৯",
+        "২৪ নভেম্বর ২০২৪",
+        "১ জানুয়ারি ২০৩০",
+        "২৪ নভেম্বর ২০২৬"
+      ],
+      "answer": 0,
+      "explanation": "LDC উত্তরণের তারিখ পিছিয়ে ২৪ নভেম্বর ২০২৯ নির্ধারণ করা হয়েছে।"
+    },
+    {
+      "id": "set010-g13",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "আন্তর্জাতিক",
+      "question": "‘Peace dividend’ (শান্তি লভ্যাংশ) বলতে বোঝায় —",
+      "options": [
+        "শান্তি চুক্তির জরিমানা",
+        "সামরিক ব্যয় কমিয়ে সেই অর্থ উন্নয়নে খরচের সুযোগ",
+        "সেনাবাহিনীর বোনাস",
+        "যুদ্ধজয়ের পুরস্কার"
+      ],
+      "answer": 1,
+      "explanation": "শীতল যুদ্ধ শেষে সামরিক ব্যয় কমার ফলে মুক্ত অর্থ উন্নয়নে ব্যবহারের ধারণাই peace dividend।"
+    },
+    {
+      "id": "set010-g14",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "আন্তর্জাতিক সংস্থা",
+      "question": "UNEP ও WMO-এর সদর দপ্তর যথাক্রমে কোথায়?",
+      "options": [
+        "নিউইয়র্ক ও প্যারিস",
+        "জেনেভা ও নাইরোবি",
+        "নাইরোবি ও রোম",
+        "নাইরোবি ও জেনেভা"
+      ],
+      "answer": 3,
+      "explanation": "UNEP (পরিবেশ) নাইরোবি, কেনিয়া; WMO (আবহাওয়া) জেনেভা।"
+    },
+    {
+      "id": "set010-g15",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ভূগোল/মুদ্রা",
+      "question": "নেপাল ও ভুটানের মুদ্রার সঠিক জুটি কোনটি?",
+      "options": [
+        "রুপি ও ঙুলট্রুম",
+        "ঙুলট্রুম ও কিয়াত",
+        "রুপিয়া ও রিঙ্গিত",
+        "টাকা ও রুপি"
+      ],
+      "answer": 0,
+      "explanation": "নেপালের মুদ্রা রুপি, ভুটানের ঙুলট্রুম (রাজধানী কাঠমান্ডু ও থিম্পু)।"
+    },
+    {
+      "id": "set010-g16",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিজ্ঞান",
+      "question": "কোষের ‘শক্তিঘর’ ও প্রোটিন তৈরির কারখানা যথাক্রমে কোন দুটি?",
+      "options": [
+        "ক্লোরোপ্লাস্ট ও ভ্যাকুওল",
+        "মাইটোকন্ড্রিয়া ও রাইবোসোম",
+        "নিউক্লিয়াস ও গলজি বস্তু",
+        "রাইবোসোম ও মাইটোকন্ড্রিয়া"
+      ],
+      "answer": 1,
+      "explanation": "মাইটোকন্ড্রিয়া শক্তি (ATP) তৈরি করে; রাইবোসোম প্রোটিন সংশ্লেষণ করে।"
+    },
+    {
+      "id": "set010-g17",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিজ্ঞান",
+      "question": "কোনো দ্রবণের pH ৫ হলে তা —",
+      "options": [
+        "ক্ষারীয়",
+        "লবণাক্ত",
+        "অম্লীয়",
+        "নিরপেক্ষ"
+      ],
+      "answer": 2,
+      "explanation": "pH ৭-এর নিচে অম্লীয়, ৭ নিরপেক্ষ, ৭-এর উপরে ক্ষারীয়।"
+    },
+    {
+      "id": "set010-g18",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "ICT",
+      "question": "DNS-এর প্রধান কাজ কোনটি?",
+      "options": [
+        "ভাইরাস ধরা",
+        "ডোমেইন নামকে IP ঠিকানায় রূপান্তর",
+        "ফাইল সংকোচন",
+        "পাসওয়ার্ড সংরক্ষণ"
+      ],
+      "answer": 1,
+      "explanation": "DNS মানুষের পড়ার মতো ডোমেইন নামকে কম্পিউটারের IP ঠিকানায় বদলে দেয়।"
+    },
+    {
+      "id": "set010-g19",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "প্রাচীন/মধ্যযুগীয় বাংলা",
+      "question": "বিক্রমশীলা মহাবিহার প্রতিষ্ঠা করেন কোন পাল রাজা?",
+      "options": [
+        "গোপাল",
+        "ধর্মপাল",
+        "দেবপাল",
+        "মহীপাল"
+      ],
+      "answer": 1,
+      "explanation": "পাল বংশের দ্বিতীয় রাজা ধর্মপাল বিক্রমশীলা মহাবিহার প্রতিষ্ঠা করেন।"
+    },
+    {
+      "id": "set010-g20",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "খেলাধুলা",
+      "question": "২০২২ ফিফা বিশ্বকাপে চ্যাম্পিয়ন ও রানার্স-আপের সঠিক জুটি কোনটি?",
+      "options": [
+        "ফ্রান্স ও ক্রোয়েশিয়া",
+        "স্পেন ও ফ্রান্স",
+        "আর্জেন্টিনা ও ব্রাজিল",
+        "আর্জেন্টিনা ও ফ্রান্স"
+      ],
+      "answer": 3,
+      "explanation": "কাতার ২০২২: আর্জেন্টিনা ফাইনালে ফ্রান্সকে হারিয়ে চ্যাম্পিয়ন।"
+    },
+    {
+      "id": "set010-g21",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "অর্থনীতি",
+      "question": "মূল্যস্ফীতি (inflation) বলতে বোঝায় —",
+      "options": [
+        "সাধারণ মূল্যস্তরের ধারাবাহিক বৃদ্ধি",
+        "টাকার মান বেড়ে যাওয়া",
+        "রপ্তানি কমে যাওয়া",
+        "বেকারত্ব বৃদ্ধি"
+      ],
+      "answer": 0,
+      "explanation": "মূল্যস্ফীতি = পণ্য ও সেবার সাধারণ দাম ধারাবাহিকভাবে বাড়া, টাকার ক্রয়ক্ষমতা কমে।"
+    },
+    {
+      "id": "set010-g22",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "শিক্ষা/প্রতিষ্ঠান",
+      "question": "ঢাকা বিশ্ববিদ্যালয়ের প্রথম উপাচার্য কে ছিলেন?",
+      "options": [
+        "এ. এফ. রহমান",
+        "পি. জে. হার্টগ",
+        "মাহমুদ হাসান",
+        "সৈয়দ মোয়াজ্জেম হোসেন"
+      ],
+      "answer": 1,
+      "explanation": "ঢাকা বিশ্ববিদ্যালয় (১৯২১)-এর প্রথম উপাচার্য স্যার পি. জে. হার্টগ।"
+    },
+    {
+      "id": "set010-g23",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ইতিহাস",
+      "question": "জাতিপুঞ্জ (League of Nations) প্রতিষ্ঠিত হয় কোন সালে, সদর দপ্তর কোথায় ছিল?",
+      "options": [
+        "১৯১৯, প্যারিস",
+        "১৯২০, জেনেভা",
+        "১৯৪৫, নিউইয়র্ক",
+        "১৯২০, লন্ডন"
+      ],
+      "answer": 1,
+      "explanation": "প্রথম বিশ্বযুদ্ধের পর ১৯২০ সালে জেনেভায় জাতিপুঞ্জ প্রতিষ্ঠিত হয়; পরে জাতিসংঘ তার স্থান নেয়।"
+    },
+    {
+      "id": "set010-g24",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "গণিত/সিরিজ",
+      "question": "3, 7, 16, 35, 74, ? — পরের সংখ্যাটি কত?",
+      "options": [
+        "153",
+        "145",
+        "160",
+        "148"
+      ],
+      "answer": 0,
+      "explanation": "নিয়ম ×2+1, ×2+2, ×2+3, ×2+4, তাই পরেরটি 74×2+5=153।"
+    }
+  ]
+}
