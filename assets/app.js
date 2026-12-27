@@ -77,12 +77,27 @@ function render() {
   else if (state.view === "attempt") renderAttempt(app);
   else if (state.view === "result") renderResult(app);
   else if (state.view === "errors") renderErrors(app);
+  else if (state.view === "chapter") renderChapterView(app);
   else if (state.view === "reviewAttempt") renderReviewAttempt(app);
   else if (state.view === "drill") renderDrill(app);
   else if (state.view === "stats") renderStats(app);
   else if (state.view === "topics") renderTopics(app);
   else if (state.view === "law") renderLaw(app);
   window.scrollTo(0, 0);
+}
+
+/* ---------------- Error Chapter (ভুলের অধ্যায়) ----------------
+   Permanent home for mock errors: reads the active error notebook, so new
+   wrong/skip from any set appears automatically and cleared errors leave. */
+function ensureAllQuestions() {
+  var metas = state.setsIndex.sets.filter(function (s) { return s.status === "available"; });
+  return Promise.all(metas.map(loadSet));
+}
+function renderChapterView(app) {
+  if (!window.RUChapter) { app.innerHTML = '<div class="card"><p class="muted">Chapter load hoy ni.</p></div>'; return; }
+  window.RUChapter.renderChapter(app, {
+    esc: esc, loadStore: loadStore, ensureQuestions: ensureAllQuestions
+  });
 }
 
 /* ---------------- Home ---------------- */
@@ -112,6 +127,7 @@ function renderHome(app) {
     (last ? '<div class="lbl">✔ ' + last.total.correct + " · ✘ " + last.total.wrong + " · skip " + last.total.skipped + "</div>" : "") + "</div></div>" +
     '<div class="card"><h2>Ajker kaj</h2>' +
     '<button class="btn" id="goSets">Set practice koro →</button>' +
+    '<button class="btn secondary" id="goChapter">📖 ভুলের অধ্যায় পড়ো (' + errCount + "টা ভুল সাজানো আছে)</button>" +
     '<button class="btn secondary" id="goErrors" ' + (errCount ? "" : "disabled") + ">Error notebook retry (" + errCount + ")</button>" +
     '<button class="btn secondary" id="goMock" ' + (mockReady ? "" : "disabled") + ">Full mock — 80 questions / 60 min" +
     (mockReady ? "" : " 🔒 (" + avail + "/80 questions ready, aro set ashle unlock hobe)") + "</button>" +
@@ -124,6 +140,7 @@ function renderHome(app) {
     "</div>";
   $("#goSets").onclick = function () { setView("sets"); };
   var ge = $("#goErrors"); if (ge) ge.onclick = function () { setView("errors"); };
+  var gc = $("#goChapter"); if (gc) gc.onclick = function () { setView("chapter"); };
   var gm = $("#goMock"); if (gm && mockReady) gm.onclick = startMock;
 }
 
@@ -413,7 +430,8 @@ function renderErrors(app) {
     "<p>Bhul ar skip kora question ekhane joma hoy. <strong>Duibar porpor thik</strong> (time er moddhe) korle error clear hobe.</p>" +
     "<p>Total error: <strong>" + ids.length + "</strong> · Ajke due: <strong>" + due.length + "</strong></p>" +
     '<button class="btn" id="drillDue" ' + (due.length ? "" : "disabled") + ">Retry due errors (" + due.length + ")</button>" +
-    '<button class="btn secondary" id="drillAll" ' + (ids.length ? "" : "disabled") + ">Retry all errors (" + ids.length + ")</button></div>";
+    '<button class="btn secondary" id="drillAll" ' + (ids.length ? "" : "disabled") + ">Retry all errors (" + ids.length + ")</button>" +
+    '<button class="btn secondary" id="goChapter2">📖 ভুলের অধ্যায় — নিয়ম বুঝে পড়ো</button></div>';
   var bad = latestBadQuestions(store);
   var filtered = bad.filter(function (item) {
     if (state.errFilter !== "all" && item.info.status !== state.errFilter) return false;
@@ -458,6 +476,7 @@ function renderErrors(app) {
   var dd = $("#drillDue"), da = $("#drillAll");
   if (dd) dd.onclick = function () { startDrill(due); };
   if (da) da.onclick = function () { startDrill(ids); };
+  var gc2 = $("#goChapter2"); if (gc2) gc2.onclick = function () { setView("chapter"); };
   app.querySelectorAll("[data-errfilter]").forEach(function (b) {
     b.onclick = function () { state.errFilter = b.dataset.errfilter; renderErrors(app); };
   });
