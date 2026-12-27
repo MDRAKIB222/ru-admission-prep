@@ -1,0 +1,1209 @@
+{
+  "id": "set-011",
+  "number": 11,
+  "title": "Set 011",
+  "dateAdded": "2026-12-27",
+  "secondsPerQuestion": 45,
+  "questions": [
+    {
+      "id": "set011-b01",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "'অভীপ্সা' শব্দের অর্থ কোনটি?",
+      "options": [
+        "অভিমান",
+        "আকাঙ্ক্ষা",
+        "অবজ্ঞা",
+        "ভয়"
+      ],
+      "answer": 1,
+      "explanation": "অভীপ্সা = পাওয়ার ইচ্ছা/আকাঙ্ক্ষা।"
+    },
+    {
+      "id": "set011-b02",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "'নিরেট' শব্দের অর্থ কোনটি?",
+      "options": [
+        "ভাঙা",
+        "খাঁটি/অবিমিশ্র",
+        "নরম",
+        "ফাঁপা"
+      ],
+      "answer": 1,
+      "explanation": "নিরেট = অবিমিশ্র, খাঁটি; যেমন নিরেট সোনা।"
+    },
+    {
+      "id": "set011-b03",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমার্থক শব্দ",
+      "question": "কোনটি 'সূর্য'-এর সমার্থক নয়?",
+      "options": [
+        "নিশাকর",
+        "ভাস্কর",
+        "দিবাকর",
+        "প্রভাকর"
+      ],
+      "answer": 0,
+      "explanation": "নিশাকর = চাঁদ; বাকি তিনটি সূর্যের নাম।"
+    },
+    {
+      "id": "set011-b04",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিপরীত শব্দ",
+      "question": "'আবির্ভাব'-এর বিপরীত শব্দ কোনটি?",
+      "options": [
+        "প্রকাশ",
+        "আগমন",
+        "উদ্ভব",
+        "তিরোভাব"
+      ],
+      "answer": 3,
+      "explanation": "আবির্ভাব ↔ তিরোভাব (অন্তর্ধান)।"
+    },
+    {
+      "id": "set011-b05",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "'সিংহাসন' কোন সমাস?",
+      "options": [
+        "বহুব্রীহি",
+        "মধ্যপদলোপী কর্মধারয়",
+        "দ্বন্দ্ব",
+        "অব্যয়ীভাব"
+      ],
+      "answer": 1,
+      "explanation": "সিংহ চিহ্নিত আসন = সিংহাসন; মাঝের পদ লোপ পেয়েছে।"
+    },
+    {
+      "id": "set011-b06",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "'ত্রিভুজ' কোন সমাসের উদাহরণ?",
+      "options": [
+        "কর্মধারয়",
+        "দ্বন্দ্ব",
+        "তৎপুরুষ",
+        "দ্বিগু"
+      ],
+      "answer": 3,
+      "explanation": "তিন ভুজের সমাহার = ত্রিভুজ; সংখ্যাবাচক পূর্বপদে দ্বিগু।"
+    },
+    {
+      "id": "set011-b07",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "'সংস্কার'-এর সন্ধি-বিচ্ছেদ কোনটি?",
+      "options": [
+        "সং + কার",
+        "সন্ + কার",
+        "সম্ + কার",
+        "সম + স্কার"
+      ],
+      "answer": 2,
+      "explanation": "সম্ + কার = সংস্কার (ম্-এর স্থানে ং)।"
+    },
+    {
+      "id": "set011-b08",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "'উজ্জ্বল'-এর সন্ধি-বিচ্ছেদ কোনটি?",
+      "options": [
+        "উৎ + জ্বল",
+        "উদ্ + জল",
+        "উজ্ + জ্বল",
+        "উ + জ্জ্বল"
+      ],
+      "answer": 0,
+      "explanation": "উৎ + জ্বল = উজ্জ্বল; ৎ পরের জ-এর সঙ্গে মিশে জ্জ হয়।"
+    },
+    {
+      "id": "set011-b09",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "'অগস্ত্য যাত্রা' বাগধারার অর্থ কোনটি?",
+      "options": [
+        "শেষ বিদায়/চিরবিদায়",
+        "দীর্ঘ ভ্রমণ",
+        "বিজয় যাত্রা",
+        "তীর্থযাত্রা"
+      ],
+      "answer": 0,
+      "explanation": "অগস্ত্য যাত্রা = চিরবিদায়, আর ফেরা নয়।"
+    },
+    {
+      "id": "set011-b10",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "'তালপাতার সেপাই' বলতে বোঝায়—",
+      "options": [
+        "লম্বা মানুষ",
+        "সাহসী যোদ্ধা",
+        "দুর্বল/ক্ষীণ ব্যক্তি",
+        "চতুর ব্যক্তি"
+      ],
+      "answer": 2,
+      "explanation": "তালপাতার সেপাই = অতি দুর্বল, ভঙ্গুর ব্যক্তি।"
+    },
+    {
+      "id": "set011-b11",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "শুদ্ধ বানান কোনটি?",
+      "options": [
+        "মুমুর্ষু",
+        "মূমুর্ষু",
+        "মুমুর্ষূ",
+        "মুমূর্ষু"
+      ],
+      "answer": 3,
+      "explanation": "মুমূর্ষু = মরণাপন্ন; মূ দীর্ঘ, ষু হ্রস্ব।"
+    },
+    {
+      "id": "set011-b12",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "শুদ্ধ বানান কোনটি?",
+      "options": [
+        "দুরবস্থা",
+        "দুরবস্তা",
+        "দুরাবস্থা",
+        "দূরবস্থা"
+      ],
+      "answer": 0,
+      "explanation": "দুরবস্থা শুদ্ধ (দুঃ + অবস্থা)।"
+    },
+    {
+      "id": "set011-b13",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "প্রকৃতি-প্রত্যয়",
+      "question": "'দর্শনীয়' শব্দে প্রকৃতি-প্রত্যয় কোনটি?",
+      "options": [
+        "দৃশ্ + ঈয়",
+        "দৃশ্ + অনীয়",
+        "দর্শন + ঈয়",
+        "দরশ + নীয়"
+      ],
+      "answer": 1,
+      "explanation": "দৃশ্ ধাতু + অনীয় প্রত্যয় = দর্শনীয়।"
+    },
+    {
+      "id": "set011-b14",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "কারক ও বিভক্তি",
+      "question": "'গাছে ফুল ফুটেছে' — 'গাছে' কোন কারক?",
+      "options": [
+        "কর্ম",
+        "কর্তৃ",
+        "অপাদান",
+        "অধিকরণ"
+      ],
+      "answer": 3,
+      "explanation": "যেখানে ক্রিয়া ঘটে তা অধিকরণ; গাছে = অধিকরণে সপ্তমী।"
+    },
+    {
+      "id": "set011-b15",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "এক কথায় প্রকাশ",
+      "question": "'যা বলা হয়নি' — এক কথায় কোনটি?",
+      "options": [
+        "অবাচ্য",
+        "নীরব",
+        "অকথ্য",
+        "অনুক্ত"
+      ],
+      "answer": 3,
+      "explanation": "অনুক্ত = যা বলা হয়নি; অকথ্য = যা বলা যায় না।"
+    },
+    {
+      "id": "set011-b16",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "উপসর্গ",
+      "question": "'অনুরোধ' শব্দে উপসর্গ কোনটি?",
+      "options": [
+        "রোধ",
+        "অনুর",
+        "অ",
+        "অনু"
+      ],
+      "answer": 3,
+      "explanation": "অনু + রোধ = অনুরোধ; অনু উপসর্গ।"
+    },
+    {
+      "id": "set011-b17",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "পারিভাষিক শব্দ",
+      "question": "'Subsidy'-এর পারিভাষিক শব্দ কোনটি?",
+      "options": [
+        "কর",
+        "মুনাফা",
+        "ভর্তুকি",
+        "ঋণ"
+      ],
+      "answer": 2,
+      "explanation": "Subsidy = সরকারি ভর্তুকি/আর্থিক সহায়তা।"
+    },
+    {
+      "id": "set011-b18",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "ধ্বনি ও বর্ণ",
+      "question": "কোনটি ঘোষ ধ্বনি?",
+      "options": [
+        "ক",
+        "গ",
+        "ট",
+        "চ"
+      ],
+      "answer": 1,
+      "explanation": "গ ঘোষ (স্বরতন্ত্রী কাঁপে); ক, চ, ট অঘোষ।"
+    },
+    {
+      "id": "set011-b19",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "অপরিচিতা",
+      "question": "বিয়ে ভেঙে যাওয়ার পর কল্যাণী শেষ পর্যন্ত কী নিয়ে থাকেন?",
+      "options": [
+        "ব্যবসা",
+        "মাতৃমন্দিরে মেয়েদের শিক্ষা ও সেবা",
+        "বিদেশ ভ্রমণ",
+        "সরকারি চাকরি"
+      ],
+      "answer": 1,
+      "explanation": "কল্যাণী মাতৃমন্দির প্রতিষ্ঠা করে মেয়েদের শিক্ষায় জীবন দেন।"
+    },
+    {
+      "id": "set011-b20",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিলাসী",
+      "question": "মৃত্যুঞ্জয়ের মৃত্যু হয় কীভাবে?",
+      "options": [
+        "জ্বরে",
+        "নদীতে ডুবে",
+        "দুর্ঘটনায়",
+        "সাপের কামড়ে"
+      ],
+      "answer": 3,
+      "explanation": "সাপুড়ে পেশার মৃত্যুঞ্জয় সাপ ধরতে গিয়ে কামড়ে মারা যান।"
+    },
+    {
+      "id": "set011-b21",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "আমার পথ",
+      "question": "'আমার পথ' প্রবন্ধে লেখকের মূল বক্তব্য কোনটি?",
+      "options": [
+        "রাজনীতিতে যোগ দেওয়া",
+        "সত্যকে গুরু মেনে নিজের বিবেকের পথে চলা",
+        "ভ্রমণই জীবনের লক্ষ্য",
+        "ধর্মের পথই একমাত্র পথ"
+      ],
+      "answer": 1,
+      "explanation": "নজরুল বলেন তাঁর কর্ণধার তিনি নিজে; সত্যই তাঁর গুরু।"
+    },
+    {
+      "id": "set011-b22",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "মানব-কল্যাণ",
+      "question": "'মানব-কল্যাণ' প্রবন্ধের লেখক কে?",
+      "options": [
+        "প্রমথ চৌধুরী",
+        "কাজী নজরুল ইসলাম",
+        "রবীন্দ্রনাথ ঠাকুর",
+        "আবুল ফজল"
+      ],
+      "answer": 3,
+      "explanation": "মানব-কল্যাণ আবুল ফজলের প্রবন্ধ; কল্যাণরাষ্ট্রের ভাবনা এতে আছে।"
+    },
+    {
+      "id": "set011-b23",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "মাসি-পিসি",
+      "question": "'মাসি-পিসি' গল্পে আহ্লাদিকে রক্ষা করেন কে?",
+      "options": [
+        "মাসি ও পিসি",
+        "গোকুল",
+        "কৈলাশ",
+        "রহমান"
+      ],
+      "answer": 0,
+      "explanation": "মাসি-পিসি দুজনে মিলে আহ্লাদিকে স্বামীর অত্যাচার থেকে রক্ষা করেন।"
+    },
+    {
+      "id": "set011-b24",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "রেইনকোট",
+      "question": "নুরুল হুদার বাড়িতে রেইনকোটটি কার ছিল?",
+      "options": [
+        "নুরুল হুদার নিজের",
+        "প্রতিবেশীর",
+        "ছাত্রের",
+        "শ্যালক মিন্টুর"
+      ],
+      "answer": 3,
+      "explanation": "মুক্তিযোদ্ধা মিন্টু রেইনকোটটি ভুলে রেখে গিয়েছিল।"
+    },
+    {
+      "id": "set011-b25",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "নেকলেস",
+      "question": "গল্পের শেষে জানা যায় ধার করা নেকলেসটি ছিল—",
+      "options": [
+        "আসল হীরার",
+        "সোনার",
+        "মুক্তার",
+        "নকল/কৃত্রিম"
+      ],
+      "answer": 3,
+      "explanation": "নেকলেসটি ছিল নকল; অথচ মাতিলদারা দশ বছর ঋণ শোধ করেছেন।"
+    },
+    {
+      "id": "set011-b26",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিদ্রোহী",
+      "question": "'বল বীর— বল উন্নত মম শির!' — এখানে কবির ভাব কোনটি?",
+      "options": [
+        "বিরহ",
+        "আত্মসমর্পণ",
+        "আত্মমর্যাদা ও বিদ্রোহী চেতনা",
+        "প্রকৃতি প্রেম"
+      ],
+      "answer": 2,
+      "explanation": "বিদ্রোহী কবিতায় আত্মশক্তি ও অন্যায়ের বিরুদ্ধে মাথা উঁচু রাখার ঘোষণা।"
+    },
+    {
+      "id": "set011-b27",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সোনার তরী",
+      "question": "রূপক অর্থে 'সোনার তরী' কবিতায় তরীতে ঠাঁই পায় কোনটি?",
+      "options": [
+        "কবির সম্পদ",
+        "কবি নিজে",
+        "কবির কর্মফল/সৃষ্টি",
+        "কবির খ্যাতি"
+      ],
+      "answer": 2,
+      "explanation": "মহাকাল ব্যক্তিকে নয়, তার কর্মফলকেই গ্রহণ করে।"
+    },
+    {
+      "id": "set011-b28",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "আঠারো বছর বয়স",
+      "question": "'আঠারো বছর বয়স' কবিতায় এই বয়সের প্রধান বৈশিষ্ট্য কোনটি?",
+      "options": [
+        "দুঃসাহস ও প্রতিবাদী প্রাণশক্তি",
+        "অলসতা",
+        "ভয়",
+        "উদাসীনতা"
+      ],
+      "answer": 0,
+      "explanation": "সুকান্তের কাছে আঠারো মানে দুঃসাহস, সংগ্রাম ও প্রাণের জোয়ার।"
+    },
+    {
+      "id": "set011-e01",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: The haors of north-eastern Bangladesh are vast bowl-shaped wetlands that fill with monsoon water and slowly drain in winter. For fishing families they are a storehouse: fish breed in the flooded fields, and when the water falls, people harvest both fish and the rice grown on the exposed land. Yet the same water that feeds them can destroy a year's crop in a single early flash flood. In recent years, some villages have begun planting short-duration rice that matures before the usual flood season, while others protect deep-water fish sanctuaries so that stocks can recover. The haor, in short, rewards those who plan around its rhythm rather than fight it.\nQ1. The main idea of the passage is that haors —",
+      "options": [
+        "reward planning that respects their seasonal rhythm",
+        "are useless for farming",
+        "are dangerous and should be avoided",
+        "should be drained permanently"
+      ],
+      "answer": 0,
+      "explanation": "The closing line states the point: plan around its rhythm."
+    },
+    {
+      "id": "set011-e02",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: The haors of north-eastern Bangladesh are vast bowl-shaped wetlands that fill with monsoon water and slowly drain in winter. For fishing families they are a storehouse: fish breed in the flooded fields, and when the water falls, people harvest both fish and the rice grown on the exposed land. Yet the same water that feeds them can destroy a year's crop in a single early flash flood. In recent years, some villages have begun planting short-duration rice that matures before the usual flood season, while others protect deep-water fish sanctuaries so that stocks can recover. The haor, in short, rewards those who plan around its rhythm rather than fight it.\nQ2. Early flash floods are harmful mainly because they —",
+      "options": [
+        "stop fish from breeding",
+        "make the water too deep for boats",
+        "bring too many fish",
+        "can destroy a whole rice crop"
+      ],
+      "answer": 3,
+      "explanation": "The passage says one early flood can destroy a year's crop."
+    },
+    {
+      "id": "set011-e03",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: The haors of north-eastern Bangladesh are vast bowl-shaped wetlands that fill with monsoon water and slowly drain in winter. For fishing families they are a storehouse: fish breed in the flooded fields, and when the water falls, people harvest both fish and the rice grown on the exposed land. Yet the same water that feeds them can destroy a year's crop in a single early flash flood. In recent years, some villages have begun planting short-duration rice that matures before the usual flood season, while others protect deep-water fish sanctuaries so that stocks can recover. The haor, in short, rewards those who plan around its rhythm rather than fight it.\nQ3. The word 'sanctuaries' in the passage means —",
+      "options": [
+        "protected areas",
+        "deep channels",
+        "markets",
+        "fishing nets"
+      ],
+      "answer": 0,
+      "explanation": "Fish sanctuaries are protected zones where stocks recover."
+    },
+    {
+      "id": "set011-e04",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: The haors of north-eastern Bangladesh are vast bowl-shaped wetlands that fill with monsoon water and slowly drain in winter. For fishing families they are a storehouse: fish breed in the flooded fields, and when the water falls, people harvest both fish and the rice grown on the exposed land. Yet the same water that feeds them can destroy a year's crop in a single early flash flood. In recent years, some villages have begun planting short-duration rice that matures before the usual flood season, while others protect deep-water fish sanctuaries so that stocks can recover. The haor, in short, rewards those who plan around its rhythm rather than fight it.\nQ4. Which of the following is NOT mentioned as a response by villagers?",
+      "options": [
+        "Building a large dam",
+        "Planting short-duration rice",
+        "Protecting fish sanctuaries",
+        "Timing crops before flood season"
+      ],
+      "answer": 0,
+      "explanation": "No dam is mentioned; the other three are in the passage."
+    },
+    {
+      "id": "set011-e05",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "He said, \"I have been waiting here since 9 o'clock.\" The indirect form is —",
+      "options": [
+        "He said that I had been waiting here since 9 o'clock.",
+        "He said that he had been waiting there since 9 o'clock.",
+        "He said that he has been waiting there since 9 o'clock.",
+        "He told that he had waited here since 9 o'clock."
+      ],
+      "answer": 1,
+      "explanation": "Past reporting: present perfect continuous → past perfect continuous; here → there."
+    },
+    {
+      "id": "set011-e06",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "\"Why did you not tell me yesterday?\" she asked him. The indirect form is —",
+      "options": [
+        "She asked him why he has not told her the previous day.",
+        "She asked him why he had not told her the previous day.",
+        "She told him why he had not told me yesterday.",
+        "She asked him why did he not tell her yesterday."
+      ],
+      "answer": 1,
+      "explanation": "Question → statement order; past simple → past perfect; yesterday → the previous day."
+    },
+    {
+      "id": "set011-e07",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "A pair of shoes ___ lying under the bed.",
+      "options": [
+        "have",
+        "were",
+        "is",
+        "are"
+      ],
+      "answer": 2,
+      "explanation": "\"A pair\" is singular, so \"is\" despite plural \"shoes\"."
+    },
+    {
+      "id": "set011-e08",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "Either the manager or his assistants ___ responsible for the delay.",
+      "options": [
+        "are",
+        "has been",
+        "was",
+        "is"
+      ],
+      "answer": 0,
+      "explanation": "With either...or, the verb agrees with the nearer subject \"assistants\" (plural)."
+    },
+    {
+      "id": "set011-e09",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "By next June, she ___ in this school for ten years.",
+      "options": [
+        "has taught",
+        "will teach",
+        "will have been teaching",
+        "teaches"
+      ],
+      "answer": 2,
+      "explanation": "By + future time + duration → future perfect continuous."
+    },
+    {
+      "id": "set011-e10",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "I wish I ___ the answer in yesterday's test.",
+      "options": [
+        "had known",
+        "knew",
+        "would know",
+        "know"
+      ],
+      "answer": 0,
+      "explanation": "Wish about a past regret → past perfect (had known)."
+    },
+    {
+      "id": "set011-e11",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "Hardly had we reached the station ___ the train left.",
+      "options": [
+        "then",
+        "that",
+        "than",
+        "when"
+      ],
+      "answer": 3,
+      "explanation": "Hardly/Scarcely pairs with \"when\"; No sooner pairs with \"than\"."
+    },
+    {
+      "id": "set011-e12",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "He is devoid ___ common sense.",
+      "options": [
+        "by",
+        "with",
+        "of",
+        "from"
+      ],
+      "answer": 2,
+      "explanation": "Devoid of = lacking."
+    },
+    {
+      "id": "set011-e13",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "She insisted ___ going with us.",
+      "options": [
+        "to",
+        "in",
+        "for",
+        "on"
+      ],
+      "answer": 3,
+      "explanation": "Insist on + verb-ing."
+    },
+    {
+      "id": "set011-e14",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms",
+      "question": "He burned the midnight oil before the admission test. This means he —",
+      "options": [
+        "worked in a factory",
+        "wasted electricity",
+        "slept early",
+        "studied late into the night"
+      ],
+      "answer": 3,
+      "explanation": "Burn the midnight oil = work/study late at night."
+    },
+    {
+      "id": "set011-e15",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms",
+      "question": "Losing that job was a blessing in disguise because he soon found a better one. The idiom means —",
+      "options": [
+        "a hidden curse",
+        "a religious gift",
+        "something that seems bad but turns out good",
+        "a clear blessing"
+      ],
+      "answer": 2,
+      "explanation": "A blessing in disguise = apparent misfortune with a good result."
+    },
+    {
+      "id": "set011-e16",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Synonyms",
+      "question": "The synonym of \"diligent\" is —",
+      "options": [
+        "industrious",
+        "proud",
+        "careless",
+        "lazy"
+      ],
+      "answer": 0,
+      "explanation": "Diligent = hard-working = industrious."
+    },
+    {
+      "id": "set011-e17",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Antonyms",
+      "question": "The antonym of \"rigid\" is —",
+      "options": [
+        "stiff",
+        "firm",
+        "flexible",
+        "hard"
+      ],
+      "answer": 2,
+      "explanation": "Rigid (stiff) ↔ flexible."
+    },
+    {
+      "id": "set011-e18",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Voice",
+      "question": "People believe that he stole the money. The passive form is —",
+      "options": [
+        "He is believed to steal the money yesterday.",
+        "He believed to steal the money.",
+        "He is believed to have stolen the money.",
+        "It is believed he steals the money."
+      ],
+      "answer": 2,
+      "explanation": "Believed + to have + past participle for a past act."
+    },
+    {
+      "id": "set011-e19",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct spelling",
+      "question": "Which of the following words is correctly spelt?",
+      "options": [
+        "acquaintence",
+        "acquaintance",
+        "acquintance",
+        "acquaintanse"
+      ],
+      "answer": 1,
+      "explanation": "Acquaintance is the correct spelling."
+    },
+    {
+      "id": "set011-e20",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "No sooner had the bell rung ___ the students rushed out.",
+      "options": [
+        "that",
+        "than",
+        "when",
+        "then"
+      ],
+      "answer": 1,
+      "explanation": "No sooner...than is the fixed pair."
+    },
+    {
+      "id": "set011-e21",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "I would rather you ___ home now; it is getting late.",
+      "options": [
+        "will go",
+        "go",
+        "gone",
+        "went"
+      ],
+      "answer": 3,
+      "explanation": "Would rather + subject + past simple for a present wish."
+    },
+    {
+      "id": "set011-e22",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct sentence",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Each of the boys have a pen.",
+        "Each boys has a pen.",
+        "Each of the boys has a pen.",
+        "Each of boy has a pen."
+      ],
+      "answer": 2,
+      "explanation": "Each is singular, so \"has\"."
+    },
+    {
+      "id": "set011-e23",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "One-word substitution",
+      "question": "A person who loves mankind is called a —",
+      "options": [
+        "pessimist",
+        "philanthropist",
+        "misogynist",
+        "bibliophile"
+      ],
+      "answer": 1,
+      "explanation": "Philanthropist = lover of mankind."
+    },
+    {
+      "id": "set011-e24",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Tag question",
+      "question": "Few people attended the meeting, ___?",
+      "options": [
+        "do they",
+        "were they",
+        "didn't they",
+        "did they"
+      ],
+      "answer": 3,
+      "explanation": "Few is negative in sense, so the tag is positive: did they?"
+    },
+    {
+      "id": "set011-e25",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Phrasal verbs",
+      "question": "I cannot put up with such noise. \"Put up with\" means —",
+      "options": [
+        "remove",
+        "tolerate",
+        "build",
+        "postpone"
+      ],
+      "answer": 1,
+      "explanation": "Put up with = tolerate/endure."
+    },
+    {
+      "id": "set011-e26",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Articles",
+      "question": "He is ___ M.A. from Rajshahi University.",
+      "options": [
+        "no article",
+        "a",
+        "the",
+        "an"
+      ],
+      "answer": 3,
+      "explanation": "M.A. begins with the vowel sound \"em\", so \"an\"."
+    },
+    {
+      "id": "set011-e27",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Degree",
+      "question": "He is taller than ___ boy in the class.",
+      "options": [
+        "all",
+        "any",
+        "every",
+        "any other"
+      ],
+      "answer": 3,
+      "explanation": "Comparative within the same group needs \"any other\"."
+    },
+    {
+      "id": "set011-e28",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Vocabulary in context",
+      "question": "Planting trees can mitigate the effects of heat in cities. \"Mitigate\" means —",
+      "options": [
+        "increase",
+        "ignore",
+        "reduce",
+        "measure"
+      ],
+      "answer": 2,
+      "explanation": "Mitigate = make less severe = reduce."
+    },
+    {
+      "id": "set011-g01",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "মুক্তিযুদ্ধে ১০ নম্বর সেক্টর ছিল কোনটির জন্য?",
+      "options": [
+        "সীমান্ত রক্ষী",
+        "নৌ-কমান্ডো/নৌবাহিনী",
+        "বিমানবাহিনী",
+        "ঢাকা শহর"
+      ],
+      "answer": 1,
+      "explanation": "১০ নম্বর সেক্টর ছিল বিশেষ নৌ-কমান্ডো সেক্টর; নির্দিষ্ট সেক্টর কমান্ডার ছিল না।"
+    },
+    {
+      "id": "set011-g02",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "বীরশ্রেষ্ঠ উপাধি পেয়েছেন মোট কতজন?",
+      "options": [
+        "৮ জন",
+        "৭ জন",
+        "৬ জন",
+        "৫ জন"
+      ],
+      "answer": 1,
+      "explanation": "বীরশ্রেষ্ঠ ৭ জন; বীর উত্তম ৬৮, বীর বিক্রম ১৭৫, বীর প্রতীক ৪২৬।"
+    },
+    {
+      "id": "set011-g03",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বাংলাদেশের রাজনৈতিক ইতিহাস",
+      "question": "১৯৭৫ সালের নভেম্বরে রাষ্ট্রপতি হন কে?",
+      "options": [
+        "জিয়াউর রহমান",
+        "আবু সাদাত মোহাম্মদ সায়েম",
+        "খন্দকার মোশতাক আহমদ",
+        "হুসেইন মুহম্মদ এরশাদ"
+      ],
+      "answer": 1,
+      "explanation": "বিচারপতি এ. এস. এম. সায়েম ১৯৭৫ সালের ৬ নভেম্বর রাষ্ট্রপতি হন।"
+    },
+    {
+      "id": "set011-g04",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "ভাষা আন্দোলন",
+      "question": "১৯৫২ সালের ২১ ফেব্রুয়ারি ছিল কোন বার?",
+      "options": [
+        "শুক্রবার",
+        "বৃহস্পতিবার",
+        "বুধবার",
+        "শনিবার"
+      ],
+      "answer": 1,
+      "explanation": "২১ ফেব্রুয়ারি ১৯৫২ ছিল বৃহস্পতিবার।"
+    },
+    {
+      "id": "set011-g05",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "সংবিধান",
+      "question": "সংবিধানের কোন অনুচ্ছেদে চলাফেরার স্বাধীনতার কথা আছে?",
+      "options": [
+        "৩৯",
+        "৪৪",
+        "৩১",
+        "৩৬"
+      ],
+      "answer": 3,
+      "explanation": "অনুচ্ছেদ ৩৬ = চলাফেরার স্বাধীনতা; ৩৯ = বাক্‌স্বাধীনতা।"
+    },
+    {
+      "id": "set011-g06",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "সংবিধান",
+      "question": "সংবিধানে ন্যায়পাল (Ombudsman) নিয়োগের বিধান কোন অনুচ্ছেদে?",
+      "options": [
+        "৭০",
+        "৯৪",
+        "১০২",
+        "৭৭"
+      ],
+      "answer": 3,
+      "explanation": "অনুচ্ছেদ ৭৭-এ ন্যায়পালের বিধান আছে; ৯৪ = বিচার বিভাগ।"
+    },
+    {
+      "id": "set011-g07",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বাংলাদেশের ভূগোল",
+      "question": "বাংলাদেশের একমাত্র প্রবাল দ্বীপ কোনটি?",
+      "options": [
+        "সেন্ট মার্টিন",
+        "ভোলা",
+        "হাতিয়া",
+        "মহেশখালী"
+      ],
+      "answer": 0,
+      "explanation": "সেন্ট মার্টিন বাংলাদেশের একমাত্র প্রবাল দ্বীপ।"
+    },
+    {
+      "id": "set011-g08",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বাংলাদেশের ভূগোল",
+      "question": "ময়নামতি কোন জেলায় অবস্থিত?",
+      "options": [
+        "ব্রাহ্মণবাড়িয়া",
+        "চাঁদপুর",
+        "নোয়াখালী",
+        "কুমিল্লা"
+      ],
+      "answer": 3,
+      "explanation": "ময়নামতি কুমিল্লায়; শালবন বিহার এখানেই।"
+    },
+    {
+      "id": "set011-g09",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "আন্তর্জাতিক দিবস",
+      "question": "আন্তর্জাতিক সাক্ষরতা দিবস ও আন্তর্জাতিক যুব দিবস যথাক্রমে—",
+      "options": [
+        "৮ সেপ্টেম্বর ও ১০ ডিসেম্বর",
+        "৮ সেপ্টেম্বর ও ১২ আগস্ট",
+        "১২ আগস্ট ও ৮ সেপ্টেম্বর",
+        "৮ মার্চ ও ১২ আগস্ট"
+      ],
+      "answer": 1,
+      "explanation": "সাক্ষরতা দিবস ৮ সেপ্টেম্বর; যুব দিবস ১২ আগস্ট।"
+    },
+    {
+      "id": "set011-g10",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ভূগোল/হ্রদ",
+      "question": "বিশ্বের গভীরতম হ্রদ ও আফ্রিকার বৃহত্তম হ্রদ যথাক্রমে—",
+      "options": [
+        "সুপিরিয়র ও চাদ",
+        "কাস্পিয়ান ও টাঙ্গানিকা",
+        "বৈকাল ও ভিক্টোরিয়া",
+        "ভিক্টোরিয়া ও বৈকাল"
+      ],
+      "answer": 2,
+      "explanation": "বৈকাল (রাশিয়া) গভীরতম; ভিক্টোরিয়া আফ্রিকার বৃহত্তম।"
+    },
+    {
+      "id": "set011-g11",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "আন্তর্জাতিক সংস্থা",
+      "question": "এশীয় উন্নয়ন ব্যাংক (ADB) ও এশীয় অবকাঠামো বিনিয়োগ ব্যাংক (AIIB)-এর সদর দপ্তর যথাক্রমে—",
+      "options": [
+        "টোকিও ও সিউল",
+        "ম্যানিলা ও বেইজিং",
+        "বেইজিং ও ম্যানিলা",
+        "জাকার্তা ও ব্যাংকক"
+      ],
+      "answer": 1,
+      "explanation": "ADB ম্যানিলা (ফিলিপাইন); AIIB বেইজিং (চীন)।"
+    },
+    {
+      "id": "set011-g12",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ভূগোল/খাল",
+      "question": "পানামা খাল কোন দুটি মহাসাগরকে যুক্ত করেছে?",
+      "options": [
+        "আর্কটিক ও আটলান্টিক",
+        "আটলান্টিক ও ভারত",
+        "আটলান্টিক ও প্রশান্ত",
+        "প্রশান্ত ও ভারত"
+      ],
+      "answer": 2,
+      "explanation": "পানামা খাল আটলান্টিক ও প্রশান্ত মহাসাগর যুক্ত করে।"
+    },
+    {
+      "id": "set011-g13",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিজ্ঞান",
+      "question": "শূন্য মাধ্যমে আলোর বেগ প্রায় কত?",
+      "options": [
+        "৩×১০⁶ মি/সে",
+        "১.৫×১০⁸ মি/সে",
+        "৩×১০¹⁰ মি/সে",
+        "৩×১০⁸ মি/সে"
+      ],
+      "answer": 3,
+      "explanation": "আলোর বেগ প্রায় ৩×১০⁸ মিটার/সেকেন্ড।"
+    },
+    {
+      "id": "set011-g14",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিজ্ঞান",
+      "question": "মানবদেহের প্রতিটি দেহকোষে ক্রোমোজোমের সংখ্যা কত?",
+      "options": [
+        "৪৬টি",
+        "৪৮টি",
+        "৪৪টি",
+        "২৩টি"
+      ],
+      "answer": 0,
+      "explanation": "মানবদেহে ২৩ জোড়া = ৪৬টি ক্রোমোজোম।"
+    },
+    {
+      "id": "set011-g15",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "ICT",
+      "question": "Modem শব্দটি কোন দুটি শব্দের সংক্ষেপ?",
+      "options": [
+        "Module–Device",
+        "Modern–Medium",
+        "Modulator–Demodulator",
+        "Model–Demo"
+      ],
+      "answer": 2,
+      "explanation": "Modem = Modulator + Demodulator।"
+    },
+    {
+      "id": "set011-g16",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "প্রাচীন/মধ্যযুগীয় বাংলা",
+      "question": "ঢাকার পূর্বনাম জাহাঙ্গীরনগর রাখা হয় কার আমলে?",
+      "options": [
+        "শায়েস্তা খান",
+        "আলীবর্দী খান",
+        "ইসলাম খান",
+        "মীর জুমলা"
+      ],
+      "answer": 2,
+      "explanation": "১৬১০ সালে ইসলাম খান ঢাকাকে রাজধানী করে নাম দেন জাহাঙ্গীরনগর।"
+    },
+    {
+      "id": "set011-g17",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "খেলাধুলা",
+      "question": "বাংলাদেশ প্রথম এশিয়া কাপ ক্রিকেটের ফাইনালে ওঠে কোন সালে?",
+      "options": [
+        "২০১৮",
+        "২০১২",
+        "২০১০",
+        "২০১৬"
+      ],
+      "answer": 1,
+      "explanation": "২০১২ এশিয়া কাপ ফাইনালে বাংলাদেশ পাকিস্তানের কাছে ২ রানে হারে।"
+    },
+    {
+      "id": "set011-g18",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "অর্থনীতি",
+      "question": "GDP বলতে বোঝায়—",
+      "options": [
+        "দেশের মোট রপ্তানি",
+        "এক বছরে দেশের ভেতরে উৎপাদিত পণ্য ও সেবার মোট মূল্য",
+        "সরকারের মোট আয়",
+        "বৈদেশিক মুদ্রার রিজার্ভ"
+      ],
+      "answer": 1,
+      "explanation": "GDP = নির্দিষ্ট সময়ে দেশের অভ্যন্তরে উৎপাদিত চূড়ান্ত পণ্য ও সেবার মোট বাজারমূল্য।"
+    },
+    {
+      "id": "set011-g19",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "শিক্ষা/প্রতিষ্ঠান",
+      "question": "বুয়েটের পূর্বনাম কোনটি ছিল?",
+      "options": [
+        "আহসানউল্লাহ স্কুল অব ইঞ্জিনিয়ারিং",
+        "ইঞ্জিনিয়ারিং কলেজ, চট্টগ্রাম",
+        "টেকনিক্যাল ইনস্টিটিউট, খুলনা",
+        "ঢাকা কলেজ"
+      ],
+      "answer": 0,
+      "explanation": "বুয়েটের পূর্বনাম আহসানউল্লাহ স্কুল অব ইঞ্জিনিয়ারিং (১৮৭৬)।"
+    },
+    {
+      "id": "set011-g20",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ইতিহাস",
+      "question": "হিরোশিমায় পারমাণবিক বোমা ফেলা হয় কবে?",
+      "options": [
+        "৮ মে ১৯৪৫",
+        "৬ আগস্ট ১৯৪৫",
+        "৯ আগস্ট ১৯৪৫",
+        "২ সেপ্টেম্বর ১৯৪৫"
+      ],
+      "answer": 1,
+      "explanation": "হিরোশিমা ৬ আগস্ট ১৯৪৫; নাগাসাকি ৯ আগস্ট ১৯৪৫।"
+    },
+    {
+      "id": "set011-g21",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "সংস্কৃতি/শিল্প",
+      "question": "১৯৪৩ সালের দুর্ভিক্ষের বিখ্যাত চিত্রকর্ম এঁকেছেন কে?",
+      "options": [
+        "কামরুল হাসান",
+        "শফিউদ্দিন আহমেদ",
+        "জয়নুল আবেদিন",
+        "এস. এম. সুলতান"
+      ],
+      "answer": 2,
+      "explanation": "শিল্পাচার্য জয়নুল আবেদিনের দুর্ভিক্ষ-চিত্র (১৯৪৩) বিশ্বখ্যাত।"
+    },
+    {
+      "id": "set011-g22",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বাংলাদেশের অবকাঠামো",
+      "question": "কর্ণফুলী টানেল (বঙ্গবন্ধু শেখ মুজিব টানেল) উদ্বোধন হয় কবে?",
+      "options": [
+        "২৮ অক্টোবর ২০২৩",
+        "১৬ ডিসেম্বর ২০২৩",
+        "২৫ জুন ২০২২",
+        "২৮ ডিসেম্বর ২০২২"
+      ],
+      "answer": 0,
+      "explanation": "কর্ণফুলী টানেল উদ্বোধন ২৮ অক্টোবর ২০২৩; দেশের প্রথম পানির নিচের টানেল।"
+    },
+    {
+      "id": "set011-g23",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ভূগোল/রাজধানী",
+      "question": "শ্রীলঙ্কার আইনসভার রাজধানী কোনটি?",
+      "options": [
+        "কলম্বো",
+        "গল",
+        "ক্যান্ডি",
+        "শ্রী জয়াবর্ধনেপুরা কোট্টে"
+      ],
+      "answer": 3,
+      "explanation": "শ্রী জয়াবর্ধনেপুরা কোট্টে আইনসভার রাজধানী; কলম্বো নির্বাহী/বাণিজ্যিক রাজধানী।"
+    },
+    {
+      "id": "set011-g24",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "গণিত/সিরিজ",
+      "question": "৩, ৭, ১৩, ২১, ৩১, ? — পরের সংখ্যা কোনটি?",
+      "options": [
+        "৪৩",
+        "৪১",
+        "৩৯",
+        "৪৫"
+      ],
+      "answer": 0,
+      "explanation": "ব্যবধান +৪,+৬,+৮,+১০, পরের +১২ → ৩১+১২=৪৩।"
+    }
+  ]
+}
