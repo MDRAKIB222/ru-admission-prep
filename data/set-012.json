@@ -1,0 +1,1209 @@
+{
+  "id": "set-012",
+  "number": 12,
+  "title": "Set 012",
+  "dateAdded": "2026-12-28",
+  "secondsPerQuestion": 45,
+  "questions": [
+    {
+      "id": "set012-b01",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘অবগাহন’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "আরোহণ",
+        "পলায়ন",
+        "স্নান বা ডুব দেওয়া",
+        "অপেক্ষা"
+      ],
+      "answer": 2,
+      "explanation": "অবগাহন মানে পানিতে নেমে স্নান করা বা ডুব দেওয়া।"
+    },
+    {
+      "id": "set012-b02",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘তিমির’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "আলো",
+        "বাতাস",
+        "নদী",
+        "অন্ধকার"
+      ],
+      "answer": 3,
+      "explanation": "তিমির মানে অন্ধকার; ‘তিমির রাত্রি’ মানে অন্ধকার রাত।"
+    },
+    {
+      "id": "set012-b03",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমার্থক শব্দ",
+      "question": "‘সূর্য’-এর সমার্থক শব্দ কোনটি নয়?",
+      "options": [
+        "ভাস্কর",
+        "দিবাকর",
+        "সুধাকর",
+        "প্রভাকর"
+      ],
+      "answer": 2,
+      "explanation": "সুধাকর মানে চাঁদ; ভাস্কর, দিবাকর, প্রভাকর—সবই সূর্য।"
+    },
+    {
+      "id": "set012-b04",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিপরীত শব্দ",
+      "question": "‘কৃপণ’ শব্দের বিপরীত শব্দ কোনটি?",
+      "options": [
+        "ধনী",
+        "দাতা",
+        "গরিব",
+        "হিসাবি"
+      ],
+      "answer": 1,
+      "explanation": "কৃপণ মানে যে দান করে না; বিপরীত দাতা।"
+    },
+    {
+      "id": "set012-b05",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘সিংহাসন’ কোন সমাস?",
+      "options": [
+        "দ্বন্দ্ব",
+        "বহুব্রীহি",
+        "অব্যয়ীভাব",
+        "মধ্যপদলোপী কর্মধারয়"
+      ],
+      "answer": 3,
+      "explanation": "সিংহাসন = সিংহ চিহ্নিত আসন; মাঝের ‘চিহ্নিত’ লোপ পেয়েছে বলে মধ্যপদলোপী কর্মধারয়।"
+    },
+    {
+      "id": "set012-b06",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘হাতে-কলমে’ কোন সমাস?",
+      "options": [
+        "অলুক বহুব্রীহি",
+        "তৎপুরুষ",
+        "অলুক দ্বন্দ্ব",
+        "কর্মধারয়"
+      ],
+      "answer": 2,
+      "explanation": "হাতে ও কলমে—বিভক্তি লোপ না পাওয়ায় অলুক দ্বন্দ্ব সমাস।"
+    },
+    {
+      "id": "set012-b07",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘সংস্কার’ শব্দের সন্ধি-বিচ্ছেদ কোনটি?",
+      "options": [
+        "সং + কার",
+        "সম + স্কার",
+        "সংস + কার",
+        "সম্ + কার"
+      ],
+      "answer": 3,
+      "explanation": "সম্ + কার = সংস্কার; ম্-এর পরে ক থাকলে ম্ অনুস্বার হয় এবং স্ আগম হয়।"
+    },
+    {
+      "id": "set012-b08",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘উজ্জ্বল’ শব্দের সন্ধি-বিচ্ছেদ কোনটি?",
+      "options": [
+        "উজ্ + জ্বল",
+        "উদ্ + জ্বল",
+        "উদ + জল",
+        "উৎ + জল"
+      ],
+      "answer": 1,
+      "explanation": "উদ্ + জ্বল = উজ্জ্বল; দ্ ও জ মিলে জ্জ হয়।"
+    },
+    {
+      "id": "set012-b09",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘অগস্ত্য যাত্রা’ বাগধারার অর্থ কোনটি?",
+      "options": [
+        "দীর্ঘ ভ্রমণ",
+        "সমুদ্রযাত্রা",
+        "চিরবিদায়",
+        "তীর্থযাত্রা"
+      ],
+      "answer": 2,
+      "explanation": "অগস্ত্য যাত্রা মানে শেষ বিদায় বা চিরবিদায়।"
+    },
+    {
+      "id": "set012-b10",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘কান পাতলা’ বাগধারার অর্থ কোনটি?",
+      "options": [
+        "পরের কথায় সহজে বিশ্বাস করে যে",
+        "বধির",
+        "অত্যন্ত সতর্ক",
+        "গোপন কথা শোনে যে"
+      ],
+      "answer": 0,
+      "explanation": "কান পাতলা মানে অন্যের কথা সহজেই বিশ্বাস করে এমন ব্যক্তি।"
+    },
+    {
+      "id": "set012-b11",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "শুদ্ধ বানান কোনটি?",
+      "options": [
+        "ঐক্যমত",
+        "একমত্য",
+        "ঐকমত্ব",
+        "ঐকমত্য"
+      ],
+      "answer": 3,
+      "explanation": "শুদ্ধ বানান ‘ঐকমত্য’; ‘ঐক্যমত’ ভুল প্রচলিত রূপ।"
+    },
+    {
+      "id": "set012-b12",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "শুদ্ধ বানান কোনটি?",
+      "options": [
+        "সান্ত্বনা",
+        "সান্তনা",
+        "শান্তনা",
+        "সানত্বনা"
+      ],
+      "answer": 0,
+      "explanation": "শুদ্ধ বানান ‘সান্ত্বনা’; এতে ত্ব যুক্তাক্ষর আছে।"
+    },
+    {
+      "id": "set012-b13",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "প্রকৃতি-প্রত্যয়",
+      "question": "‘গায়ক’ শব্দের প্রকৃতি-প্রত্যয় কোনটি?",
+      "options": [
+        "গা + য়ক",
+        "গায় + ক",
+        "গৈ + ণক",
+        "গী + অক"
+      ],
+      "answer": 2,
+      "explanation": "গায়ক = গৈ + ণক; ণক প্রত্যয়ে ধাতুর বৃদ্ধি হয়ে গায় হয়।"
+    },
+    {
+      "id": "set012-b14",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "কারক ও বিভক্তি",
+      "question": "‘তিলে তৈল আছে’—এ বাক্যে ‘তিলে’ কোন কারক?",
+      "options": [
+        "অধিকরণ",
+        "করণ",
+        "অপাদান",
+        "সম্প্রদান"
+      ],
+      "answer": 0,
+      "explanation": "তিলের একাংশে তেল আছে বলে এটি ঐকদেশিক অধিকরণ কারক।"
+    },
+    {
+      "id": "set012-b15",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "এক কথায় প্রকাশ",
+      "question": "‘যা পূর্বে শোনা যায়নি’—এক কথায় কী হবে?",
+      "options": [
+        "অশ্রুতপূর্ব",
+        "অশ্রুত",
+        "অনশ্রুত",
+        "শ্রুতপূর্ব"
+      ],
+      "answer": 0,
+      "explanation": "পূর্বে শোনা যায়নি = অশ্রুতপূর্ব; শুধু ‘অশ্রুত’ মানে যা শোনা হয়নি।"
+    },
+    {
+      "id": "set012-b16",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "উপসর্গ",
+      "question": "‘প্রতিদান’ শব্দে ‘প্রতি’ উপসর্গ কোন অর্থে ব্যবহৃত হয়েছে?",
+      "options": [
+        "বিনিময় বা ফিরিয়ে দেওয়া",
+        "বিরোধ",
+        "সম্মুখ",
+        "অতিশয়"
+      ],
+      "answer": 0,
+      "explanation": "প্রতিদান মানে দানের বদলে ফিরিয়ে দেওয়া; এখানে প্রতি = বিনিময়।"
+    },
+    {
+      "id": "set012-b17",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "পারিভাষিক শব্দ",
+      "question": "‘Subsidy’ শব্দের পারিভাষিক রূপ কোনটি?",
+      "options": [
+        "কর",
+        "ঋণ",
+        "জরিমানা",
+        "ভর্তুকি"
+      ],
+      "answer": 3,
+      "explanation": "Subsidy মানে সরকারি ভর্তুকি; অনুদান হলো grant।"
+    },
+    {
+      "id": "set012-b18",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "ধ্বনি ও বর্ণ",
+      "question": "নিচের কোনটি অঘোষ ধ্বনি?",
+      "options": [
+        "গ",
+        "ক",
+        "জ",
+        "ব"
+      ],
+      "answer": 1,
+      "explanation": "ক অঘোষ ধ্বনি; গ, জ, ব ঘোষ ধ্বনি।"
+    },
+    {
+      "id": "set012-b19",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "অর্ধাঙ্গী",
+      "question": "‘অর্ধাঙ্গী’ প্রবন্ধে রোকেয়া নারীর কোন পরিচয়ের বিরোধিতা করেছেন?",
+      "options": [
+        "স্বতন্ত্র মানুষ হিসেবে পরিচয়",
+        "শিক্ষিতা হিসেবে পরিচয়",
+        "পুরুষের অর্ধেক মাত্র হিসেবে পরিচয়",
+        "কর্মজীবী হিসেবে পরিচয়"
+      ],
+      "answer": 2,
+      "explanation": "রোকেয়া বলেছেন নারী পুরুষের অর্ধাঙ্গ নয়, সে পূর্ণাঙ্গ স্বতন্ত্র মানুষ।"
+    },
+    {
+      "id": "set012-b20",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "প্রতিদান",
+      "question": "‘প্রতিদান’ কবিতায় যে কবির ঘর ভেঙেছে, কবি তার জন্য কী করেন?",
+      "options": [
+        "তার ঘর ভেঙে দেন",
+        "তাকে অভিশাপ দেন",
+        "তার ঘর বেঁধে দেন",
+        "তার সঙ্গে কথা বন্ধ করেন"
+      ],
+      "answer": 2,
+      "explanation": "কবিতার লাইন: ‘আমার এ ঘর ভাঙিয়াছে যেবা আমি বাঁধি তার ঘর’।"
+    },
+    {
+      "id": "set012-b21",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিভীষণের প্রতি মেঘনাদ",
+      "question": "‘বিভীষণের প্রতি মেঘনাদ’ কবিতায় মেঘনাদ বিভীষণের প্রতি ক্ষুব্ধ কেন?",
+      "options": [
+        "বিভীষণ যুদ্ধে হার মেনেছেন বলে",
+        "বিভীষণ শত্রু রামের পক্ষে যোগ দিয়েছেন বলে",
+        "বিভীষণ লঙ্কা ছেড়ে গেছেন বলে",
+        "বিভীষণ রাবণকে অপমান করেছেন বলে"
+      ],
+      "answer": 1,
+      "explanation": "বিভীষণ রামের শিবিরে যোগ দেওয়ায় মেঘনাদ তাকে দেশদ্রোহী বলে ভর্ৎসনা করেন।"
+    },
+    {
+      "id": "set012-b22",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "নূরলদীনের কথা মনে পড়ে যায়",
+      "question": "নূরলদীন কোন বিদ্রোহের নেতা ছিলেন?",
+      "options": [
+        "সিপাহি বিদ্রোহ",
+        "রংপুরের প্রজা বিদ্রোহ",
+        "তেভাগা আন্দোলন",
+        "ফকির-সন্ন্যাসী বিদ্রোহ"
+      ],
+      "answer": 1,
+      "explanation": "নূরলদীন ১৭৮৩ সালে রংপুরের প্রজা বিদ্রোহের নেতা ছিলেন।"
+    },
+    {
+      "id": "set012-b23",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "মহাজাগতিক কিউরেটর",
+      "question": "‘মহাজাগতিক কিউরেটর’ কোন ধরনের রচনা?",
+      "options": [
+        "ঐতিহাসিক উপন্যাস",
+        "ভ্রমণকাহিনি",
+        "বিজ্ঞান কল্পকাহিনি",
+        "রূপকথা"
+      ],
+      "answer": 2,
+      "explanation": "মুহম্মদ জাফর ইকবালের ‘মহাজাগতিক কিউরেটর’ একটি বিজ্ঞান কল্পকাহিনি।"
+    },
+    {
+      "id": "set012-b24",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "নেকলেস",
+      "question": "‘নেকলেস’ গল্পে মাতিলদা হারানো হারের ঋণ শোধ করতে কত বছর কষ্ট করেন?",
+      "options": [
+        "পাঁচ বছর",
+        "সাত বছর",
+        "দশ বছর",
+        "বারো বছর"
+      ],
+      "answer": 2,
+      "explanation": "মাতিলদা ও তার স্বামী দশ বছর ধরে ঋণ শোধ করেন; পরে জানা যায় হারটি ছিল নকল।"
+    },
+    {
+      "id": "set012-b25",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্যে খেলা",
+      "question": "প্রমথ চৌধুরীর ‘সাহিত্যে খেলা’ প্রবন্ধের মূল বক্তব্য কোনটি?",
+      "options": [
+        "সাহিত্য শুধু উপদেশ দেওয়ার জন্য",
+        "সাহিত্য আনন্দের জন্য, তা খেলার মতোই মুক্ত",
+        "সাহিত্যে খেলাধুলার বর্ণনা থাকা উচিত",
+        "সাহিত্য কঠিন ভাষায় লিখতে হয়"
+      ],
+      "answer": 1,
+      "explanation": "প্রমথ চৌধুরীর মতে সাহিত্য আনন্দের সৃষ্টি, উপদেশের বোঝা নয়।"
+    },
+    {
+      "id": "set012-b26",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "লালসালু",
+      "question": "‘লালসালু’ উপন্যাসে জমিলা কে?",
+      "options": [
+        "মজিদের মা",
+        "গ্রামের শিক্ষিকা",
+        "খালেক ব্যাপারীর মেয়ে",
+        "মজিদের স্ত্রী"
+      ],
+      "answer": 3,
+      "explanation": "জমিলা মজিদের স্ত্রী; উপন্যাসের শেষে সে মজিদের কর্তৃত্বের বিরুদ্ধে দাঁড়ায়।"
+    },
+    {
+      "id": "set012-b27",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "আমি কিংবদন্তির কথা বলছি",
+      "question": "‘আমি কিংবদন্তির কথা বলছি’ কবিতায় ‘কিংবদন্তি’ বলতে কবি মূলত কাদের বোঝাচ্ছেন?",
+      "options": [
+        "পূর্বপুরুষ ও সংগ্রামী মানুষদের",
+        "রাজা-বাদশাদের",
+        "দেবতাদের",
+        "কবিদের"
+      ],
+      "answer": 0,
+      "explanation": "আবু জাফর ওবায়দুল্লাহ পূর্বপুরুষ ও সংগ্রামী মানুষের ঐতিহ্যের কথা বলেছেন।"
+    },
+    {
+      "id": "set012-b28",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "গৃহ",
+      "question": "রোকেয়ার ‘গৃহ’ প্রবন্ধের মূল বক্তব্য কোনটি?",
+      "options": [
+        "গৃহসজ্জার গুরুত্ব",
+        "যৌথ পরিবারের সুবিধা",
+        "গ্রামের বাড়ির সৌন্দর্য",
+        "নারীর নিজস্ব আশ্রয় ও অর্থনৈতিক স্বনির্ভরতার প্রয়োজন"
+      ],
+      "answer": 3,
+      "explanation": "রোকেয়া দেখিয়েছেন নারীর নিজের বলে কোনো গৃহ নেই; তাই স্বনির্ভরতা জরুরি।"
+    },
+    {
+      "id": "set012-e01",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: In the Barind tract of north-western Bangladesh, the dry season is long and groundwater falls every year. Farmers there have begun digging small ponds and harvesting rainwater from rooftops during the monsoon. The stored water does not solve the drought, but it recharges shallow wells and keeps vegetable plots alive for extra weeks. Officials say the practice works best when whole villages maintain the ponds together, because a single neglected pond silts up quickly. Still, many farmers complain that they receive training but no help with the cost of digging. Question: What can be inferred about rainwater harvesting in the Barind tract?",
+      "options": [
+        "It has ended the drought completely",
+        "It works without any maintenance",
+        "It is rejected by all farmers",
+        "It helps, but only as a partial support"
+      ],
+      "answer": 3,
+      "explanation": "Passage বলছে stored water drought শেষ করে না, তবে wells recharge করে ও ফসল বাঁচায়—অর্থাৎ আংশিক সহায়তা।"
+    },
+    {
+      "id": "set012-e02",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: In the Barind tract of north-western Bangladesh, the dry season is long and groundwater falls every year. Farmers there have begun digging small ponds and harvesting rainwater from rooftops during the monsoon. The stored water does not solve the drought, but it recharges shallow wells and keeps vegetable plots alive for extra weeks. Officials say the practice works best when whole villages maintain the ponds together, because a single neglected pond silts up quickly. Still, many farmers complain that they receive training but no help with the cost of digging. Question: The word ‘recharges’ in the passage is closest in meaning to —",
+      "options": [
+        "empties",
+        "pollutes",
+        "measures",
+        "refills"
+      ],
+      "answer": 3,
+      "explanation": "Recharge মানে আবার পূর্ণ করা; এখানে কূপে পানি ফিরিয়ে আনা।"
+    },
+    {
+      "id": "set012-e03",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: In the Barind tract of north-western Bangladesh, the dry season is long and groundwater falls every year. Farmers there have begun digging small ponds and harvesting rainwater from rooftops during the monsoon. The stored water does not solve the drought, but it recharges shallow wells and keeps vegetable plots alive for extra weeks. Officials say the practice works best when whole villages maintain the ponds together, because a single neglected pond silts up quickly. Still, many farmers complain that they receive training but no help with the cost of digging. Question: Which of the following is NOT mentioned as a problem?",
+      "options": [
+        "Groundwater falls every year",
+        "Rainwater makes vegetables poisonous",
+        "A neglected pond silts up quickly",
+        "Farmers get no help with digging costs"
+      ],
+      "answer": 1,
+      "explanation": "বিষাক্ত সবজির কথা passage-এ নেই; বাকি তিনটি সমস্যার কথা আছে।"
+    },
+    {
+      "id": "set012-e04",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: In the Barind tract of north-western Bangladesh, the dry season is long and groundwater falls every year. Farmers there have begun digging small ponds and harvesting rainwater from rooftops during the monsoon. The stored water does not solve the drought, but it recharges shallow wells and keeps vegetable plots alive for extra weeks. Officials say the practice works best when whole villages maintain the ponds together, because a single neglected pond silts up quickly. Still, many farmers complain that they receive training but no help with the cost of digging. Question: The author's attitude towards the practice is best described as —",
+      "options": [
+        "wholly dismissive",
+        "cautiously positive",
+        "angry",
+        "indifferent"
+      ],
+      "answer": 1,
+      "explanation": "লেখক উপকার স্বীকার করেছেন, আবার সীমাবদ্ধতাও বলেছেন—সতর্কভাবে ইতিবাচক।"
+    },
+    {
+      "id": "set012-e05",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "He said to me, \"Why did you not come yesterday?\" The indirect form is —",
+      "options": [
+        "He asked me why did I not come yesterday",
+        "He asked me why I had not come the previous day",
+        "He told me why I had not come yesterday",
+        "He asked me why I did not come the previous day"
+      ],
+      "answer": 1,
+      "explanation": "Wh-question-এ asked + subject + verb হয়, past indefinite হয় past perfect, yesterday হয় the previous day।"
+    },
+    {
+      "id": "set012-e06",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "She said, \"What a beautiful flower it is!\" The indirect form is —",
+      "options": [
+        "She said that what a beautiful flower it was",
+        "She exclaimed with sorrow that it was a beautiful flower",
+        "She exclaimed with joy that it was a very beautiful flower",
+        "She told that it is a very beautiful flower"
+      ],
+      "answer": 2,
+      "explanation": "Exclamatory বাক্যে exclaimed with joy + that + subject + verb; what a-এর বদলে very বসে।"
+    },
+    {
+      "id": "set012-e07",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "The quality of the mangoes ___ not good.",
+      "options": [
+        "are",
+        "were",
+        "is",
+        "have"
+      ],
+      "answer": 2,
+      "explanation": "Subject হলো quality (singular), mangoes নয়; তাই is।"
+    },
+    {
+      "id": "set012-e08",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "Neither the teacher nor the students ___ present in the hall.",
+      "options": [
+        "was",
+        "is",
+        "has been",
+        "were"
+      ],
+      "answer": 3,
+      "explanation": "Neither...nor-এ verb কাছের subject students অনুযায়ী plural হয়—were।"
+    },
+    {
+      "id": "set012-e09",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "By next June, I ___ in this school for five years.",
+      "options": [
+        "teach",
+        "taught",
+        "will have been teaching",
+        "have taught"
+      ],
+      "answer": 2,
+      "explanation": "By + future time ও for five years থাকলে future perfect continuous হয়।"
+    },
+    {
+      "id": "set012-e10",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "The teacher suggested that he ___ harder.",
+      "options": [
+        "study",
+        "studies",
+        "studied",
+        "will study"
+      ],
+      "answer": 0,
+      "explanation": "Suggest that-এর পর subjunctive হয়, তাই base form study বসে।"
+    },
+    {
+      "id": "set012-e11",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "If you had asked me, I ___ you.",
+      "options": [
+        "would help",
+        "would have helped",
+        "will help",
+        "helped"
+      ],
+      "answer": 1,
+      "explanation": "Third conditional: If + past perfect, would have + past participle।"
+    },
+    {
+      "id": "set012-e12",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "The road is lined ___ trees on both sides.",
+      "options": [
+        "by",
+        "from",
+        "of",
+        "with"
+      ],
+      "answer": 3,
+      "explanation": "Lined with মানে দুই পাশে সারিবদ্ধভাবে থাকা।"
+    },
+    {
+      "id": "set012-e13",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "I congratulated him ___ his success.",
+      "options": [
+        "on",
+        "for",
+        "at",
+        "with"
+      ],
+      "answer": 0,
+      "explanation": "Congratulate somebody on something—সাফল্যের জন্য অভিনন্দন জানাতে on বসে।"
+    },
+    {
+      "id": "set012-e14",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms",
+      "question": "When he mentioned the surprise party in front of her, he let the cat out of the bag. Here the idiom means —",
+      "options": [
+        "released a pet",
+        "started a quarrel",
+        "made a mistake in counting",
+        "revealed a secret"
+      ],
+      "answer": 3,
+      "explanation": "Let the cat out of the bag মানে গোপন কথা ফাঁস করে দেওয়া।"
+    },
+    {
+      "id": "set012-e15",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms",
+      "question": "Before the admission test, Rakib was burning the midnight oil. The idiom means —",
+      "options": [
+        "wasting electricity",
+        "cooking at midnight",
+        "studying or working late at night",
+        "sleeping early"
+      ],
+      "answer": 2,
+      "explanation": "Burn the midnight oil মানে গভীর রাত পর্যন্ত পড়াশোনা বা কাজ করা।"
+    },
+    {
+      "id": "set012-e16",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Synonyms",
+      "question": "The synonym of ‘obsolete’ is —",
+      "options": [
+        "modern",
+        "useful",
+        "outdated",
+        "rare"
+      ],
+      "answer": 2,
+      "explanation": "Obsolete মানে অপ্রচলিত বা পুরনো হয়ে যাওয়া—outdated।"
+    },
+    {
+      "id": "set012-e17",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Antonyms",
+      "question": "The antonym of ‘artificial’ is —",
+      "options": [
+        "false",
+        "man-made",
+        "natural",
+        "plastic"
+      ],
+      "answer": 2,
+      "explanation": "Artificial মানে কৃত্রিম; বিপরীত natural (প্রাকৃতিক)।"
+    },
+    {
+      "id": "set012-e18",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Voice",
+      "question": "“People speak English all over the world.” The passive form is —",
+      "options": [
+        "English was spoken all over the world",
+        "English speaks all over the world",
+        "English is spoken all over the world",
+        "English has spoken all over the world"
+      ],
+      "answer": 2,
+      "explanation": "Present indefinite passive: is/are + past participle—English is spoken।"
+    },
+    {
+      "id": "set012-e19",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct spelling",
+      "question": "Which is the correct spelling?",
+      "options": [
+        "enterpreneur",
+        "entreprenuer",
+        "entrepreneure",
+        "entrepreneur"
+      ],
+      "answer": 3,
+      "explanation": "শুদ্ধ বানান entrepreneur।"
+    },
+    {
+      "id": "set012-e20",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "Never ___ such a beautiful sight before.",
+      "options": [
+        "I have seen",
+        "have I seen",
+        "I saw",
+        "did I saw"
+      ],
+      "answer": 1,
+      "explanation": "Never বাক্যের শুরুতে এলে inversion হয়—have I seen।"
+    },
+    {
+      "id": "set012-e21",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "I wish I ___ a king.",
+      "options": [
+        "am",
+        "were",
+        "was",
+        "will be"
+      ],
+      "answer": 1,
+      "explanation": "Wish-এর পর অবাস্তব ইচ্ছায় সব subject-এর সঙ্গে were বসে।"
+    },
+    {
+      "id": "set012-e22",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct sentence",
+      "question": "Which sentence is correct?",
+      "options": [
+        "He is senior than me",
+        "He is senior to me",
+        "He is senior from me",
+        "He is senior of me"
+      ],
+      "answer": 1,
+      "explanation": "Senior, junior, superior-এর পর than নয়, to বসে।"
+    },
+    {
+      "id": "set012-e23",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "One-word substitution",
+      "question": "A person who hates mankind is called a —",
+      "options": [
+        "philanthropist",
+        "misanthrope",
+        "optimist",
+        "pessimist"
+      ],
+      "answer": 1,
+      "explanation": "Misanthrope মানে মানববিদ্বেষী; philanthropist মানবপ্রেমী।"
+    },
+    {
+      "id": "set012-e24",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Tag question",
+      "question": "Nothing is impossible, ___?",
+      "options": [
+        "isn't it",
+        "does it",
+        "is it",
+        "was it"
+      ],
+      "answer": 2,
+      "explanation": "Nothing negative বলে tag positive হয়—is it?"
+    },
+    {
+      "id": "set012-e25",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Phrasal verbs",
+      "question": "The meeting was called off because of rain. ‘Called off’ means —",
+      "options": [
+        "postponed to a fixed date",
+        "started early",
+        "announced loudly",
+        "cancelled"
+      ],
+      "answer": 3,
+      "explanation": "Call off মানে বাতিল করা; put off মানে স্থগিত রাখা।"
+    },
+    {
+      "id": "set012-e26",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Articles",
+      "question": "He is ___ European.",
+      "options": [
+        "an",
+        "the",
+        "no article",
+        "a"
+      ],
+      "answer": 3,
+      "explanation": "European-এর শুরুতে ‘yu’ ধ্বনি থাকায় an নয়, a বসে।"
+    },
+    {
+      "id": "set012-e27",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Degree",
+      "question": "Which sentence correctly expresses that Dhaka is one of the biggest cities?",
+      "options": [
+        "Very few cities are as big as Dhaka",
+        "No city is bigger than Dhaka",
+        "Dhaka is bigger than any city",
+        "Dhaka is the bigger city"
+      ],
+      "answer": 0,
+      "explanation": "Very few cities are as big as Dhaka মানে ঢাকা সবচেয়ে বড় শহরগুলোর একটি।"
+    },
+    {
+      "id": "set012-e28",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Vocabulary in context",
+      "question": "Without regular care, the patient's condition began to deteriorate. ‘Deteriorate’ means —",
+      "options": [
+        "worsen",
+        "improve",
+        "stabilise",
+        "disappear"
+      ],
+      "answer": 0,
+      "explanation": "Deteriorate মানে অবস্থার অবনতি হওয়া—worsen।"
+    },
+    {
+      "id": "set012-g01",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "মুক্তিযুদ্ধকালীন কোন জোড়াটি সঠিক?",
+      "options": [
+        "প্রধানমন্ত্রী তাজউদ্দীন আহমদ — সেনাপ্রধান এম এ জি ওসমানী",
+        "প্রধানমন্ত্রী এম এ জি ওসমানী — সেনাপ্রধান তাজউদ্দীন আহমদ",
+        "প্রধানমন্ত্রী খন্দকার মোশতাক — সেনাপ্রধান জিয়াউর রহমান",
+        "প্রধানমন্ত্রী সৈয়দ নজরুল ইসলাম — সেনাপ্রধান খালেদ মোশাররফ"
+      ],
+      "answer": 0,
+      "explanation": "মুজিবনগর সরকারের প্রধানমন্ত্রী তাজউদ্দীন আহমদ, মুক্তিবাহিনীর প্রধান সেনাপতি এম এ জি ওসমানী।"
+    },
+    {
+      "id": "set012-g02",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "ভাষা আন্দোলন",
+      "question": "বাংলাকে রাষ্ট্রভাষা হিসেবে স্বীকৃতি দেওয়া হয় কোন সংবিধানে?",
+      "options": [
+        "১৯৫৬ সালের পাকিস্তান সংবিধানে",
+        "১৯৪৭ সালের অন্তর্বর্তী ব্যবস্থায়",
+        "১৯৬২ সালের সংবিধানে",
+        "১৯৭২ সালের বাংলাদেশ সংবিধানে প্রথম"
+      ],
+      "answer": 0,
+      "explanation": "১৯৫৬ সালের পাকিস্তান সংবিধানে বাংলা ও উর্দু রাষ্ট্রভাষা হিসেবে স্বীকৃতি পায়।"
+    },
+    {
+      "id": "set012-g03",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংবিধান",
+      "question": "বাংলাদেশের সংবিধানের কোন অনুচ্ছেদে নির্বাচন কমিশন গঠনের কথা বলা হয়েছে?",
+      "options": [
+        "১১৮ অনুচ্ছেদ",
+        "৭৭ অনুচ্ছেদ",
+        "৯৪ অনুচ্ছেদ",
+        "১০২ অনুচ্ছেদ"
+      ],
+      "answer": 0,
+      "explanation": "১১৮ অনুচ্ছেদে নির্বাচন কমিশন; ৭৭ ন্যায়পাল, ৯৪ বিচার বিভাগ, ১০২ হাইকোর্ট বিভাগের ক্ষমতা।"
+    },
+    {
+      "id": "set012-g04",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংবিধান",
+      "question": "সংবিধান সংশোধনের পদ্ধতি কোন অনুচ্ছেদে বর্ণিত এবং তাতে কত ভোট লাগে?",
+      "options": [
+        "৬৫ অনুচ্ছেদ — সাধারণ সংখ্যাগরিষ্ঠতা",
+        "৭০ অনুচ্ছেদ — দুই-তৃতীয়াংশ",
+        "১৪২ অনুচ্ছেদ — সাধারণ সংখ্যাগরিষ্ঠতা",
+        "১৪২ অনুচ্ছেদ — সংসদ সদস্যদের দুই-তৃতীয়াংশ"
+      ],
+      "answer": 3,
+      "explanation": "১৪২ অনুচ্ছেদ অনুযায়ী সংবিধান সংশোধনে মোট সদস্যের দুই-তৃতীয়াংশ ভোট লাগে।"
+    },
+    {
+      "id": "set012-g05",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ভূগোল",
+      "question": "নিঝুম দ্বীপ কোন জেলায় অবস্থিত?",
+      "options": [
+        "ভোলা",
+        "নোয়াখালী",
+        "চট্টগ্রাম",
+        "কক্সবাজার"
+      ],
+      "answer": 1,
+      "explanation": "নিঝুম দ্বীপ নোয়াখালী জেলার হাতিয়া উপজেলায় অবস্থিত।"
+    },
+    {
+      "id": "set012-g06",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ভূগোল/বিভাগ",
+      "question": "নতুন বিভাগ গঠনের সঠিক ক্রম কোনটি?",
+      "options": [
+        "সিলেট → বরিশাল → ময়মনসিংহ → রংপুর",
+        "বরিশাল (১৯৯৩) → সিলেট (১৯৯৫) → রংপুর (২০১০) → ময়মনসিংহ (২০১৫)",
+        "রংপুর → বরিশাল → সিলেট → ময়মনসিংহ",
+        "বরিশাল → রংপুর → সিলেট → ময়মনসিংহ"
+      ],
+      "answer": 1,
+      "explanation": "বরিশাল ১৯৯৩, সিলেট ১৯৯৫, রংপুর ২০১০, ময়মনসিংহ ২০১৫—এই ক্রমে বিভাগ হয়েছে।"
+    },
+    {
+      "id": "set012-g07",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল/নদী",
+      "question": "কোন জোড়াটি সঠিক?",
+      "options": [
+        "দানিয়ুব — কাস্পিয়ান সাগর",
+        "মেকং — দক্ষিণ চীন সাগর",
+        "ভলগা — কৃষ্ণ সাগর",
+        "নীল — লোহিত সাগর"
+      ],
+      "answer": 1,
+      "explanation": "মেকং দক্ষিণ চীন সাগরে পড়ে; দানিয়ুব কৃষ্ণ সাগরে, ভলগা কাস্পিয়ানে, নীল ভূমধ্যসাগরে।"
+    },
+    {
+      "id": "set012-g08",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল/মরুভূমি",
+      "question": "কোন জোড়াটি সঠিক?",
+      "options": [
+        "থর — ভারত ও পাকিস্তান",
+        "কালাহারি — দক্ষিণ আমেরিকা",
+        "গোবি — আফ্রিকা",
+        "আতাকামা — অস্ট্রেলিয়া"
+      ],
+      "answer": 0,
+      "explanation": "থর মরুভূমি ভারত ও পাকিস্তানে; কালাহারি দক্ষিণ আফ্রিকায়, গোবি মঙ্গোলিয়া-চীনে, আতাকামা চিলিতে।"
+    },
+    {
+      "id": "set012-g09",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল/জলপ্রপাত",
+      "question": "কোন জোড়াটি সঠিক?",
+      "options": [
+        "অ্যাঞ্জেল জলপ্রপাত — ভেনেজুয়েলা, বিশ্বের সর্বোচ্চ",
+        "নায়াগ্রা — শুধু যুক্তরাষ্ট্রে",
+        "ভিক্টোরিয়া জলপ্রপাত — কেনিয়া",
+        "জোগ জলপ্রপাত — নেপাল"
+      ],
+      "answer": 0,
+      "explanation": "অ্যাঞ্জেল ভেনেজুয়েলায় ও বিশ্বের সর্বোচ্চ; নায়াগ্রা যুক্তরাষ্ট্র-কানাডা সীমান্তে, ভিক্টোরিয়া জাম্বিয়া-জিম্বাবুয়ে, জোগ ভারতে।"
+    },
+    {
+      "id": "set012-g10",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "আন্তর্জাতিক সংস্থা",
+      "question": "আন্তর্জাতিক বিচার আদালত (ICJ) ও আন্তর্জাতিক অপরাধ আদালত (ICC)—দুটিরই সদর দপ্তর কোথায়?",
+      "options": [
+        "হেগ, নেদারল্যান্ডস",
+        "জেনেভা",
+        "নিউ ইয়র্ক",
+        "ব্রাসেলস"
+      ],
+      "answer": 0,
+      "explanation": "ICJ ও ICC দুটোই নেদারল্যান্ডসের হেগ শহরে অবস্থিত।"
+    },
+    {
+      "id": "set012-g11",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব মুদ্রা",
+      "question": "কোন জোড়াটি সঠিক?",
+      "options": [
+        "মালদ্বীপ — কিয়াত",
+        "মিয়ানমার — রুফিয়া",
+        "মিয়ানমার — ওন",
+        "মালদ্বীপ — রুফিয়া, মিয়ানমার — কিয়াত"
+      ],
+      "answer": 3,
+      "explanation": "মালদ্বীপের মুদ্রা রুফিয়া, মিয়ানমারের মুদ্রা কিয়াত।"
+    },
+    {
+      "id": "set012-g12",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিজ্ঞান",
+      "question": "বাতাসে শব্দের বেগ প্রতি সেকেন্ডে প্রায় কত?",
+      "options": [
+        "৩৩২ মিটার",
+        "৩,০০০ মিটার",
+        "১,৫০০ মিটার",
+        "৩ লাখ কিলোমিটার"
+      ],
+      "answer": 0,
+      "explanation": "বাতাসে শব্দের বেগ প্রায় ৩৩২ মিটার/সেকেন্ড; ৩ লাখ কিমি/সেকেন্ড হলো আলোর বেগ।"
+    },
+    {
+      "id": "set012-g13",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিজ্ঞান",
+      "question": "পেনিসিলিন আবিষ্কার করেন কে?",
+      "options": [
+        "লুই পাস্তুর",
+        "আলেকজান্ডার ফ্লেমিং",
+        "রবার্ট কখ",
+        "জোনাস সল্ক"
+      ],
+      "answer": 1,
+      "explanation": "১৯২৮ সালে আলেকজান্ডার ফ্লেমিং পেনিসিলিন আবিষ্কার করেন।"
+    },
+    {
+      "id": "set012-g14",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "ICT",
+      "question": "বিশ্বের প্রথম কম্পিউটার প্রোগ্রামার হিসেবে কাকে ধরা হয়?",
+      "options": [
+        "চার্লস ব্যাবেজ",
+        "অ্যালান টুরিং",
+        "অ্যাডা লাভলেস",
+        "বিল গেটস"
+      ],
+      "answer": 2,
+      "explanation": "অ্যাডা লাভলেসকে প্রথম প্রোগ্রামার ধরা হয়; ব্যাবেজ অ্যানালিটিক্যাল ইঞ্জিনের নকশা করেন।"
+    },
+    {
+      "id": "set012-g15",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "প্রাচীন/মধ্যযুগীয় বাংলা",
+      "question": "ইলিয়াস শাহী বংশের প্রতিষ্ঠাতা কে?",
+      "options": [
+        "আলাউদ্দিন হুসেন শাহ",
+        "গিয়াসউদ্দিন আজম শাহ",
+        "রাজা গণেশ",
+        "শামসুদ্দিন ইলিয়াস শাহ"
+      ],
+      "answer": 3,
+      "explanation": "শামসুদ্দিন ইলিয়াস শাহ ইলিয়াস শাহী বংশ প্রতিষ্ঠা করেন; হুসেন শাহী বংশের প্রতিষ্ঠাতা আলাউদ্দিন হুসেন শাহ।"
+    },
+    {
+      "id": "set012-g16",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "খেলাধুলা",
+      "question": "কমনওয়েলথ গেমসে বাংলাদেশের প্রথম স্বর্ণপদক জেতেন কে এবং কোন খেলায়?",
+      "options": [
+        "সাকিব আল হাসান — ক্রিকেট",
+        "আসিফ হোসেন খান — শুটিং",
+        "মাবিয়া আক্তার — ভারোত্তোলন",
+        "আবদুল্লাহ হেল বাকী — শুটিং"
+      ],
+      "answer": 1,
+      "explanation": "২০০২ সালে আসিফ হোসেন খান শুটিংয়ে বাংলাদেশের প্রথম কমনওয়েলথ স্বর্ণ জেতেন।"
+    },
+    {
+      "id": "set012-g17",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "অর্থনীতি",
+      "question": "বাংলাদেশের প্রধান রপ্তানি পণ্য কোনটি?",
+      "options": [
+        "পাট ও পাটজাত পণ্য",
+        "চা",
+        "চামড়া",
+        "তৈরি পোশাক"
+      ],
+      "answer": 3,
+      "explanation": "তৈরি পোশাক বাংলাদেশের প্রধান রপ্তানি পণ্য।"
+    },
+    {
+      "id": "set012-g18",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "শিক্ষা/প্রতিষ্ঠান",
+      "question": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয় প্রতিষ্ঠিত হয় কবে?",
+      "options": [
+        "১৯৬১ সালে",
+        "১৯৭০ সালে",
+        "১৯৫৩ সালে",
+        "১৯৯২ সালে"
+      ],
+      "answer": 1,
+      "explanation": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয় ১৯৭০ সালে; রাজশাহী বিশ্ববিদ্যালয় ১৯৫৩, জাতীয় বিশ্ববিদ্যালয় ১৯৯২।"
+    },
+    {
+      "id": "set012-g19",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ইতিহাস",
+      "question": "দ্বিতীয় বিশ্বযুদ্ধের সময়কাল কোনটি?",
+      "options": [
+        "১৯৩৯–১৯৪৫",
+        "১৯১৪–১৯১৮",
+        "১৯৩৬–১৯৩৯",
+        "১৯৫০–১৯৫৩"
+      ],
+      "answer": 0,
+      "explanation": "দ্বিতীয় বিশ্বযুদ্ধ ১৯৩৯–১৯৪৫; প্রথম বিশ্বযুদ্ধ ১৯১৪–১৯১৮।"
+    },
+    {
+      "id": "set012-g20",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংস্কৃতি/শিল্প",
+      "question": "কাজী নজরুল ইসলামকে বাংলাদেশে আনা হয় কোন সালে?",
+      "options": [
+        "১৯৭১ সালে",
+        "১৯৭৬ সালে",
+        "১৯৭২ সালে",
+        "১৯৬৯ সালে"
+      ],
+      "answer": 2,
+      "explanation": "১৯৭২ সালের ২৪ মে নজরুলকে কলকাতা থেকে ঢাকায় আনা হয়।"
+    },
+    {
+      "id": "set012-g21",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের অবকাঠামো/প্রযুক্তি",
+      "question": "বাংলাদেশের প্রথম স্যাটেলাইট ‘বঙ্গবন্ধু স্যাটেলাইট-১’ উৎক্ষেপণ করা হয় কোন সালে?",
+      "options": [
+        "২০১৮ সালে",
+        "২০১৫ সালে",
+        "২০২০ সালে",
+        "২০২২ সালে"
+      ],
+      "answer": 0,
+      "explanation": "বঙ্গবন্ধু স্যাটেলাইট-১ উৎক্ষেপণ হয় ২০১৮ সালের ১১ মে।"
+    },
+    {
+      "id": "set012-g22",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ভূগোল/বন্দর",
+      "question": "মংলা বন্দর কোন জেলায় এবং কোন নদীর তীরে?",
+      "options": [
+        "খুলনা — রূপসা",
+        "বরিশাল — কীর্তনখোলা",
+        "পটুয়াখালী — পায়রা",
+        "বাগেরহাট — পশুর"
+      ],
+      "answer": 3,
+      "explanation": "মংলা বন্দর বাগেরহাট জেলায় পশুর নদীর তীরে অবস্থিত।"
+    },
+    {
+      "id": "set012-g23",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "আন্তর্জাতিক সংস্থা",
+      "question": "জাতিসংঘ নিরাপত্তা পরিষদের স্থায়ী সদস্য কোনটি নয়?",
+      "options": [
+        "চীন",
+        "ফ্রান্স",
+        "জার্মানি",
+        "রাশিয়া"
+      ],
+      "answer": 2,
+      "explanation": "স্থায়ী সদস্য পাঁচটি: চীন, ফ্রান্স, রাশিয়া, যুক্তরাজ্য, যুক্তরাষ্ট্র; জার্মানি স্থায়ী সদস্য নয়।"
+    },
+    {
+      "id": "set012-g24",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "গণিত/সিরিজ",
+      "question": "২, ৬, ১২, ২০, ৩০, ? — পরের সংখ্যা কোনটি?",
+      "options": [
+        "৩৮",
+        "৪০",
+        "৪২",
+        "৪৪"
+      ],
+      "answer": 2,
+      "explanation": "পার্থক্য ৪, ৬, ৮, ১০, তারপর ১২; ৩০ + ১২ = ৪২।"
+    }
+  ]
+}
