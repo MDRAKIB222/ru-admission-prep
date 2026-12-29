@@ -1,0 +1,1209 @@
+{
+  "id": "set-013",
+  "number": 13,
+  "title": "Set 013",
+  "dateAdded": "2026-12-29",
+  "secondsPerQuestion": 45,
+  "questions": [
+    {
+      "id": "set013-b01",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘অনল’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "আগুন",
+        "বাতাস",
+        "পানি",
+        "মাটি"
+      ],
+      "answer": 0,
+      "explanation": "অনল মানে আগুন; বাতাস হলো অনিল — এক অক্ষরের ফাঁদ।"
+    },
+    {
+      "id": "set013-b02",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘শীকর’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "শিশিরের ফুল",
+        "জলকণা বা বৃষ্টির ফোঁটা",
+        "নদীর ঢেউ",
+        "কুয়াশা"
+      ],
+      "answer": 1,
+      "explanation": "শীকর মানে ছিটে আসা জলকণা বা বৃষ্টির ফোঁটা।"
+    },
+    {
+      "id": "set013-b03",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমার্থক শব্দ",
+      "question": "‘বাতাস’-এর সমার্থক শব্দ কোনটি?",
+      "options": [
+        "অনল",
+        "অর্ণব",
+        "অনিল",
+        "অম্বর"
+      ],
+      "answer": 2,
+      "explanation": "সমার্থক মানে একই অর্থ: বাতাস = অনিল; অনল মানে আগুন।"
+    },
+    {
+      "id": "set013-b04",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিপরীত শব্দ",
+      "question": "‘সংক্ষিপ্ত’ শব্দের বিপরীত শব্দ কোনটি?",
+      "options": [
+        "সংকীর্ণ",
+        "ক্ষুদ্র",
+        "সীমিত",
+        "বিস্তৃত"
+      ],
+      "answer": 3,
+      "explanation": "বিপরীত মানে উল্টো অর্থ: সংক্ষিপ্ত (ছোট করে বলা) ↔ বিস্তৃত।"
+    },
+    {
+      "id": "set013-b05",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘মহাত্মা’ কোন সমাসের উদাহরণ?",
+      "options": [
+        "বহুব্রীহি",
+        "কর্মধারয়",
+        "দ্বন্দ্ব",
+        "তৎপুরুষ"
+      ],
+      "answer": 0,
+      "explanation": "মহান আত্মা যাঁর তিনি মহাত্মা — অন্য পদকে বোঝায় বলে বহুব্রীহি।"
+    },
+    {
+      "id": "set013-b06",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘সপ্তর্ষি’ কোন সমাসের উদাহরণ?",
+      "options": [
+        "দ্বন্দ্ব",
+        "দ্বিগু",
+        "অব্যয়ীভাব",
+        "বহুব্রীহি"
+      ],
+      "answer": 1,
+      "explanation": "সাত ঋষির সমাহার — সংখ্যাবাচক পূর্বপদ ও সমাহার বোঝালে দ্বিগু।"
+    },
+    {
+      "id": "set013-b07",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘মনস্তাপ’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+      "options": [
+        "মনস্ + তাপ",
+        "মন + স্তাপ",
+        "মনঃ + তাপ",
+        "মনঃ + স্তাপ"
+      ],
+      "answer": 2,
+      "explanation": "মনঃ + তাপ = মনস্তাপ (বিসর্গ সন্ধি)।"
+    },
+    {
+      "id": "set013-b08",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘দিগন্ত’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+      "options": [
+        "দিগ + অন্ত",
+        "দিক + অন্ত",
+        "দিঃ + অন্ত",
+        "দিক্ + অন্ত"
+      ],
+      "answer": 3,
+      "explanation": "দিক্ + অন্ত = দিগন্ত; ক্ ঘোষ ধ্বনির আগে গ্ হয়।"
+    },
+    {
+      "id": "set013-b09",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘হরিষে বিষাদ’ বাগধারাটির অর্থ কী?",
+      "options": [
+        "আনন্দের মধ্যে দুঃখ",
+        "অতিরিক্ত আনন্দ",
+        "দুঃখের পর সুখ",
+        "কারণ ছাড়া ভয়"
+      ],
+      "answer": 0,
+      "explanation": "হরিষে বিষাদ মানে আনন্দের মুহূর্তে দুঃখ এসে পড়া।"
+    },
+    {
+      "id": "set013-b10",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘ব্যাঙের সর্দি’ বাগধারাটির অর্থ কী?",
+      "options": [
+        "সামান্য অসুখ",
+        "অসম্ভব বা অলীক ঘটনা",
+        "অকারণ ভয়",
+        "ছোট বিপদ"
+      ],
+      "answer": 1,
+      "explanation": "ব্যাঙের সর্দি মানে যা ঘটতেই পারে না, অসম্ভব ব্যাপার।"
+    },
+    {
+      "id": "set013-b11",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "শুদ্ধ বানান কোনটি?",
+      "options": [
+        "মুহুর্ত",
+        "মূহুর্ত",
+        "মুহূর্ত",
+        "মুহূর্ত্ত"
+      ],
+      "answer": 2,
+      "explanation": "শুদ্ধ বানান মুহূর্ত (হূ দীর্ঘ ঊ-কার, একটিমাত্র ত)।"
+    },
+    {
+      "id": "set013-b12",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "শুদ্ধ বানান কোনটি?",
+      "options": [
+        "স্বায়ত্বশাসন",
+        "সায়ত্তশাসন",
+        "স্বায়ত্তসাশন",
+        "স্বায়ত্তশাসন"
+      ],
+      "answer": 3,
+      "explanation": "শুদ্ধ বানান স্বায়ত্তশাসন (স্ব + আয়ত্ত + শাসন)।"
+    },
+    {
+      "id": "set013-b13",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "প্রকৃতি-প্রত্যয়",
+      "question": "‘কর্তব্য’ শব্দের প্রকৃতি-প্রত্যয় কোনটি?",
+      "options": [
+        "কৃ + তব্য",
+        "কর্ + তব্য",
+        "কর্তা + ব্য",
+        "কৃ + অব্য"
+      ],
+      "answer": 0,
+      "explanation": "কৃ ধাতুর সঙ্গে তব্য প্রত্যয় যোগে কর্তব্য।"
+    },
+    {
+      "id": "set013-b14",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "কারক",
+      "question": "‘সে কলমে লেখে।’ — এখানে ‘কলমে’ কোন কারক?",
+      "options": [
+        "কর্তৃকারক",
+        "করণ কারক",
+        "অধিকরণ কারক",
+        "কর্মকারক"
+      ],
+      "answer": 1,
+      "explanation": "যে উপকরণ দিয়ে কাজ হয় তা করণ কারক; কলম লেখার উপকরণ।"
+    },
+    {
+      "id": "set013-b15",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "এক কথায় প্রকাশ",
+      "question": "‘যা পূর্বে শোনা যায়নি’ — এক কথায় কী?",
+      "options": [
+        "অদৃষ্টপূর্ব",
+        "অভূতপূর্ব",
+        "অশ্রুতপূর্ব",
+        "অচিন্ত্যপূর্ব"
+      ],
+      "answer": 2,
+      "explanation": "শোনা যায়নি = অশ্রুতপূর্ব; দেখা যায়নি = অদৃষ্টপূর্ব।"
+    },
+    {
+      "id": "set013-b16",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "উপসর্গ",
+      "question": "কোন শব্দে ‘সম্’ উপসর্গ ‘সম্যক’ অর্থে ব্যবহৃত হয়েছে?",
+      "options": [
+        "সম্মান",
+        "সংবাদ",
+        "সমবায়",
+        "সম্পূর্ণ"
+      ],
+      "answer": 3,
+      "explanation": "সম্পূর্ণ = সম্ + পূর্ণ, এখানে সম্ মানে সম্যক বা পুরোপুরি।"
+    },
+    {
+      "id": "set013-b17",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "পারিভাষিক শব্দ",
+      "question": "‘Agenda’ শব্দের পারিভাষিক রূপ কোনটি?",
+      "options": [
+        "আলোচ্যসূচি",
+        "কার্যবিবরণী",
+        "প্রস্তাবনা",
+        "সিদ্ধান্তপত্র"
+      ],
+      "answer": 0,
+      "explanation": "Agenda মানে সভার আলোচ্যসূচি; কার্যবিবরণী হলো minutes।"
+    },
+    {
+      "id": "set013-b18",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "ধ্বনি ও বর্ণ",
+      "question": "নিচের কোনটি অঘোষ ধ্বনি?",
+      "options": [
+        "গ",
+        "ক",
+        "জ",
+        "দ"
+      ],
+      "answer": 1,
+      "explanation": "ক, খ, চ, ছ ইত্যাদি অঘোষ; গ, জ, দ ঘোষ ধ্বনি।"
+    },
+    {
+      "id": "set013-b19",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "অপরিচিতা",
+      "question": "‘অপরিচিতা’ গল্পে কল্যাণীর মামার নাম কী?",
+      "options": [
+        "হরিশ",
+        "বিনুদা",
+        "শম্ভুনাথ সেন",
+        "মামাবাবু (নামহীন)"
+      ],
+      "answer": 2,
+      "explanation": "কল্যাণীর মামা শম্ভুনাথ সেন; যৌতুকের গহনা ওজন নিয়ে তাঁর সঙ্গেই বিরোধ।"
+    },
+    {
+      "id": "set013-b20",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিলাসী",
+      "question": "শরৎচন্দ্রের ‘বিলাসী’ গল্পের কথকের নাম কী?",
+      "options": [
+        "মৃত্যুঞ্জয়",
+        "খুড়া",
+        "গোবিন্দ",
+        "ন্যাড়া"
+      ],
+      "answer": 3,
+      "explanation": "‘বিলাসী’ গল্পের কথক ন্যাড়া; মৃত্যুঞ্জয় ও বিলাসী কেন্দ্রীয় চরিত্র।"
+    },
+    {
+      "id": "set013-b21",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সিরাজউদ্দৌলা",
+      "question": "‘সিরাজউদ্দৌলা’ নাটকে ঘসেটি বেগম সিরাজের কে হন?",
+      "options": [
+        "খালা",
+        "মা",
+        "বোন",
+        "দাদি"
+      ],
+      "answer": 0,
+      "explanation": "ঘসেটি বেগম সিরাজউদ্দৌলার খালা (নবাব আলীবর্দী খাঁর কন্যা)।"
+    },
+    {
+      "id": "set013-b22",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "লালসালু",
+      "question": "‘লালসালু’ উপন্যাসে মজিদের ধর্মব্যবসার ভিত্তি কী ছিল?",
+      "options": [
+        "মসজিদ নির্মাণ",
+        "অজ্ঞাত এক কবরকে মাজার বলে প্রচার",
+        "মাদ্রাসা প্রতিষ্ঠা",
+        "ওয়াজ মাহফিল"
+      ],
+      "answer": 1,
+      "explanation": "মজিদ অজ্ঞাত কবরকে ‘মোদাচ্ছের পীরের মাজার’ বলে গ্রামে প্রভাব বিস্তার করে।"
+    },
+    {
+      "id": "set013-b23",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "রেইনকোট",
+      "question": "‘রেইনকোট’ গল্পে মিন্টু নুরুল হুদার কে হন?",
+      "options": [
+        "ছাত্র",
+        "ভাই",
+        "শ্যালক",
+        "প্রতিবেশী"
+      ],
+      "answer": 2,
+      "explanation": "মিন্টু নুরুল হুদার শ্যালক ও মুক্তিযোদ্ধা; রেইনকোটটি তারই।"
+    },
+    {
+      "id": "set013-b24",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "নেকলেস",
+      "question": "‘নেকলেস’ গল্পে মাতিলদার স্বামী পেশায় কী ছিলেন?",
+      "options": [
+        "শিক্ষক",
+        "ব্যবসায়ী",
+        "সৈনিক",
+        "কেরানি"
+      ],
+      "answer": 3,
+      "explanation": "মাতিলদার স্বামী লোইসেল ছিলেন শিক্ষা মন্ত্রণালয়ের কেরানি।"
+    },
+    {
+      "id": "set013-b25",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিদ্রোহী",
+      "question": "নজরুলের ‘বিদ্রোহী’ কবিতা কোন কাব্যগ্রন্থে সংকলিত?",
+      "options": [
+        "অগ্নিবীণা",
+        "বিষের বাঁশি",
+        "সাম্যবাদী",
+        "দোলনচাঁপা"
+      ],
+      "answer": 0,
+      "explanation": "‘বিদ্রোহী’ নজরুলের প্রথম কাব্যগ্রন্থ ‘অগ্নিবীণা’ (১৯২২)-তে সংকলিত।"
+    },
+    {
+      "id": "set013-b26",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সোনার তরী",
+      "question": "‘ঠাঁই নাই, ঠাঁই নাই — ছোট সে তরী’ চরণে মূল ভাব কোনটি?",
+      "options": [
+        "নৌকাটি সত্যিই ছোট",
+        "মহাকাল সৃষ্টিকর্ম নেয়, স্রষ্টাকে নেয় না",
+        "কবি নদী পার হতে ভয় পান",
+        "ফসল নষ্ট হয়ে গেছে"
+      ],
+      "answer": 1,
+      "explanation": "সোনার তরী (মহাকাল) সোনার ধান (সৃষ্টি) নেয়, কিন্তু কবির নিজের ঠাঁই হয় না।"
+    },
+    {
+      "id": "set013-b27",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "আঠারো বছর বয়স",
+      "question": "সুকান্তের ‘আঠারো বছর বয়স’ কবিতা কোন কাব্যগ্রন্থে সংকলিত?",
+      "options": [
+        "ঘুম নেই",
+        "পূর্বাভাস",
+        "ছাড়পত্র",
+        "মিঠেকড়া"
+      ],
+      "answer": 2,
+      "explanation": "‘আঠারো বছর বয়স’ সুকান্তের মরণোত্তর কাব্যগ্রন্থ ‘ছাড়পত্র’-এ সংকলিত।"
+    },
+    {
+      "id": "set013-b28",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "ঋতু বর্ণন",
+      "question": "‘ঋতু বর্ণন’ কোন কাব্যের অংশ?",
+      "options": [
+        "ইউসুফ-জুলেখা",
+        "লায়লী-মজনু",
+        "সয়ফুলমুলক",
+        "পদ্মাবতী"
+      ],
+      "answer": 3,
+      "explanation": "আলাওলের ‘পদ্মাবতী’ কাব্যের অংশ ‘ঋতু বর্ণন’।"
+    },
+    {
+      "id": "set013-e01",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: When the old public pond in a small town was filled with rubbish, summer heat grew worse and children had nowhere to learn swimming. Last year, residents cleaned the pond, planted trees around it and banned dumping waste. Within months, birds returned, the water stayed cooler, and elderly people began walking there in the evening. Yet the pond committee warns that the recovery is fragile: one season of neglect could bring back the stench. They now collect a small monthly fee from nearby shops to pay a caretaker. Question: What can be inferred about the pond's recovery?",
+      "options": [
+        "It is real but depends on continued care",
+        "It is complete and permanent",
+        "It happened without residents' help",
+        "It made the town hotter"
+      ],
+      "answer": 0,
+      "explanation": "Birds returned and water cooled, but one season of neglect could reverse it — recovery is fragile."
+    },
+    {
+      "id": "set013-e02",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: When the old public pond in a small town was filled with rubbish, summer heat grew worse and children had nowhere to learn swimming. Last year, residents cleaned the pond, planted trees around it and banned dumping waste. Within months, birds returned, the water stayed cooler, and elderly people began walking there in the evening. Yet the pond committee warns that the recovery is fragile: one season of neglect could bring back the stench. They now collect a small monthly fee from nearby shops to pay a caretaker. Question: The word ‘fragile’ in the passage means—",
+      "options": [
+        "very expensive",
+        "easily damaged",
+        "fully protected",
+        "quickly forgotten"
+      ],
+      "answer": 1,
+      "explanation": "Fragile = easily broken or damaged; here the recovery can easily be undone."
+    },
+    {
+      "id": "set013-e03",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: When the old public pond in a small town was filled with rubbish, summer heat grew worse and children had nowhere to learn swimming. Last year, residents cleaned the pond, planted trees around it and banned dumping waste. Within months, birds returned, the water stayed cooler, and elderly people began walking there in the evening. Yet the pond committee warns that the recovery is fragile: one season of neglect could bring back the stench. They now collect a small monthly fee from nearby shops to pay a caretaker. Question: Which of the following is NOT mentioned in the passage?",
+      "options": [
+        "Trees were planted around the pond",
+        "Shops pay a small monthly fee",
+        "A new school was built beside the pond",
+        "Elderly people walk there in the evening"
+      ],
+      "answer": 2,
+      "explanation": "No school is mentioned; trees, shop fees and evening walks all appear."
+    },
+    {
+      "id": "set013-e04",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: When the old public pond in a small town was filled with rubbish, summer heat grew worse and children had nowhere to learn swimming. Last year, residents cleaned the pond, planted trees around it and banned dumping waste. Within months, birds returned, the water stayed cooler, and elderly people began walking there in the evening. Yet the pond committee warns that the recovery is fragile: one season of neglect could bring back the stench. They now collect a small monthly fee from nearby shops to pay a caretaker. Question: The author's attitude towards the committee's plan is—",
+      "options": [
+        "wholly dismissive",
+        "angry",
+        "indifferent",
+        "cautiously approving"
+      ],
+      "answer": 3,
+      "explanation": "The recovery is praised but its fragility is noted — cautiously approving."
+    },
+    {
+      "id": "set013-e05",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "He said to me, \"Why did you not come yesterday?\" — indirect form:",
+      "options": [
+        "He asked me why I had not come the day before.",
+        "He asked me why I did not come yesterday.",
+        "He said me why had I not come the day before.",
+        "He asked me why you had not come yesterday."
+      ],
+      "answer": 0,
+      "explanation": "Wh-question: asked + why + subject + past perfect; yesterday → the day before."
+    },
+    {
+      "id": "set013-e06",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "\"Let me finish the work,\" she said. — indirect form:",
+      "options": [
+        "She said that let her finish the work.",
+        "She asked to be allowed to finish the work.",
+        "She told to finish the work herself.",
+        "She requested me finish the work."
+      ],
+      "answer": 1,
+      "explanation": "‘Let me…’ is a request for permission: asked to be allowed to finish."
+    },
+    {
+      "id": "set013-e07",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "Neither the teacher nor the students ___ present in the hall.",
+      "options": [
+        "was",
+        "is",
+        "were",
+        "has been"
+      ],
+      "answer": 2,
+      "explanation": "With neither…nor, the verb agrees with the nearer subject: students → were."
+    },
+    {
+      "id": "set013-e08",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "A pair of shoes ___ lying under the bed.",
+      "options": [
+        "are",
+        "were",
+        "have",
+        "is"
+      ],
+      "answer": 3,
+      "explanation": "‘A pair of’ is singular, so the verb is ‘is’."
+    },
+    {
+      "id": "set013-e09",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "If he had studied regularly, he ___ the exam.",
+      "options": [
+        "would have passed",
+        "will pass",
+        "would pass",
+        "had passed"
+      ],
+      "answer": 0,
+      "explanation": "Third conditional: If + past perfect, would have + past participle."
+    },
+    {
+      "id": "set013-e10",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "It is time we ___ home.",
+      "options": [
+        "go",
+        "went",
+        "will go",
+        "have gone"
+      ],
+      "answer": 1,
+      "explanation": "‘It is time + subject’ takes a past-tense verb: went."
+    },
+    {
+      "id": "set013-e11",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "By next June, I ___ in this school for ten years.",
+      "options": [
+        "teach",
+        "am teaching",
+        "will have been teaching",
+        "taught"
+      ],
+      "answer": 2,
+      "explanation": "‘By + future time + for ten years’ needs future perfect continuous."
+    },
+    {
+      "id": "set013-e12",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Preposition",
+      "question": "He has been suffering ___ fever for three days.",
+      "options": [
+        "of",
+        "with",
+        "by",
+        "from"
+      ],
+      "answer": 3,
+      "explanation": "Suffer from a disease; suffer with is not standard here."
+    },
+    {
+      "id": "set013-e13",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Preposition",
+      "question": "She is capable ___ solving the problem alone.",
+      "options": [
+        "of",
+        "to",
+        "for",
+        "in"
+      ],
+      "answer": 0,
+      "explanation": "Capable of + verb-ing; ‘able to’ but ‘capable of’."
+    },
+    {
+      "id": "set013-e14",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idiom in context",
+      "question": "Before the admission test, Rakib had to burn the midnight oil. Here ‘burn the midnight oil’ means—",
+      "options": [
+        "waste money",
+        "study late at night",
+        "sleep early",
+        "light a lamp"
+      ],
+      "answer": 1,
+      "explanation": "Burn the midnight oil = work or study late into the night."
+    },
+    {
+      "id": "set013-e15",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idiom in context",
+      "question": "Losing that job was a blessing in disguise, because it pushed him to start his own business. ‘A blessing in disguise’ means—",
+      "options": [
+        "a clear punishment",
+        "a religious gift",
+        "a hidden benefit",
+        "a sudden loss"
+      ],
+      "answer": 2,
+      "explanation": "A blessing in disguise = something that seems bad but turns out beneficial."
+    },
+    {
+      "id": "set013-e16",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Synonym",
+      "question": "The word ‘vivid’ is closest in meaning to—",
+      "options": [
+        "dull",
+        "hidden",
+        "weak",
+        "clear and bright"
+      ],
+      "answer": 3,
+      "explanation": "Vivid = clear, bright, producing strong images."
+    },
+    {
+      "id": "set013-e17",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Antonym",
+      "question": "The antonym of ‘generous’ is—",
+      "options": [
+        "stingy",
+        "kind",
+        "wealthy",
+        "honest"
+      ],
+      "answer": 0,
+      "explanation": "Generous (giving freely) ↔ stingy (unwilling to give)."
+    },
+    {
+      "id": "set013-e18",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Voice",
+      "question": "‘He is known to me.’ — active form:",
+      "options": [
+        "I am known by him.",
+        "I know him.",
+        "He knows me.",
+        "I have known to him."
+      ],
+      "answer": 1,
+      "explanation": "‘Known to’ in passive becomes ‘know’ in active: I know him."
+    },
+    {
+      "id": "set013-e19",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Spelling",
+      "question": "Which spelling is correct?",
+      "options": [
+        "seperate",
+        "separete",
+        "separate",
+        "seperete"
+      ],
+      "answer": 2,
+      "explanation": "Correct spelling: separate (there is ‘a rat’ in separate)."
+    },
+    {
+      "id": "set013-e20",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structure",
+      "question": "‘He is too weak to walk.’ — correct transformation:",
+      "options": [
+        "He is very weak to walk.",
+        "He is weak enough to walk.",
+        "He is too weak that he walks.",
+        "He is so weak that he cannot walk."
+      ],
+      "answer": 3,
+      "explanation": "Too…to = so…that + cannot: so weak that he cannot walk."
+    },
+    {
+      "id": "set013-e21",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structure",
+      "question": "‘Had I known the truth, I would have helped you.’ This means—",
+      "options": [
+        "I did not know, so I did not help",
+        "I knew and helped",
+        "I know now and will help",
+        "I had known before helping"
+      ],
+      "answer": 0,
+      "explanation": "‘Had I known’ = If I had known; in reality I did not know."
+    },
+    {
+      "id": "set013-e22",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct sentence",
+      "question": "Which sentence is correct?",
+      "options": [
+        "I, you and he are good friends.",
+        "You, he and I are good friends.",
+        "He, I and you are good friends.",
+        "You, I and he is good friends."
+      ],
+      "answer": 1,
+      "explanation": "Pronoun order in a positive sentence: second person, third person, first person — You, he and I."
+    },
+    {
+      "id": "set013-e23",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "One-word substitution",
+      "question": "One who collects stamps is called a—",
+      "options": [
+        "numismatist",
+        "bibliophile",
+        "philatelist",
+        "cartographer"
+      ],
+      "answer": 2,
+      "explanation": "Philatelist collects stamps; numismatist collects coins."
+    },
+    {
+      "id": "set013-e24",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Tag question",
+      "question": "He hardly speaks in class, ___?",
+      "options": [
+        "doesn't he",
+        "is he",
+        "did he",
+        "does he"
+      ],
+      "answer": 3,
+      "explanation": "‘Hardly’ is negative in sense, so the tag is positive: does he?"
+    },
+    {
+      "id": "set013-e25",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Phrasal verb",
+      "question": "‘Bring up’ in ‘She brought up three children alone’ means—",
+      "options": [
+        "rear",
+        "mention",
+        "vomit",
+        "raise the price"
+      ],
+      "answer": 0,
+      "explanation": "Bring up children = rear or raise them."
+    },
+    {
+      "id": "set013-e26",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Article",
+      "question": "He is ___ heir to his father's property.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "answer": 1,
+      "explanation": "‘Heir’ begins with a silent h, so it takes ‘an’."
+    },
+    {
+      "id": "set013-e27",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Degree",
+      "question": "This is the ___ of the two books.",
+      "options": [
+        "best",
+        "good",
+        "better",
+        "more better"
+      ],
+      "answer": 2,
+      "explanation": "With ‘of the two’, use the comparative with ‘the’: the better."
+    },
+    {
+      "id": "set013-e28",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Dictionary order",
+      "question": "Dictionary order: which sequence is correct?",
+      "options": [
+        "bridge, brick, bring, bright",
+        "bright, brick, bridge, bring",
+        "bring, bright, bridge, brick",
+        "brick, bridge, bright, bring"
+      ],
+      "answer": 3,
+      "explanation": "Compare letter by letter: bri-c (brick) < bri-d (bridge) < bri-g (bright) < bri-n (bring)."
+    },
+    {
+      "id": "set013-g01",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "মুক্তিযুদ্ধে ঢাকায় গেরিলা হামলা চালানো ‘ক্র্যাক প্লাটুন’ কোন সেক্টরের অধীনে ছিল?",
+      "options": [
+        "২ নম্বর সেক্টর",
+        "১ নম্বর সেক্টর",
+        "৯ নম্বর সেক্টর",
+        "১০ নম্বর সেক্টর"
+      ],
+      "answer": 0,
+      "explanation": "ক্র্যাক প্লাটুন ২ নম্বর সেক্টরের অধীনে ঢাকায় গেরিলা অভিযান চালায়।"
+    },
+    {
+      "id": "set013-g02",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "জিয়াউর রহমান/রাজনৈতিক ইতিহাস",
+      "question": "১৯৭৬ সালে জিয়াউর রহমানের শাসনামলে কোনটি চালু হয়?",
+      "options": [
+        "একদলীয় বাকশাল",
+        "রাজনৈতিক দল বিধিমালার মাধ্যমে বহুদলীয় রাজনীতি",
+        "জরুরি অবস্থা",
+        "সামরিক আইন প্রত্যাহার করে সংসদ নির্বাচন"
+      ],
+      "answer": 1,
+      "explanation": "১৯৭৬ সালের রাজনৈতিক দল বিধিমালায় বহুদলীয় রাজনীতি আবার চালু হয়।"
+    },
+    {
+      "id": "set013-g03",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "ভাষা আন্দোলন",
+      "question": "১৯৫২ সালের ভাষা আন্দোলনের সময় পূর্ব বাংলার মুখ্যমন্ত্রী কে ছিলেন?",
+      "options": [
+        "খাজা নাজিমুদ্দিন",
+        "শেরে বাংলা এ কে ফজলুল হক",
+        "নুরুল আমিন",
+        "আতাউর রহমান খান"
+      ],
+      "answer": 2,
+      "explanation": "১৯৫২ সালে পূর্ব বাংলার মুখ্যমন্ত্রী ছিলেন নুরুল আমিন; নাজিমুদ্দিন তখন পাকিস্তানের প্রধানমন্ত্রী।"
+    },
+    {
+      "id": "set013-g04",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংবিধান",
+      "question": "রাষ্ট্র ও গণজীবনে নারী-পুরুষের সমান অধিকারের কথা সংবিধানের কোন অনুচ্ছেদে আছে?",
+      "options": [
+        "২৭ নম্বর অনুচ্ছেদ",
+        "২৯ নম্বর অনুচ্ছেদ",
+        "৩০ নম্বর অনুচ্ছেদ",
+        "২৮ নম্বর অনুচ্ছেদ"
+      ],
+      "answer": 3,
+      "explanation": "অনুচ্ছেদ ২৮(২): রাষ্ট্র ও গণজীবনের সর্বস্তরে নারী-পুরুষের সমান অধিকার।"
+    },
+    {
+      "id": "set013-g05",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংবিধান",
+      "question": "জাতীয় সংসদের মেয়াদ (প্রথম বৈঠক থেকে ৫ বছর) সংবিধানের কোন অনুচ্ছেদে বলা হয়েছে?",
+      "options": [
+        "৭২ নম্বর অনুচ্ছেদ",
+        "৬৫ নম্বর অনুচ্ছেদ",
+        "৭০ নম্বর অনুচ্ছেদ",
+        "৭৩ নম্বর অনুচ্ছেদ"
+      ],
+      "answer": 0,
+      "explanation": "অনুচ্ছেদ ৭২ অনুযায়ী সংসদের মেয়াদ প্রথম বৈঠকের তারিখ থেকে ৫ বছর।"
+    },
+    {
+      "id": "set013-g06",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ভূগোল",
+      "question": "বাংলাদেশের সবচেয়ে উত্তরের জেলা কোনটি?",
+      "options": [
+        "কুড়িগ্রাম",
+        "পঞ্চগড়",
+        "লালমনিরহাট",
+        "দিনাজপুর"
+      ],
+      "answer": 1,
+      "explanation": "সবচেয়ে উত্তরের জেলা পঞ্চগড় (তেঁতুলিয়া সবচেয়ে উত্তরের উপজেলা)।"
+    },
+    {
+      "id": "set013-g07",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ভূগোল/নদী",
+      "question": "ব্রহ্মপুত্র নদ বাংলাদেশে কোন জেলা দিয়ে প্রবেশ করেছে?",
+      "options": [
+        "জামালপুর",
+        "গাইবান্ধা",
+        "কুড়িগ্রাম",
+        "শেরপুর"
+      ],
+      "answer": 2,
+      "explanation": "ব্রহ্মপুত্র কুড়িগ্রাম জেলা দিয়ে বাংলাদেশে প্রবেশ করে।"
+    },
+    {
+      "id": "set013-g08",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল/মহাসাগর",
+      "question": "কোন জোড়াটি সঠিক?",
+      "options": [
+        "বৃহত্তম মহাসাগর আটলান্টিক; বৃহত্তম উপসাগর মেক্সিকো উপসাগর",
+        "বৃহত্তম মহাসাগর ভারত; বৃহত্তম উপসাগর পারস্য উপসাগর",
+        "বৃহত্তম মহাসাগর প্রশান্ত; বৃহত্তম উপসাগর মেক্সিকো উপসাগর",
+        "বৃহত্তম মহাসাগর প্রশান্ত; বৃহত্তম উপসাগর বঙ্গোপসাগর"
+      ],
+      "answer": 3,
+      "explanation": "প্রশান্ত মহাসাগর বৃহত্তম মহাসাগর; বঙ্গোপসাগর বিশ্বের বৃহত্তম উপসাগর।"
+    },
+    {
+      "id": "set013-g09",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল/প্রণালী",
+      "question": "বসফরাস প্রণালী কোন দুই সাগরকে যুক্ত করেছে?",
+      "options": [
+        "কৃষ্ণ সাগর ও মর্মর সাগর",
+        "মর্মর সাগর ও এজিয়ান সাগর",
+        "কৃষ্ণ সাগর ও কাস্পিয়ান সাগর",
+        "ভূমধ্যসাগর ও লোহিত সাগর"
+      ],
+      "answer": 0,
+      "explanation": "বসফরাস কৃষ্ণ সাগর–মর্মর সাগর; দার্দানেলিস মর্মর–এজিয়ান যুক্ত করে।"
+    },
+    {
+      "id": "set013-g10",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল/পর্বত",
+      "question": "কোন জোড়াটি সঠিক?",
+      "options": [
+        "কাঞ্চনজঙ্ঘা পাকিস্তানে; ফুজি কোরিয়ায়",
+        "কাঞ্চনজঙ্ঘা ভারত-নেপাল সীমান্তে; ফুজি জাপানে",
+        "কাঞ্চনজঙ্ঘা ভুটানে; ফুজি চীনে",
+        "কাঞ্চনজঙ্ঘা নেপাল-চীন সীমান্তে; ফুজি জাপানে"
+      ],
+      "answer": 1,
+      "explanation": "কাঞ্চনজঙ্ঘা ভারত (সিকিম)-নেপাল সীমান্তে; মাউন্ট ফুজি জাপানের সর্বোচ্চ শৃঙ্গ।"
+    },
+    {
+      "id": "set013-g11",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "আন্তর্জাতিক সংস্থা",
+      "question": "কোন জোড়াটি সঠিক?",
+      "options": [
+        "UNICEF-এর সদর দপ্তর প্যারিস; UNESCO-এর নিউইয়র্ক",
+        "দুটিরই সদর দপ্তর জেনেভা",
+        "UNICEF-এর সদর দপ্তর নিউইয়র্ক; UNESCO-এর প্যারিস",
+        "দুটিরই সদর দপ্তর নিউইয়র্ক"
+      ],
+      "answer": 2,
+      "explanation": "UNICEF নিউইয়র্কে (জাতিসংঘের শহর), UNESCO প্যারিসে।"
+    },
+    {
+      "id": "set013-g12",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল/প্রণালী",
+      "question": "সুন্দা প্রণালী ইন্দোনেশিয়ার কোন দুই দ্বীপের মাঝখানে?",
+      "options": [
+        "জাভা ও বালি",
+        "সুমাত্রা ও বোর্নিও",
+        "সুলাওয়েসি ও পাপুয়া",
+        "জাভা ও সুমাত্রা"
+      ],
+      "answer": 3,
+      "explanation": "সুন্দা প্রণালী জাভা ও সুমাত্রা দ্বীপের মাঝখানে, ভারত মহাসাগর–জাভা সাগর যুক্ত করে।"
+    },
+    {
+      "id": "set013-g13",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিজ্ঞান",
+      "question": "প্রাপ্তবয়স্ক মানুষের শরীরে হাড়ের সংখ্যা কত?",
+      "options": [
+        "২০৬টি",
+        "২০৮টি",
+        "২১২টি",
+        "১৯৬টি"
+      ],
+      "answer": 0,
+      "explanation": "প্রাপ্তবয়স্ক মানুষের হাড় ২০৬টি; শিশুর জন্মের সময় প্রায় ৩০০টি থাকে।"
+    },
+    {
+      "id": "set013-g14",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "ICT",
+      "question": "1 টেরাবাইট (TB) সমান কত গিগাবাইট (GB)?",
+      "options": [
+        "1000 GB",
+        "1024 GB",
+        "512 GB",
+        "2048 GB"
+      ],
+      "answer": 1,
+      "explanation": "1 TB = 1024 GB (1 KB = 1024 বাইটের মতোই 1024-এর ধাপ)।"
+    },
+    {
+      "id": "set013-g15",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "প্রাচীন বাংলা",
+      "question": "বাংলার প্রথম স্বাধীন সুলতান কে ছিলেন?",
+      "options": [
+        "ইলিয়াস শাহ",
+        "বখতিয়ার খলজি",
+        "ফখরুদ্দিন মুবারক শাহ",
+        "আলাউদ্দিন হুসেন শাহ"
+      ],
+      "answer": 2,
+      "explanation": "১৩৩৮ সালে সোনারগাঁও থেকে ফখরুদ্দিন মুবারক শাহ বাংলার প্রথম স্বাধীন সুলতান হন।"
+    },
+    {
+      "id": "set013-g16",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "খেলাধুলা",
+      "question": "বাংলাদেশ নারী ক্রিকেট দল কোন সালে নারী এশিয়া কাপ জয় করে?",
+      "options": [
+        "২০১৬ সালে",
+        "২০২০ সালে",
+        "২০২২ সালে",
+        "২০১৮ সালে"
+      ],
+      "answer": 3,
+      "explanation": "২০১৮ সালে ফাইনালে ভারতকে হারিয়ে বাংলাদেশ নারী দল এশিয়া কাপ জেতে।"
+    },
+    {
+      "id": "set013-g17",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "অর্থনীতি",
+      "question": "‘বাজেট ঘাটতি’ বলতে কী বোঝায়?",
+      "options": [
+        "সরকারি ব্যয় আয়ের চেয়ে বেশি হওয়া",
+        "সরকারি আয় ব্যয়ের চেয়ে বেশি হওয়া",
+        "রপ্তানি আমদানির চেয়ে কম হওয়া",
+        "মুদ্রার মান কমে যাওয়া"
+      ],
+      "answer": 0,
+      "explanation": "বাজেট ঘাটতি = সরকারের মোট ব্যয় মোট আয়ের চেয়ে বেশি।"
+    },
+    {
+      "id": "set013-g18",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "শিক্ষা",
+      "question": "ইসলামী বিশ্ববিদ্যালয় বাংলাদেশের কোন জেলায় অবস্থিত?",
+      "options": [
+        "খুলনা",
+        "কুষ্টিয়া",
+        "রাজশাহী",
+        "ঢাকা"
+      ],
+      "answer": 1,
+      "explanation": "ইসলামী বিশ্ববিদ্যালয় কুষ্টিয়া জেলায় (শান্তিডাঙ্গা, দুলালপুর) অবস্থিত, প্রতিষ্ঠা ১৯৮৬।"
+    },
+    {
+      "id": "set013-g19",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ইতিহাস",
+      "question": "কোন জোড়াটি সঠিক?",
+      "options": [
+        "পাকিস্তানের স্বাধীনতা ১৫ আগস্ট ১৯৪৭; ভারতের ১৪ আগস্ট ১৯৪৭",
+        "দুটি দেশেরই স্বাধীনতা ১৫ আগস্ট ১৯৪৭",
+        "পাকিস্তানের স্বাধীনতা ১৪ আগস্ট ১৯৪৭; ভারতের ১৫ আগস্ট ১৯৪৭",
+        "দুটি দেশেরই স্বাধীনতা ১৪ আগস্ট ১৯৪৭"
+      ],
+      "answer": 2,
+      "explanation": "পাকিস্তান ১৪ আগস্ট, ভারত ১৫ আগস্ট ১৯৪৭ — এক দিনের ব্যবধান।"
+    },
+    {
+      "id": "set013-g20",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংস্কৃতি",
+      "question": "বাংলাদেশের জাতীয় রণসংগীত ‘চল্ চল্ চল্’ কার লেখা?",
+      "options": [
+        "রবীন্দ্রনাথ ঠাকুর",
+        "দ্বিজেন্দ্রলাল রায়",
+        "আলতাফ মাহমুদ",
+        "কাজী নজরুল ইসলাম"
+      ],
+      "answer": 3,
+      "explanation": "জাতীয় রণসংগীত ‘চল্ চল্ চল্’ কাজী নজরুল ইসলামের লেখা ও সুর।"
+    },
+    {
+      "id": "set013-g21",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের সাধারণ জ্ঞান",
+      "question": "কোন জোড়াটি সঠিক?",
+      "options": [
+        "জাতীয় মাছ ইলিশ; জাতীয় ফল কাঁঠাল",
+        "জাতীয় মাছ রুই; জাতীয় ফল আম",
+        "জাতীয় মাছ ইলিশ; জাতীয় ফল আম",
+        "জাতীয় মাছ পাঙাশ; জাতীয় ফল কাঁঠাল"
+      ],
+      "answer": 0,
+      "explanation": "জাতীয় মাছ ইলিশ, জাতীয় ফল কাঁঠাল।"
+    },
+    {
+      "id": "set013-g22",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "অবকাঠামো",
+      "question": "বাংলাদেশের প্রথম এক্সপ্রেসওয়ে কোনটি?",
+      "options": [
+        "ঢাকা–চট্টগ্রাম মহাসড়ক",
+        "ঢাকা–মাওয়া–ভাঙ্গা এক্সপ্রেসওয়ে",
+        "ঢাকা–সিলেট মহাসড়ক",
+        "ঢাকা এলিভেটেড এক্সপ্রেসওয়ে"
+      ],
+      "answer": 1,
+      "explanation": "ঢাকা–মাওয়া–ভাঙ্গা (জাতির পিতা বঙ্গবন্ধু শেখ মুজিবুর রহমান মহাসড়ক) দেশের প্রথম এক্সপ্রেসওয়ে।"
+    },
+    {
+      "id": "set013-g23",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "আন্তর্জাতিক সংস্থা",
+      "question": "কমনওয়েলথের সদর দপ্তর কোথায়?",
+      "options": [
+        "নিউইয়র্ক",
+        "জেনেভা",
+        "লন্ডন",
+        "ক্যানবেরা"
+      ],
+      "answer": 2,
+      "explanation": "কমনওয়েলথ সচিবালয়ের সদর দপ্তর লন্ডনে (মার্লবরো হাউস)।"
+    },
+    {
+      "id": "set013-g24",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "গণিত/সিরিজ",
+      "question": "ধারাটির পরের সংখ্যা কোনটি? 6, 12, 20, 30, 42, ?",
+      "options": [
+        "54",
+        "52",
+        "58",
+        "56"
+      ],
+      "answer": 3,
+      "explanation": "ব্যবধান 6, 8, 10, 12, তারপর 14 — 42 + 14 = 56।"
+    }
+  ]
+}
