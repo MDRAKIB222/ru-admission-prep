@@ -115,15 +115,15 @@
       "section": "bangla",
       "sectionLabel": "Bangla",
       "topic": "সন্ধি",
-      "question": "‘দিগন্ত’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+      "question": "‘স্বাগত’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
       "options": [
-        "দিগ + অন্ত",
-        "দিক + অন্ত",
-        "দিঃ + অন্ত",
-        "দিক্ + অন্ত"
+        "স্বা + গত",
+        "সু + গত",
+        "স্ব + আগত",
+        "সু + আগত"
       ],
       "answer": 3,
-      "explanation": "দিক্ + অন্ত = দিগন্ত; ক্ ঘোষ ধ্বনির আগে গ্ হয়।"
+      "explanation": "সু + আগত = স্বাগত; উ-কারের পর স্বরধ্বনি এলে ‘ব’ হয়।"
     },
     {
       "id": "set013-b09",
@@ -190,15 +190,15 @@
       "section": "bangla",
       "sectionLabel": "Bangla",
       "topic": "প্রকৃতি-প্রত্যয়",
-      "question": "‘কর্তব্য’ শব্দের প্রকৃতি-প্রত্যয় কোনটি?",
+      "question": "‘ভোজন’ শব্দের প্রকৃতি-প্রত্যয় কোনটি?",
       "options": [
-        "কৃ + তব্য",
-        "কর্ + তব্য",
-        "কর্তা + ব্য",
-        "কৃ + অব্য"
+        "ভুজ্ + অনট",
+        "ভোজ + অন",
+        "ভুজ্ + অনীয়",
+        "ভোজন + অ"
       ],
       "answer": 0,
-      "explanation": "কৃ ধাতুর সঙ্গে তব্য প্রত্যয় যোগে কর্তব্য।"
+      "explanation": "ভুজ্ ধাতুর সঙ্গে অনট প্রত্যয় যোগে ভোজন।"
     },
     {
       "id": "set013-b14",
@@ -265,15 +265,15 @@
       "section": "bangla",
       "sectionLabel": "Bangla",
       "topic": "ধ্বনি ও বর্ণ",
-      "question": "নিচের কোনটি অঘোষ ধ্বনি?",
+      "question": "নিচের কোনটি নাসিক্য ধ্বনি?",
       "options": [
-        "গ",
         "ক",
-        "জ",
-        "দ"
+        "ঙ",
+        "গ",
+        "ট"
       ],
       "answer": 1,
-      "explanation": "ক, খ, চ, ছ ইত্যাদি অঘোষ; গ, জ, দ ঘোষ ধ্বনি।"
+      "explanation": "ঙ, ঞ, ণ, ন, ম নাসিক্য ধ্বনি; ক, গ, ট স্পর্শধ্বনি।"
     },
     {
       "id": "set013-b19",
@@ -520,30 +520,30 @@
       "section": "english",
       "sectionLabel": "English",
       "topic": "Subject-verb agreement",
-      "question": "Neither the teacher nor the students ___ present in the hall.",
+      "question": "Five years ___ a long time to wait.",
       "options": [
-        "was",
-        "is",
+        "are",
         "were",
-        "has been"
+        "is",
+        "have been"
       ],
       "answer": 2,
-      "explanation": "With neither…nor, the verb agrees with the nearer subject: students → were."
+      "explanation": "A period of time as one unit takes a singular verb: Five years is…"
     },
     {
       "id": "set013-e08",
       "section": "english",
       "sectionLabel": "English",
       "topic": "Subject-verb agreement",
-      "question": "A pair of shoes ___ lying under the bed.",
+      "question": "Slow and steady ___ the race.",
       "options": [
-        "are",
-        "were",
-        "have",
-        "is"
+        "win",
+        "are winning",
+        "have won",
+        "wins"
       ],
       "answer": 3,
-      "explanation": "‘A pair of’ is singular, so the verb is ‘is’."
+      "explanation": "‘Slow and steady’ is one idea (a single quality), so singular ‘wins’."
     },
     {
       "id": "set013-e09",
@@ -837,13 +837,13 @@
       "topic": "Dictionary order",
       "question": "Dictionary order: which sequence is correct?",
       "options": [
-        "bridge, brick, bring, bright",
-        "bright, brick, bridge, bring",
-        "bring, bright, bridge, brick",
-        "brick, bridge, bright, bring"
+        "cat, cattle, catch, cathedral",
+        "catch, cat, cattle, cathedral",
+        "cathedral, catch, cat, cattle",
+        "cat, catch, cathedral, cattle"
       ],
       "answer": 3,
-      "explanation": "Compare letter by letter: bri-c (brick) < bri-d (bridge) < bri-g (bright) < bri-n (bring)."
+      "explanation": "After ‘cat’: cat-c (catch) < cat-h (cathedral) < cat-t (cattle)."
     },
     {
       "id": "set013-g01",
