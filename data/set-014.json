@@ -1,0 +1,1209 @@
+{
+  "id": "set-014",
+  "number": 14,
+  "title": "Set 014",
+  "dateAdded": "2026-12-30",
+  "secondsPerQuestion": 45,
+  "questions": [
+    {
+      "id": "set014-b01",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘নৈসর্গিক’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "প্রাকৃতিক",
+        "কৃত্রিম",
+        "আধ্যাত্মিক",
+        "ঐতিহাসিক"
+      ],
+      "answer": 0,
+      "explanation": "নৈসর্গিক মানে প্রকৃতিগত বা প্রাকৃতিক।"
+    },
+    {
+      "id": "set014-b02",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘কলেবর’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "কলম",
+        "দেহ বা শরীর",
+        "বস্ত্র",
+        "অলংকার"
+      ],
+      "answer": 1,
+      "explanation": "কলেবর মানে দেহ; যেমন রুগ্ণ কলেবর।"
+    },
+    {
+      "id": "set014-b03",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমার্থক শব্দ",
+      "question": "সমার্থক শব্দ: ‘অগ্নি’-এর সমার্থক কোনটি?",
+      "options": [
+        "অনিল",
+        "শশী",
+        "পাবক",
+        "সমীর"
+      ],
+      "answer": 2,
+      "explanation": "অগ্নির সমার্থক পাবক ও অনল; অনিল মানে বাতাস — এই জোড়াটা গুলিয়ে যায়।"
+    },
+    {
+      "id": "set014-b04",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিপরীত শব্দ",
+      "question": "বিপরীত শব্দ: ‘আবির্ভাব’-এর বিপরীত কোনটি?",
+      "options": [
+        "আগমন",
+        "প্রকাশ",
+        "উদয়",
+        "তিরোধান"
+      ],
+      "answer": 3,
+      "explanation": "আবির্ভাবের বিপরীত তিরোধান বা অন্তর্ধান।"
+    },
+    {
+      "id": "set014-b05",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘হাতেখড়ি’ কোন সমাস?",
+      "options": [
+        "অলুক তৎপুরুষ",
+        "দ্বন্দ্ব",
+        "বহুব্রীহি",
+        "দ্বিগু"
+      ],
+      "answer": 0,
+      "explanation": "হাতে খড়ি দেওয়া হয় যে অনুষ্ঠানে — বিভক্তি লোপ না পাওয়ায় অলুক তৎপুরুষ।"
+    },
+    {
+      "id": "set014-b06",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘চৌরাস্তা’ কোন সমাস?",
+      "options": [
+        "কর্মধারয়",
+        "দ্বিগু",
+        "অব্যয়ীভাব",
+        "তৎপুরুষ"
+      ],
+      "answer": 1,
+      "explanation": "চার রাস্তার সমাহার — সংখ্যাবাচক পূর্বপদ থাকায় দ্বিগু সমাস।"
+    },
+    {
+      "id": "set014-b07",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘ব্যঞ্জন’ শব্দের সন্ধি-বিচ্ছেদ কোনটি?",
+      "options": [
+        "ব্য + ঞ্জন",
+        "বি + ঞ্জন",
+        "বি + অঞ্জন",
+        "ব্যঞ্ + জন"
+      ],
+      "answer": 2,
+      "explanation": "বি + অঞ্জন = ব্যঞ্জন; ই-এর পরে অন্য স্বর এলে ই য-ফলা হয়।"
+    },
+    {
+      "id": "set014-b08",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘মহৌষধ’ শব্দের সন্ধি-বিচ্ছেদ কোনটি?",
+      "options": [
+        "মহো + ষধ",
+        "মহা + ওষধ",
+        "মহৌ + ষধ",
+        "মহা + ঔষধ"
+      ],
+      "answer": 3,
+      "explanation": "মহা + ঔষধ = মহৌষধ; আ + ঔ = ঔ হয়।"
+    },
+    {
+      "id": "set014-b09",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘তাসের ঘর’ বাগধারার অর্থ কোনটি?",
+      "options": [
+        "ক্ষণস্থায়ী বস্তু",
+        "জুয়ার আসর",
+        "কাগজের বাড়ি",
+        "খেলার ঘর"
+      ],
+      "answer": 0,
+      "explanation": "তাসের ঘর মানে যা সহজে ভেঙে পড়ে, ক্ষণস্থায়ী।"
+    },
+    {
+      "id": "set014-b10",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘গড্ডলিকা প্রবাহ’ বলতে বোঝায়—",
+      "options": [
+        "নদীর স্রোত",
+        "অন্ধ অনুকরণ",
+        "ভেড়ার দল",
+        "ধীর গতি"
+      ],
+      "answer": 1,
+      "explanation": "গড্ডলিকা প্রবাহ মানে বিচার না করে অন্ধভাবে অনুসরণ করা।"
+    },
+    {
+      "id": "set014-b11",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "কোন বানানটি শুদ্ধ?",
+      "options": [
+        "পিপিলিকা",
+        "পীপীলিকা",
+        "পিপীলিকা",
+        "পিপীলীকা"
+      ],
+      "answer": 2,
+      "explanation": "শুদ্ধ বানান পিপীলিকা (পিঁপড়ে)।"
+    },
+    {
+      "id": "set014-b12",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "কোন বানানটি শুদ্ধ?",
+      "options": [
+        "বুদ্ধিজিবী",
+        "বুদ্ধীজীবী",
+        "বুদ্ধিজীবি",
+        "বুদ্ধিজীবী"
+      ],
+      "answer": 3,
+      "explanation": "শুদ্ধ বানান বুদ্ধিজীবী — বুদ্ধি + জীবী।"
+    },
+    {
+      "id": "set014-b13",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "প্রকৃতি-প্রত্যয়",
+      "question": "‘গায়ক’ শব্দে কোন প্রত্যয় যুক্ত হয়েছে?",
+      "options": [
+        "ণক (অক)",
+        "ইক",
+        "তা",
+        "মান"
+      ],
+      "answer": 0,
+      "explanation": "গৈ + ণক = গায়ক; কর্তৃবাচক কৃৎ প্রত্যয়।"
+    },
+    {
+      "id": "set014-b14",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "কারক ও বিভক্তি",
+      "question": "‘কলম দিয়ে লিখি।’ — ‘কলম’ কোন কারক?",
+      "options": [
+        "কর্ম কারক",
+        "করণ কারক",
+        "কর্তা কারক",
+        "সম্প্রদান কারক"
+      ],
+      "answer": 1,
+      "explanation": "যা দিয়ে কাজ করা হয় তা করণ কারক; কলম লেখার উপকরণ।"
+    },
+    {
+      "id": "set014-b15",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "এক কথায় প্রকাশ",
+      "question": "‘যার দুই হাত সমানভাবে চলে’ — এক কথায় কী?",
+      "options": [
+        "দ্বিহস্ত",
+        "সমহস্ত",
+        "সব্যসাচী",
+        "অর্জুন"
+      ],
+      "answer": 2,
+      "explanation": "দুই হাতে সমান দক্ষ ব্যক্তি সব্যসাচী; অর্জুনের উপাধি ছিল এটি।"
+    },
+    {
+      "id": "set014-b16",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "উপসর্গ",
+      "question": "‘প্রতিদিন’ শব্দে ‘প্রতি’ কোন ধরনের উপসর্গ?",
+      "options": [
+        "বাংলা উপসর্গ",
+        "বিদেশি উপসর্গ",
+        "উপসর্গ নয়",
+        "সংস্কৃত উপসর্গ"
+      ],
+      "answer": 3,
+      "explanation": "প্রতি সংস্কৃত উপসর্গ; প্রতিদিন মানে প্রত্যেক দিন।"
+    },
+    {
+      "id": "set014-b17",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "পারিভাষিক শব্দ",
+      "question": "‘Constitution’-এর পারিভাষিক শব্দ কোনটি?",
+      "options": [
+        "সংবিধান",
+        "সংসদ",
+        "সরকার",
+        "আইনসভা"
+      ],
+      "answer": 0,
+      "explanation": "Constitution-এর পারিভাষিক রূপ সংবিধান।"
+    },
+    {
+      "id": "set014-b18",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "ধ্বনি ও বর্ণ",
+      "question": "বাংলা বর্ণমালায় মাত্রাহীন বর্ণ কয়টি?",
+      "options": [
+        "৬টি",
+        "১০টি",
+        "৮টি",
+        "১১টি"
+      ],
+      "answer": 1,
+      "explanation": "মাত্রাহীন বর্ণ ১০টি; অর্ধমাত্রা ৮টি ও পূর্ণমাত্রা ৩২টি।"
+    },
+    {
+      "id": "set014-b19",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "কপিলদাস মুর্মুর শেষ কাজ",
+      "question": "‘কপিলদাস মুর্মুর শেষ কাজ’ গল্পের লেখক কে?",
+      "options": [
+        "মানিক বন্দ্যোপাধ্যায়",
+        "আখতারুজ্জামান ইলিয়াস",
+        "শওকত আলী",
+        "সৈয়দ ওয়ালীউল্লাহ"
+      ],
+      "answer": 2,
+      "explanation": "গল্পটি শওকত আলীর লেখা; কপিলদাস মুর্মু সাঁওতাল সম্প্রদায়ের মানুষ।"
+    },
+    {
+      "id": "set014-b20",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "প্রত্যাবর্তনের লজ্জা",
+      "question": "‘প্রত্যাবর্তনের লজ্জা’ কবিতার পটভূমি কোনটি?",
+      "options": [
+        "ভাষা আন্দোলন",
+        "ব্রিটিশ শাসন",
+        "নব্বইয়ের গণঅভ্যুত্থান",
+        "মুক্তিযুদ্ধ-পরবর্তী প্রত্যাবর্তন"
+      ],
+      "answer": 3,
+      "explanation": "আল মাহমুদের কবিতাটিতে মুক্তিযুদ্ধ শেষে ফিরে আসার বেদনা ও লজ্জা ফুটেছে।"
+    },
+    {
+      "id": "set014-b21",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "ফেব্রুয়ারি ১৯৬৯",
+      "question": "‘ফেব্রুয়ারি ১৯৬৯’ কবিতায় কোন আন্দোলনের পটভূমি প্রধান?",
+      "options": [
+        "ঊনসত্তরের গণঅভ্যুত্থান",
+        "ভাষা আন্দোলন ১৯৫২",
+        "ছয় দফা ১৯৬৬",
+        "মুক্তিযুদ্ধ ১৯৭১"
+      ],
+      "answer": 0,
+      "explanation": "কবিতাটি ১৯৬৯-এর গণঅভ্যুত্থানের শহিদদের স্মরণে লেখা।"
+    },
+    {
+      "id": "set014-b22",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সুচেতনা",
+      "question": "‘সুচেতনা’ কবিতার কবি কে?",
+      "options": [
+        "কাজী নজরুল ইসলাম",
+        "জীবনানন্দ দাশ",
+        "জসীমউদ্দীন",
+        "ফররুখ আহমদ"
+      ],
+      "answer": 1,
+      "explanation": "সুচেতনা জীবনানন্দ দাশের কবিতা; মানবিক চেতনার জাগরণ এর মূল সুর।"
+    },
+    {
+      "id": "set014-b23",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "প্রতিদান",
+      "question": "“আমার এ ঘর ভাঙিয়াছে যেবা” — এই ভাব কোন কবিতার?",
+      "options": [
+        "তাহারেই পড়ে মনে",
+        "আঠারো বছর বয়স",
+        "প্রতিদান",
+        "পদ্মা"
+      ],
+      "answer": 2,
+      "explanation": "জসীমউদ্দীনের ‘প্রতিদান’ কবিতায় ক্ষতির বদলে ভালোবাসা দেওয়ার কথা আছে।"
+    },
+    {
+      "id": "set014-b24",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "তাহারেই পড়ে মনে",
+      "question": "‘তাহারেই পড়ে মনে’ কবিতায় কোন ঋতুর আগমন স্মৃতি জাগায়?",
+      "options": [
+        "বর্ষা",
+        "শীত",
+        "হেমন্ত",
+        "বসন্ত (ফাগুন)"
+      ],
+      "answer": 3,
+      "explanation": "সুফিয়া কামালের কবিতায় ফাগুনের হাওয়া প্রিয়জনের স্মৃতি জাগিয়ে তোলে।"
+    },
+    {
+      "id": "set014-b25",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "যৌবনের গান",
+      "question": "‘যৌবনের গান’ প্রবন্ধের লেখক কে?",
+      "options": [
+        "কাজী নজরুল ইসলাম",
+        "প্রমথ চৌধুরী",
+        "মোতাহের হোসেন চৌধুরী",
+        "বঙ্কিমচন্দ্র চট্টোপাধ্যায়"
+      ],
+      "answer": 0,
+      "explanation": "যৌবনের গান নজরুলের প্রবন্ধ; যৌবনের শক্তি ও সাহস এর বিষয়।"
+    },
+    {
+      "id": "set014-b26",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "জীবন ও বৃক্ষ",
+      "question": "‘জীবন ও বৃক্ষ’ প্রবন্ধে লেখক মানুষের জীবনকে কার সঙ্গে তুলনা করেছেন?",
+      "options": [
+        "নদীর সঙ্গে",
+        "বৃক্ষের সঙ্গে",
+        "পাখির সঙ্গে",
+        "পর্বতের সঙ্গে"
+      ],
+      "answer": 1,
+      "explanation": "মোতাহের হোসেন চৌধুরী বৃক্ষের মতো ধীরে বেড়ে ওঠা জীবনের কথা বলেছেন।"
+    },
+    {
+      "id": "set014-b27",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "নেকলেস",
+      "question": "‘নেকলেস’ গল্পে মাতিলদার হারানো হারটি আসলে কেমন ছিল?",
+      "options": [
+        "হীরার আসল",
+        "মুক্তার আসল",
+        "নকল (কম দামি)",
+        "সোনার আসল"
+      ],
+      "answer": 2,
+      "explanation": "হারটি নকল ছিল; আসল ভেবে ধার শোধ করতে গিয়ে মাতিলদার জীবন বদলে যায়।"
+    },
+    {
+      "id": "set014-b28",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্যে খেলা",
+      "question": "‘সাহিত্যে খেলা’ প্রবন্ধের লেখক কে?",
+      "options": [
+        "রবীন্দ্রনাথ ঠাকুর",
+        "শরৎচন্দ্র চট্টোপাধ্যায়",
+        "রোকেয়া সাখাওয়াত হোসেন",
+        "প্রমথ চৌধুরী"
+      ],
+      "answer": 3,
+      "explanation": "প্রমথ চৌধুরী সাহিত্যকে খেলার মতো আনন্দের বিষয় বলেছেন।"
+    },
+    {
+      "id": "set014-e01",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: A small solar-powered cold room now helps vegetable farmers in a northern district keep tomatoes fresh for several extra days. Earlier, many tomatoes rotted before reaching a distant market, forcing farmers to sell cheaply to middlemen. The cold room charges a small fee per crate, and a local cooperative manages bookings so that small farmers are not pushed aside by larger traders. Power cuts do not stop it, because solar panels charge batteries during the day.\n\nWhat problem did farmers face earlier?",
+      "options": [
+        "Tomatoes rotted before reaching distant markets",
+        "Tomatoes grew too large",
+        "Middlemen refused all tomatoes",
+        "Markets were closed every day"
+      ],
+      "answer": 0,
+      "explanation": "The passage says tomatoes rotted before reaching a distant market."
+    },
+    {
+      "id": "set014-e02",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: A small solar-powered cold room now helps vegetable farmers in a northern district keep tomatoes fresh for several extra days. Earlier, many tomatoes rotted before reaching a distant market, forcing farmers to sell cheaply to middlemen. The cold room charges a small fee per crate, and a local cooperative manages bookings so that small farmers are not pushed aside by larger traders. Power cuts do not stop it, because solar panels charge batteries during the day.\n\nWhy does the cooperative manage bookings?",
+      "options": [
+        "To raise the fee for everyone",
+        "So small farmers are not pushed aside by larger traders",
+        "To stop solar panels working",
+        "To sell tomatoes itself"
+      ],
+      "answer": 1,
+      "explanation": "Bookings are managed so small farmers are not pushed aside."
+    },
+    {
+      "id": "set014-e03",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: A small solar-powered cold room now helps vegetable farmers in a northern district keep tomatoes fresh for several extra days. Earlier, many tomatoes rotted before reaching a distant market, forcing farmers to sell cheaply to middlemen. The cold room charges a small fee per crate, and a local cooperative manages bookings so that small farmers are not pushed aside by larger traders. Power cuts do not stop it, because solar panels charge batteries during the day.\n\nThe word “rotted” is closest in meaning to—",
+      "options": [
+        "ripened",
+        "packed",
+        "decayed",
+        "weighed"
+      ],
+      "answer": 2,
+      "explanation": "Rotted means decayed or spoiled."
+    },
+    {
+      "id": "set014-e04",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: A small solar-powered cold room now helps vegetable farmers in a northern district keep tomatoes fresh for several extra days. Earlier, many tomatoes rotted before reaching a distant market, forcing farmers to sell cheaply to middlemen. The cold room charges a small fee per crate, and a local cooperative manages bookings so that small farmers are not pushed aside by larger traders. Power cuts do not stop it, because solar panels charge batteries during the day.\n\nWhich statement is NOT true according to the passage?",
+      "options": [
+        "It charges a small fee per crate",
+        "Solar panels charge batteries",
+        "It keeps tomatoes fresh for extra days",
+        "Power cuts stop the cold room completely"
+      ],
+      "answer": 3,
+      "explanation": "Power cuts do not stop it, because batteries are charged by solar panels."
+    },
+    {
+      "id": "set014-e05",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "The teacher said, “May you succeed in life.” — Indirect form:",
+      "options": [
+        "The teacher wished that I might succeed in life.",
+        "The teacher said that may I succeed in life.",
+        "The teacher ordered me to succeed in life.",
+        "The teacher asked if I might succeed in life."
+      ],
+      "answer": 0,
+      "explanation": "Optative sentence: wished that + subject + might + verb."
+    },
+    {
+      "id": "set014-e06",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "She said, “I have been reading since noon.” — Indirect form:",
+      "options": [
+        "She said that she has been reading since noon.",
+        "She said that she had been reading since noon.",
+        "She said that she was reading since noon.",
+        "She told that she had been reading since noon."
+      ],
+      "answer": 1,
+      "explanation": "Present perfect continuous → past perfect continuous in indirect speech."
+    },
+    {
+      "id": "set014-e07",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "The news ___ surprising to everyone.",
+      "options": [
+        "are",
+        "were",
+        "is",
+        "have"
+      ],
+      "answer": 2,
+      "explanation": "News is uncountable and takes a singular verb."
+    },
+    {
+      "id": "set014-e08",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "Slow and steady ___ the race, says the proverb.",
+      "options": [
+        "win",
+        "are winning",
+        "have won",
+        "wins"
+      ],
+      "answer": 3,
+      "explanation": "Slow and steady is treated as one idea, so wins."
+    },
+    {
+      "id": "set014-e09",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "They ___ in this factory since 2019.",
+      "options": [
+        "have been working",
+        "works",
+        "is working yesterday",
+        "work since"
+      ],
+      "answer": 0,
+      "explanation": "Since + point of time with continuing action: present perfect continuous."
+    },
+    {
+      "id": "set014-e10",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "You had better ___ now, or you will miss the bus.",
+      "options": [
+        "to leave",
+        "leave",
+        "leaving",
+        "left"
+      ],
+      "answer": 1,
+      "explanation": "Had better + base verb without to."
+    },
+    {
+      "id": "set014-e11",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "No sooner had he seen the police than he ___ away.",
+      "options": [
+        "run",
+        "will run",
+        "ran",
+        "running"
+      ],
+      "answer": 2,
+      "explanation": "No sooner had…than + past simple in the second clause."
+    },
+    {
+      "id": "set014-e12",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "He was charged ___ theft by the police.",
+      "options": [
+        "of",
+        "for",
+        "to",
+        "with"
+      ],
+      "answer": 3,
+      "explanation": "Charged with an offence; accused of + gerund — the pair is often confused."
+    },
+    {
+      "id": "set014-e13",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "He is absorbed ___ his research work.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "with"
+      ],
+      "answer": 0,
+      "explanation": "Absorbed in means deeply engaged in."
+    },
+    {
+      "id": "set014-e14",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms",
+      "question": "The day he won the scholarship was a red-letter day for his family. This means—",
+      "options": [
+        "a dangerous day",
+        "a memorable happy day",
+        "a holiday for letters",
+        "a sad day"
+      ],
+      "answer": 1,
+      "explanation": "A red-letter day is a specially happy or memorable day."
+    },
+    {
+      "id": "set014-e15",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms",
+      "question": "The new manager took the bull by the horns and solved the crisis. This means he—",
+      "options": [
+        "avoided the problem",
+        "blamed others",
+        "faced the problem bravely",
+        "waited for help"
+      ],
+      "answer": 2,
+      "explanation": "Take the bull by the horns means confront a difficulty boldly."
+    },
+    {
+      "id": "set014-e16",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Synonyms",
+      "question": "Synonym of “pragmatic” is—",
+      "options": [
+        "idealistic",
+        "emotional",
+        "careless",
+        "practical"
+      ],
+      "answer": 3,
+      "explanation": "Pragmatic means practical and realistic."
+    },
+    {
+      "id": "set014-e17",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Antonyms",
+      "question": "Antonym of “hostile” is—",
+      "options": [
+        "friendly",
+        "angry",
+        "cruel",
+        "distant"
+      ],
+      "answer": 0,
+      "explanation": "Hostile (unfriendly) ↔ friendly."
+    },
+    {
+      "id": "set014-e18",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Voice",
+      "question": "“Let the work be done at once.” — Active form:",
+      "options": [
+        "Let do the work at once.",
+        "Do the work at once.",
+        "The work do at once.",
+        "Doing the work at once."
+      ],
+      "answer": 1,
+      "explanation": "Let + object + be + past participle is passive imperative; active form drops let/be."
+    },
+    {
+      "id": "set014-e19",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct spelling",
+      "question": "Choose the correctly spelled word:",
+      "options": [
+        "liasion",
+        "liaision",
+        "liaison",
+        "liaeson"
+      ],
+      "answer": 2,
+      "explanation": "Liaison is spelled l-i-a-i-s-o-n."
+    },
+    {
+      "id": "set014-e20",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "Would that I ___ a king!",
+      "options": [
+        "was",
+        "am",
+        "will be",
+        "were"
+      ],
+      "answer": 3,
+      "explanation": "Would that expresses an unreal wish and takes were."
+    },
+    {
+      "id": "set014-e21",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "Scarcely had I reached home when it ___ raining.",
+      "options": [
+        "started",
+        "start",
+        "starts",
+        "starting"
+      ],
+      "answer": 0,
+      "explanation": "Scarcely had…when + past simple."
+    },
+    {
+      "id": "set014-e22",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct sentence",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "He insisted to go with us.",
+        "He insisted on going with us.",
+        "He insisted for going with us.",
+        "He insisted go with us."
+      ],
+      "answer": 1,
+      "explanation": "Insist on + gerund is the correct pattern."
+    },
+    {
+      "id": "set014-e23",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "One-word substitution",
+      "question": "One who can speak many languages is a—",
+      "options": [
+        "linguist only",
+        "translator",
+        "polyglot",
+        "orator"
+      ],
+      "answer": 2,
+      "explanation": "A polyglot speaks several languages."
+    },
+    {
+      "id": "set014-e24",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Tag question",
+      "question": "Everyone was present in the class, ___?",
+      "options": [
+        "wasn’t he",
+        "weren’t he",
+        "didn’t they",
+        "weren’t they"
+      ],
+      "answer": 3,
+      "explanation": "Everyone takes a plural pronoun they in the tag."
+    },
+    {
+      "id": "set014-e25",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Phrasal verb",
+      "question": "The meeting was put ___ because of heavy rain.",
+      "options": [
+        "off",
+        "out",
+        "up",
+        "down"
+      ],
+      "answer": 0,
+      "explanation": "Put off means postpone."
+    },
+    {
+      "id": "set014-e26",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Article",
+      "question": "He is ___ one-eyed man.",
+      "options": [
+        "an",
+        "a",
+        "the",
+        "no article"
+      ],
+      "answer": 1,
+      "explanation": "One begins with a consonant sound “wa”, so a, not an."
+    },
+    {
+      "id": "set014-e27",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Degree",
+      "question": "“Rahim is not as tall as Karim” means—",
+      "options": [
+        "Rahim is taller than Karim",
+        "Both are equally tall",
+        "Karim is taller than Rahim",
+        "Karim is the tallest of all"
+      ],
+      "answer": 2,
+      "explanation": "Not as tall as = the other person is taller."
+    },
+    {
+      "id": "set014-e28",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Vocabulary in context",
+      "question": "The medicine will ___ your pain within an hour.",
+      "options": [
+        "increase",
+        "ignore",
+        "describe",
+        "relieve"
+      ],
+      "answer": 3,
+      "explanation": "Relieve pain means lessen or remove it."
+    },
+    {
+      "id": "set014-g01",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "বাংলাদেশের জাতীয় পতাকার নকশা করেন কে?",
+      "options": [
+        "কামরুল হাসান",
+        "জয়নুল আবেদিন",
+        "হাশেম খান",
+        "নিতুন কুণ্ডু"
+      ],
+      "answer": 0,
+      "explanation": "পতাকার নকশা কামরুল হাসানের; সবুজ জমিনে লাল বৃত্ত।"
+    },
+    {
+      "id": "set014-g02",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "একমাত্র বিদেশি বীর প্রতীক কে?",
+      "options": [
+        "জর্জ হ্যারিসন",
+        "উইলিয়াম এ. এস. ওডারল্যান্ড",
+        "অ্যালেন গিন্সবার্গ",
+        "আন্দ্রে মালরো"
+      ],
+      "answer": 1,
+      "explanation": "ডাচ নাগরিক ওডারল্যান্ড একমাত্র বিদেশি বীর প্রতীক।"
+    },
+    {
+      "id": "set014-g03",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "আধুনিক বাংলাদেশ",
+      "question": "হুসেইন মুহম্মদ এরশাদ ক্ষমতা ছাড়েন কোন সালে?",
+      "options": [
+        "১৯৮৮",
+        "১৯৮৯",
+        "১৯৯০",
+        "১৯৯১"
+      ],
+      "answer": 2,
+      "explanation": "১৯৯০ সালের ৬ ডিসেম্বর এরশাদ পদত্যাগ করেন; ১৯৯১-এ নির্বাচন হয়।"
+    },
+    {
+      "id": "set014-g04",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "ভাষা আন্দোলন",
+      "question": "বাংলা ভাষাকে সরকারি ভাষার মর্যাদা দেওয়া আফ্রিকার দেশ কোনটি?",
+      "options": [
+        "নাইজেরিয়া",
+        "ঘানা",
+        "কেনিয়া",
+        "সিয়েরা লিওন"
+      ],
+      "answer": 3,
+      "explanation": "সিয়েরা লিওনে বাংলাকে সরকারি ভাষার মর্যাদা দেওয়া হয়েছে বলে প্রচলিত।"
+    },
+    {
+      "id": "set014-g05",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "সংবিধান",
+      "question": "সংবিধানের ২ অনুচ্ছেদে কী আছে?",
+      "options": [
+        "রাজধানী ঢাকা",
+        "রাষ্ট্রধর্ম",
+        "রাষ্ট্রভাষা",
+        "নাগরিকত্ব"
+      ],
+      "answer": 0,
+      "explanation": "২ অনুচ্ছেদে রাজধানী ঢাকা; ২ক রাষ্ট্রধর্ম, ৩ রাষ্ট্রভাষা বাংলা।"
+    },
+    {
+      "id": "set014-g06",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "সংবিধান",
+      "question": "ইসলামকে রাষ্ট্রধর্ম ঘোষণা করা হয় কোন সংশোধনীতে?",
+      "options": [
+        "পঞ্চম সংশোধনী",
+        "অষ্টম সংশোধনী (১৯৮৮)",
+        "দ্বাদশ সংশোধনী (১৯৯১)",
+        "পঞ্চদশ সংশোধনী (২০১১)"
+      ],
+      "answer": 1,
+      "explanation": "১৯৮৮ সালের অষ্টম সংশোধনীতে ইসলাম রাষ্ট্রধর্ম হয়।"
+    },
+    {
+      "id": "set014-g07",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বাংলাদেশের ভূগোল",
+      "question": "টাঙ্গুয়ার হাওর কোন জেলায়?",
+      "options": [
+        "হবিগঞ্জ",
+        "নেত্রকোনা",
+        "সুনামগঞ্জ",
+        "কিশোরগঞ্জ"
+      ],
+      "answer": 2,
+      "explanation": "টাঙ্গুয়ার হাওর সুনামগঞ্জে; হাকালুকি হাওর মৌলভীবাজার-সিলেটে।"
+    },
+    {
+      "id": "set014-g08",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বাংলাদেশের ভূগোল",
+      "question": "চায়ের রাজধানী বলা হয় কোন স্থানকে?",
+      "options": [
+        "সিলেট শহর",
+        "হবিগঞ্জ",
+        "মৌলভীবাজার শহর",
+        "শ্রীমঙ্গল"
+      ],
+      "answer": 3,
+      "explanation": "শ্রীমঙ্গলকে চায়ের রাজধানী বলা হয়; এটি মৌলভীবাজার জেলায়।"
+    },
+    {
+      "id": "set014-g09",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ভূগোল",
+      "question": "বোর্নিও দ্বীপ কোন তিন দেশে ভাগ হয়েছে?",
+      "options": [
+        "ইন্দোনেশিয়া, মালয়েশিয়া ও ব্রুনেই",
+        "ইন্দোনেশিয়া, ফিলিপাইন ও ব্রুনেই",
+        "মালয়েশিয়া, সিঙ্গাপুর ও ব্রুনেই",
+        "ইন্দোনেশিয়া, মালয়েশিয়া ও থাইল্যান্ড"
+      ],
+      "answer": 0,
+      "explanation": "তৃতীয় বৃহত্তম দ্বীপ বোর্নিও তিন দেশে বিভক্ত।"
+    },
+    {
+      "id": "set014-g10",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ভূগোল",
+      "question": "আয়তনে বৃহত্তম মিঠাপানির হ্রদ সুপিরিয়র ও সর্বোচ্চ নাব্য হ্রদ তিতিকাকা — কোন জোড়া ঠিক?",
+      "options": [
+        "সুপিরিয়র–আফ্রিকা, তিতিকাকা–এশিয়া",
+        "সুপিরিয়র–উত্তর আমেরিকা, তিতিকাকা–দক্ষিণ আমেরিকা",
+        "সুপিরিয়র–দক্ষিণ আমেরিকা, তিতিকাকা–উত্তর আমেরিকা",
+        "দুটোই আফ্রিকায়"
+      ],
+      "answer": 1,
+      "explanation": "সুপিরিয়র যুক্তরাষ্ট্র-কানাডা সীমান্তে, তিতিকাকা পেরু-বলিভিয়া সীমান্তে।"
+    },
+    {
+      "id": "set014-g11",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "আন্তর্জাতিক সংস্থা",
+      "question": "UNIDO-র সদর দপ্তর ভিয়েনা ও IMO-র সদর দপ্তর লন্ডন — কোনটি ঠিক?",
+      "options": [
+        "শুধু UNIDO ঠিক",
+        "শুধু IMO ঠিক",
+        "দুটোই ঠিক",
+        "কোনোটিই নয়"
+      ],
+      "answer": 2,
+      "explanation": "UNIDO ভিয়েনায়, IMO (আন্তর্জাতিক নৌ-সংস্থা) লন্ডনে।"
+    },
+    {
+      "id": "set014-g12",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ভূগোল",
+      "question": "মঙ্গোলিয়ার রাজধানী কোনটি?",
+      "options": [
+        "আস্তানা",
+        "বিশকেক",
+        "তাশখন্দ",
+        "উলানবাটর"
+      ],
+      "answer": 3,
+      "explanation": "মঙ্গোলিয়া–উলানবাটর; কাজাখস্তান–আস্তানা, কিরগিজস্তান–বিশকেক।"
+    },
+    {
+      "id": "set014-g13",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিজ্ঞান",
+      "question": "ওজোন স্তরের গ্যাসের সংকেত কোনটি?",
+      "options": [
+        "O₃",
+        "O₂",
+        "CO₂",
+        "N₂"
+      ],
+      "answer": 0,
+      "explanation": "ওজোন O₃; সাধারণ অক্সিজেন O₂।"
+    },
+    {
+      "id": "set014-g14",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিজ্ঞান",
+      "question": "সর্বজনীন রক্তদাতা ও সর্বজনীন গ্রহীতা কোন জোড়া?",
+      "options": [
+        "AB দাতা, O গ্রহীতা",
+        "O দাতা, AB গ্রহীতা",
+        "A দাতা, B গ্রহীতা",
+        "O দাতা, A গ্রহীতা"
+      ],
+      "answer": 1,
+      "explanation": "O গ্রুপ সবাইকে দিতে পারে, AB গ্রুপ সবার কাছ থেকে নিতে পারে।"
+    },
+    {
+      "id": "set014-g15",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "ICT",
+      "question": "ই-মেইল ঠিকানায় @ চিহ্ন ব্যবহার শুরু করেন কে?",
+      "options": [
+        "টিম বার্নার্স-লি",
+        "বিল গেটস",
+        "রে টমলিনসন",
+        "অ্যাডা লাভলেস"
+      ],
+      "answer": 2,
+      "explanation": "রে টমলিনসন ১৯৭১ সালে @ দিয়ে ব্যবহারকারী ও হোস্ট আলাদা করেন।"
+    },
+    {
+      "id": "set014-g16",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "প্রাচীন/মধ্যযুগীয় বাংলা",
+      "question": "সোমপুর মহাবিহার কোথায় অবস্থিত?",
+      "options": [
+        "ময়নামতি, কুমিল্লা",
+        "মহাস্থানগড়, বগুড়া",
+        "উয়ারী-বটেশ্বর, নরসিংদী",
+        "পাহাড়পুর, নওগাঁ"
+      ],
+      "answer": 3,
+      "explanation": "সোমপুর মহাবিহার নওগাঁর পাহাড়পুরে; ধর্মপাল এটি নির্মাণ করেন।"
+    },
+    {
+      "id": "set014-g17",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "খেলাধুলা",
+      "question": "বাংলাদেশ টেস্ট ক্রিকেটে প্রথম জয় পায় কোন দলের বিপক্ষে?",
+      "options": [
+        "জিম্বাবুয়ে",
+        "কেনিয়া",
+        "ভারত",
+        "ওয়েস্ট ইন্ডিজ"
+      ],
+      "answer": 0,
+      "explanation": "২০০৫ সালে চট্টগ্রামে জিম্বাবুয়ের বিপক্ষে প্রথম টেস্ট জয়।"
+    },
+    {
+      "id": "set014-g18",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "অর্থনীতি",
+      "question": "ড. মুহাম্মদ ইউনূস নোবেল শান্তি পুরস্কার পান কোন সালে?",
+      "options": [
+        "১৯৮৩",
+        "২০০৬",
+        "১৯৯০",
+        "২০১০"
+      ],
+      "answer": 1,
+      "explanation": "২০০৬ সালে গ্রামীণ ব্যাংকের সঙ্গে যৌথভাবে নোবেল শান্তি পুরস্কার পান।"
+    },
+    {
+      "id": "set014-g19",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "শিক্ষা",
+      "question": "বাংলাদেশ কৃষি বিশ্ববিদ্যালয় কোন শহরে?",
+      "options": [
+        "ঢাকা",
+        "রাজশাহী",
+        "ময়মনসিংহ",
+        "খুলনা"
+      ],
+      "answer": 2,
+      "explanation": "বাংলাদেশ কৃষি বিশ্ববিদ্যালয় ময়মনসিংহে, প্রতিষ্ঠা ১৯৬১।"
+    },
+    {
+      "id": "set014-g20",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ইতিহাস",
+      "question": "মহাকাশে প্রথম মানুষ ইউরি গ্যাগারিন কোন দেশের?",
+      "options": [
+        "যুক্তরাষ্ট্র",
+        "চীন",
+        "যুক্তরাজ্য",
+        "সোভিয়েত ইউনিয়ন (রাশিয়া)"
+      ],
+      "answer": 3,
+      "explanation": "১৯৬১ সালে গ্যাগারিন প্রথম মহাকাশচারী হন।"
+    },
+    {
+      "id": "set014-g21",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "সংস্কৃতি",
+      "question": "রবীন্দ্রনাথ ঠাকুর নোবেল পুরস্কার পান কোন গ্রন্থের জন্য?",
+      "options": [
+        "গীতাঞ্জলি (Song Offerings)",
+        "সোনার তরী",
+        "চিত্রা",
+        "গোরা"
+      ],
+      "answer": 0,
+      "explanation": "১৯১৩ সালে গীতাঞ্জলির ইংরেজি অনুবাদের জন্য সাহিত্যে নোবেল।"
+    },
+    {
+      "id": "set014-g22",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বাংলাদেশের উন্নয়ন",
+      "question": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র কোন জেলায়?",
+      "options": [
+        "কুষ্টিয়া",
+        "পাবনা",
+        "রাজশাহী",
+        "নাটোর"
+      ],
+      "answer": 1,
+      "explanation": "রূপপুর পাবনার ঈশ্বরদীতে, পদ্মা নদীর তীরে।"
+    },
+    {
+      "id": "set014-g23",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "বিশ্ব ভূগোল",
+      "question": "দক্ষিণ আফ্রিকার তিন রাজধানীর কোন জোড়া ঠিক?",
+      "options": [
+        "কেপটাউন–নির্বাহী, প্রিটোরিয়া–আইনসভা",
+        "জোহানেসবার্গ–নির্বাহী, ডারবান–আইনসভা",
+        "প্রিটোরিয়া–নির্বাহী, কেপটাউন–আইনসভা",
+        "প্রিটোরিয়া–বিচারিক, ব্লুমফন্টেইন–নির্বাহী"
+      ],
+      "answer": 2,
+      "explanation": "বিচারিক রাজধানী ব্লুমফন্টেইন; জোহানেসবার্গ বাণিজ্যিক কেন্দ্র।"
+    },
+    {
+      "id": "set014-g24",
+      "section": "gk",
+      "sectionLabel": "General Knowledge",
+      "topic": "গণিত/সিরিজ",
+      "question": "ধারাটির পরের সংখ্যা কোনটি? ৩, ৬, ১১, ১৮, ২৭, ?",
+      "options": [
+        "৩৬",
+        "৩৭",
+        "৩৯",
+        "৩৮"
+      ],
+      "answer": 3,
+      "explanation": "পার্থক্য ৩,৫,৭,৯,১১ — তাই ২৭+১১=৩৮।"
+    }
+  ]
+}
