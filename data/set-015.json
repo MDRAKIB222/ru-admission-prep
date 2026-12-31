@@ -1,0 +1,1209 @@
+{
+  "id": "set-015",
+  "number": 15,
+  "title": "Set 015",
+  "dateAdded": "2026-12-31",
+  "secondsPerQuestion": 45,
+  "questions": [
+    {
+      "id": "set015-b01",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘শর্বরী’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "ভোর",
+        "সন্ধ্যা",
+        "দুপুর",
+        "রাত"
+      ],
+      "answer": 3,
+      "explanation": "শর্বরী মানে রাত বা নিশা।"
+    },
+    {
+      "id": "set015-b02",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘কিঙ্কর’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "রাজা",
+        "যোদ্ধা",
+        "ভৃত্য বা সেবক",
+        "পুরোহিত"
+      ],
+      "answer": 2,
+      "explanation": "কিঙ্কর মানে ভৃত্য, চাকর বা সেবক।"
+    },
+    {
+      "id": "set015-b03",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমার্থক শব্দ",
+      "question": "সমার্থক শব্দ: ‘বায়ু’-এর সমার্থক কোনটি?",
+      "options": [
+        "অনিল",
+        "অনল",
+        "পাবক",
+        "শশী"
+      ],
+      "answer": 0,
+      "explanation": "বায়ুর সমার্থক অনিল, সমীর; অনল মানে আগুন — এই জোড়াটা গুলিয়ে যায়।"
+    },
+    {
+      "id": "set015-b04",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিপরীত শব্দ",
+      "question": "বিপরীত শব্দ: ‘স্থাবর’-এর বিপরীত কোনটি?",
+      "options": [
+        "জঙ্গম",
+        "অচল",
+        "স্থির",
+        "দৃঢ়"
+      ],
+      "answer": 0,
+      "explanation": "স্থাবর মানে যা নড়ে না, তার বিপরীত জঙ্গম (যা চলমান)।"
+    },
+    {
+      "id": "set015-b05",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘সপ্তাহ’ কোন সমাস?",
+      "options": [
+        "বহুব্রীহি",
+        "দ্বিগু",
+        "তৎপুরুষ",
+        "কর্মধারয়"
+      ],
+      "answer": 1,
+      "explanation": "সপ্ত অহের (দিনের) সমাহার = সপ্তাহ; সংখ্যাবাচক সমাহার বলে দ্বিগু।"
+    },
+    {
+      "id": "set015-b06",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘মনমাঝি’ কোন সমাস?",
+      "options": [
+        "রূপক কর্মধারয়",
+        "উপমান কর্মধারয়",
+        "মধ্যপদলোপী কর্মধারয়",
+        "বহুব্রীহি"
+      ],
+      "answer": 0,
+      "explanation": "মন রূপ মাঝি = মনমাঝি; অভেদ কল্পনা থাকায় রূপক কর্মধারয়।"
+    },
+    {
+      "id": "set015-b07",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘উচ্ছ্বাস’ শব্দের সন্ধি-বিচ্ছেদ কোনটি?",
+      "options": [
+        "উচ্ + ছ্বাস",
+        "উৎ + শ্বাস",
+        "উদ্ + শ্বাস",
+        "উদ্ + ছাস"
+      ],
+      "answer": 2,
+      "explanation": "উদ্ + শ্বাস = উচ্ছ্বাস; দ্-এর পরে শ থাকায় ধ্বনি বদলে ছ্ছ হয়েছে।"
+    },
+    {
+      "id": "set015-b08",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘নিরীক্ষণ’ শব্দের সন্ধি-বিচ্ছেদ কোনটি?",
+      "options": [
+        "নি + রীক্ষণ",
+        "নিঃ + ঈক্ষণ",
+        "নির্ + ঈক্ষণ",
+        "নিঃ + রীক্ষণ"
+      ],
+      "answer": 1,
+      "explanation": "নিঃ + ঈক্ষণ = নিরীক্ষণ; বিসর্গের জায়গায় র হয়েছে।"
+    },
+    {
+      "id": "set015-b09",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘অগস্ত্য যাত্রা’ বাগধারাটির অর্থ কোনটি?",
+      "options": [
+        "দীর্ঘ ভ্রমণ",
+        "সমুদ্রযাত্রা",
+        "শুভ যাত্রা",
+        "চিরবিদায় বা শেষ বিদায়"
+      ],
+      "answer": 3,
+      "explanation": "অগস্ত্য যাত্রা মানে এমন বিদায় যেখান থেকে আর ফেরা হয় না।"
+    },
+    {
+      "id": "set015-b10",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘তেলা মাথায় তেল দেওয়া’ বাগধারাটির অর্থ কোনটি?",
+      "options": [
+        "ধনীকে আরও ধন দেওয়া",
+        "যত্ন নেওয়া",
+        "তোষামোদ করা",
+        "অপচয় করা"
+      ],
+      "answer": 0,
+      "explanation": "যার আছে তাকেই আরও দেওয়া বোঝাতে এই বাগধারা ব্যবহৃত হয়।"
+    },
+    {
+      "id": "set015-b11",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "শুদ্ধ বানান কোনটি?",
+      "options": [
+        "কৌতুহল",
+        "কৌতূহোল",
+        "কৌতূহল",
+        "কোতূহল"
+      ],
+      "answer": 2,
+      "explanation": "শুদ্ধ বানান কৌতূহল — তূ-তে দীর্ঘ ঊ।"
+    },
+    {
+      "id": "set015-b12",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "শুদ্ধ বানান কোনটি?",
+      "options": [
+        "সমিচীন",
+        "সমীচিন",
+        "শমীচীন",
+        "সমীচীন"
+      ],
+      "answer": 3,
+      "explanation": "শুদ্ধ বানান সমীচীন — মী ও চী দুটোতেই দীর্ঘ ঈ।"
+    },
+    {
+      "id": "set015-b13",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "প্রকৃতি-প্রত্যয়",
+      "question": "‘কর্তব্য’ শব্দে কোন প্রত্যয় যুক্ত হয়েছে?",
+      "options": [
+        "কৃ + তব্য",
+        "কর্ + তব্য",
+        "কৃ + ব্য",
+        "কর্তা + ব্য"
+      ],
+      "answer": 0,
+      "explanation": "কৃ ধাতুর সঙ্গে তব্য প্রত্যয় যোগে কর্তব্য।"
+    },
+    {
+      "id": "set015-b14",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "কারক ও বিভক্তি",
+      "question": "‘তিলে তেল হয়’ — এখানে ‘তিলে’ কোন কারক?",
+      "options": [
+        "করণ কারক",
+        "অপাদান কারক",
+        "অধিকরণ কারক",
+        "কর্ম কারক"
+      ],
+      "answer": 1,
+      "explanation": "তিল থেকে তেল উৎপন্ন হয় — উৎস বোঝালে অপাদান কারক।"
+    },
+    {
+      "id": "set015-b15",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "এক কথায় প্রকাশ",
+      "question": "এক কথায় প্রকাশ: ‘যে উপকারীর উপকার স্বীকার করে’ —",
+      "options": [
+        "কৃতঘ্ন",
+        "কৃতার্থ",
+        "কৃতজ্ঞ",
+        "কৃতী"
+      ],
+      "answer": 2,
+      "explanation": "কৃতজ্ঞ মানে উপকার স্বীকার করে; উল্টোটা কৃতঘ্ন — জোড়াটা মনে রাখো।"
+    },
+    {
+      "id": "set015-b16",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "উপসর্গ",
+      "question": "‘প্রতিদিন’ শব্দে ‘প্রতি’ উপসর্গ কোন অর্থে ব্যবহৃত হয়েছে?",
+      "options": [
+        "বিপরীত",
+        "সাদৃশ্য",
+        "প্রত্যেক",
+        "নিকট"
+      ],
+      "answer": 2,
+      "explanation": "প্রতিদিন = প্রত্যেক দিন; এখানে প্রতি মানে প্রত্যেক।"
+    },
+    {
+      "id": "set015-b17",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "পারিভাষিক শব্দ",
+      "question": "‘Audit’ শব্দের পারিভাষিক রূপ কোনটি?",
+      "options": [
+        "নিরীক্ষা",
+        "হিসাব",
+        "পরিদর্শন",
+        "মূল্যায়ন"
+      ],
+      "answer": 0,
+      "explanation": "Audit-এর পারিভাষিক শব্দ নিরীক্ষা।"
+    },
+    {
+      "id": "set015-b18",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "ধ্বনি ও বর্ণ",
+      "question": "নিচের কোন ধ্বনিটি মহাপ্রাণ?",
+      "options": [
+        "ক",
+        "গ",
+        "ঙ",
+        "খ"
+      ],
+      "answer": 3,
+      "explanation": "খ মহাপ্রাণ ধ্বনি; ক অল্পপ্রাণ, গ ঘোষ অল্পপ্রাণ, ঙ নাসিক্য।"
+    },
+    {
+      "id": "set015-b19",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: অপরিচিতা",
+      "question": "‘অপরিচিতা’ গল্পে অনুপম কল্যাণীকে প্রথম কোথায় দেখেছিল?",
+      "options": [
+        "কানপুর স্টেশনে",
+        "শিয়ালদহ স্টেশনে",
+        "কলকাতার বাড়িতে",
+        "ট্রেনের কামরায় বসে গল্প করে"
+      ],
+      "answer": 0,
+      "explanation": "বিয়ের যৌতুক-কাণ্ডের পর অনুপম কল্যাণীকে কানপুর স্টেশনে মায়ের সঙ্গে তীর্থযাত্রায় দেখে।"
+    },
+    {
+      "id": "set015-b20",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: বিলাসী",
+      "question": "‘বিলাসী’ গল্পে বিলাসী কোন জাতির মেয়ে ছিল?",
+      "options": [
+        "কায়স্থ",
+        "ব্রাহ্মণ",
+        "মালো (সাপুড়ে)",
+        "জেলে-মাঝি"
+      ],
+      "answer": 2,
+      "explanation": "বিলাসী মালো জাতির সাপুড়ের মেয়ে; জাতের বাধাই গল্পের কেন্দ্রীয় টানাপোড়েন।"
+    },
+    {
+      "id": "set015-b21",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: আমার পথ",
+      "question": "‘আমার পথ’ প্রবন্ধে নজরুল কাকে নিজের গুরু বলে মানেন?",
+      "options": [
+        "সমাজকে",
+        "সত্যকে",
+        "ধর্মগুরুকে",
+        "রাজনৈতিক নেতাকে"
+      ],
+      "answer": 1,
+      "explanation": "নজরুল বলেন তাঁর গুরু সত্য; সত্যের পথই তাঁর পথ।"
+    },
+    {
+      "id": "set015-b22",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: মানব-কল্যাণ",
+      "question": "‘মানব-কল্যাণ’ প্রবন্ধে আবুল ফজল মূলত কোন বিষয়ের ওপর জোর দিয়েছেন?",
+      "options": [
+        "ব্যক্তিগত দানের ওপর",
+        "ধর্মীয় আচারের ওপর",
+        "শিল্প-সাহিত্যের ওপর",
+        "রাষ্ট্রের কল্যাণমূলক ভূমিকার ওপর"
+      ],
+      "answer": 3,
+      "explanation": "প্রবন্ধে মানবকল্যাণে রাষ্ট্রের সক্রিয় কল্যাণমূলক ভূমিকার কথা বলা হয়েছে।"
+    },
+    {
+      "id": "set015-b23",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: পদ্মা নদীর মাঝি",
+      "question": "‘পদ্মা নদীর মাঝি’ উপন্যাসে কুবেরের স্ত্রীর নাম কী?",
+      "options": [
+        "মালা",
+        "কপিলা",
+        "বাসন্তী",
+        "শশী"
+      ],
+      "answer": 0,
+      "explanation": "কুবেরের স্ত্রী মালা; কপিলা তার শ্যালিকা, যাকে নিয়ে টানাপোড়েন।"
+    },
+    {
+      "id": "set015-b24",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: রেইনকোট",
+      "question": "‘রেইনকোট’ গল্পে নুরুল হুদা পেশায় কী ছিলেন?",
+      "options": [
+        "সাংবাদিক",
+        "ডাক্তার",
+        "কলেজের শিক্ষক",
+        "সরকারি কর্মকর্তা"
+      ],
+      "answer": 2,
+      "explanation": "নুরুল হুদা ঢাকার একটি কলেজের রসায়নের শিক্ষক ছিলেন।"
+    },
+    {
+      "id": "set015-b25",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: নেকলেস",
+      "question": "‘নেকলেস’ গল্পে মাতিলদা হারটি কার কাছ থেকে ধার নিয়েছিল?",
+      "options": [
+        "স্বামীর অফিস থেকে",
+        "মাদাম ফরেস্টিয়ারের কাছ থেকে",
+        "গহনার দোকান থেকে",
+        "মায়ের কাছ থেকে"
+      ],
+      "answer": 1,
+      "explanation": "বান্ধবী মাদাম ফরেস্টিয়ারের কাছ থেকে ধার নেওয়া হার হারিয়েই তাদের দুর্দশা শুরু হয়।"
+    },
+    {
+      "id": "set015-b26",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: বিদ্রোহী",
+      "question": "‘বিদ্রোহী’ কবিতাটি প্রথম কোন পত্রিকায় প্রকাশিত হয়?",
+      "options": [
+        "ধূমকেতু",
+        "বিজলী",
+        "সবুজপত্র",
+        "ভারতী"
+      ],
+      "answer": 1,
+      "explanation": "বিদ্রোহী প্রথম প্রকাশিত হয় ১৯২২ সালে বিজলী পত্রিকায়; পরে অগ্নিবীণা কাব্যে স্থান পায়।"
+    },
+    {
+      "id": "set015-b27",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: সোনার তরী",
+      "question": "‘সোনার তরী’ কবিতায় তরীতে কী তোলা হয়, কিন্তু কবিকে নেওয়া হয় না?",
+      "options": [
+        "কবির পাণ্ডুলিপি",
+        "সোনার ধান (কর্মফল)",
+        "কবির ধনসম্পদ",
+        "কবির স্মৃতি"
+      ],
+      "answer": 1,
+      "explanation": "তরীতে কবির সোনার ধান অর্থাৎ জীবনের কর্মফল তোলা হয়, কবি নিজে ঠাঁই পান না।"
+    },
+    {
+      "id": "set015-b28",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: আঠারো বছর বয়স",
+      "question": "‘এ বয়স জানে রক্তদানের পুণ্য’ — এখানে কোন ভাব প্রকাশ পেয়েছে?",
+      "options": [
+        "ভয়ের ভাব",
+        "অলসতার ভাব",
+        "বিলাসের ভাব",
+        "আত্মত্যাগের মহিমা"
+      ],
+      "answer": 3,
+      "explanation": "আঠারো বছর বয়সের আত্মত্যাগ ও দেশের জন্য রক্তদানকে পুণ্য বলা হয়েছে।"
+    },
+    {
+      "id": "set015-e01",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: A small boat library now visits the char villages of the Jamuna every week. It carries about two thousand books, mostly storybooks and textbooks. Children wait on the bank with their old books to exchange. The librarian says reading scores in these villages have improved since the boat began its rounds, though he admits the boat cannot reach every char in the rainy season.\n\nWhat is the main idea of the passage?",
+      "options": [
+        "Boats are the best transport on the Jamuna",
+        "Children dislike textbooks",
+        "A boat library is improving reading in river villages",
+        "The rainy season stops all travel"
+      ],
+      "answer": 2,
+      "explanation": "The passage centres on the boat library and its effect on reading."
+    },
+    {
+      "id": "set015-e02",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (same boat library): Why do the children wait on the bank?",
+      "options": [
+        "To catch fish",
+        "To meet the librarian's family",
+        "To board the boat for school",
+        "To exchange their old books for new ones"
+      ],
+      "answer": 3,
+      "explanation": "They wait with old books to exchange them."
+    },
+    {
+      "id": "set015-e03",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (same boat library): The word 'rounds' in the passage is closest in meaning to —",
+      "options": [
+        "circles",
+        "arguments",
+        "regular visits",
+        "journeys abroad"
+      ],
+      "answer": 2,
+      "explanation": "Rounds here means regular scheduled visits."
+    },
+    {
+      "id": "set015-e04",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (same boat library): Which of the following is NOT mentioned as a limitation?",
+      "options": [
+        "The boat cannot reach every char in the rainy season",
+        "Some villages are missed",
+        "Rainy-season access is difficult",
+        "The books are too difficult for children"
+      ],
+      "answer": 3,
+      "explanation": "Difficulty of the books is never mentioned; rainy-season access is the stated limit."
+    },
+    {
+      "id": "set015-e05",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "Choose the correct indirect speech: He said, “I have been waiting since morning.”",
+      "options": [
+        "He said that he has been waiting since morning.",
+        "He said that he had been waiting since morning.",
+        "He said that he is waiting since morning.",
+        "He said that I had been waiting since morning."
+      ],
+      "answer": 1,
+      "explanation": "Present perfect continuous becomes past perfect continuous, and I becomes he."
+    },
+    {
+      "id": "set015-e06",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "Choose the correct indirect speech: She said, “What a pity!”",
+      "options": [
+        "She exclaimed that what a pity it is.",
+        "She exclaimed that it was a great pity.",
+        "She said that what a pity.",
+        "She exclaimed that it is a great pity."
+      ],
+      "answer": 1,
+      "explanation": "An exclamatory sentence is reported with exclaimed that and the tense shifts back."
+    },
+    {
+      "id": "set015-e07",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "The jury ___ given its verdict unanimously.",
+      "options": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "answer": 1,
+      "explanation": "When the jury acts as one unit (its verdict), a singular verb is used."
+    },
+    {
+      "id": "set015-e08",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "Physics ___ my favourite subject.",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "have been"
+      ],
+      "answer": 1,
+      "explanation": "Subjects ending in -ics like physics take a singular verb."
+    },
+    {
+      "id": "set015-e09",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "If you had informed me earlier, I ___ you.",
+      "options": [
+        "will help",
+        "would have helped",
+        "would help",
+        "helped"
+      ],
+      "answer": 1,
+      "explanation": "Third conditional: If + past perfect, would have + past participle."
+    },
+    {
+      "id": "set015-e10",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "He must ___ the news already; he looks so calm.",
+      "options": [
+        "hear",
+        "hearing",
+        "have heard",
+        "heard"
+      ],
+      "answer": 2,
+      "explanation": "Must have + past participle expresses a confident deduction about the past."
+    },
+    {
+      "id": "set015-e11",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "She avoided ___ him after the quarrel.",
+      "options": [
+        "meeting",
+        "to meet",
+        "meet",
+        "met"
+      ],
+      "answer": 0,
+      "explanation": "Avoid is followed by a gerund (verb + ing)."
+    },
+    {
+      "id": "set015-e12",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "He is blind ___ his son's faults.",
+      "options": [
+        "to",
+        "for",
+        "with",
+        "at"
+      ],
+      "answer": 0,
+      "explanation": "Blind to means unwilling to notice; blind in one eye is different."
+    },
+    {
+      "id": "set015-e13",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "The poor man was deprived ___ his rights.",
+      "options": [
+        "from",
+        "with",
+        "by",
+        "of"
+      ],
+      "answer": 3,
+      "explanation": "Deprived of is the fixed collocation."
+    },
+    {
+      "id": "set015-e14",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms in context",
+      "question": "By mentioning the surprise party in front of her, he let the cat out of the bag. This means he —",
+      "options": [
+        "started a quarrel",
+        "made a joke",
+        "revealed the secret",
+        "lost his temper"
+      ],
+      "answer": 2,
+      "explanation": "Let the cat out of the bag means to reveal a secret carelessly."
+    },
+    {
+      "id": "set015-e15",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms in context",
+      "question": "Their quarrel over a missing pen was a storm in a teacup. This means —",
+      "options": [
+        "a big fuss over a trivial matter",
+        "a violent fight",
+        "a sudden disaster",
+        "a long-standing enmity"
+      ],
+      "answer": 0,
+      "explanation": "A storm in a teacup is great excitement over something unimportant."
+    },
+    {
+      "id": "set015-e16",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Synonym",
+      "question": "Synonym: The guard remained vigilant all night. 'Vigilant' means —",
+      "options": [
+        "sleepy",
+        "watchful",
+        "careless",
+        "silent"
+      ],
+      "answer": 1,
+      "explanation": "Vigilant means watchful and alert."
+    },
+    {
+      "id": "set015-e17",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Antonym",
+      "question": "Antonym: Despite his success, he remained humble. The opposite of 'humble' here is —",
+      "options": [
+        "arrogant",
+        "modest",
+        "polite",
+        "simple"
+      ],
+      "answer": 0,
+      "explanation": "Humble (modest) is opposite to arrogant."
+    },
+    {
+      "id": "set015-e18",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Voice",
+      "question": "Choose the correct passive voice: They elected him captain.",
+      "options": [
+        "He is elected captain by them yesterday.",
+        "He was elect captain.",
+        "Captain was elected by him.",
+        "He was elected captain."
+      ],
+      "answer": 3,
+      "explanation": "Object him becomes subject; was elected + complement captain."
+    },
+    {
+      "id": "set015-e19",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Spelling",
+      "question": "Choose the correct spelling:",
+      "options": [
+        "embarassment",
+        "embarrassement",
+        "embarasment",
+        "embarrassment"
+      ],
+      "answer": 3,
+      "explanation": "Embarrassment has double r and double s."
+    },
+    {
+      "id": "set015-e20",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Never I have seen such a sight.",
+        "Never have I seen such a sight.",
+        "Never have seen I such a sight.",
+        "Never I seen such a sight."
+      ],
+      "answer": 1,
+      "explanation": "After Never at the start, the auxiliary comes before the subject (inversion)."
+    },
+    {
+      "id": "set015-e21",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "'He is too weak to walk' means —",
+      "options": [
+        "He is so weak that he can walk.",
+        "He is weak enough to walk.",
+        "He is too weak that he walks.",
+        "He is so weak that he cannot walk."
+      ],
+      "answer": 3,
+      "explanation": "Too...to = so...that + cannot."
+    },
+    {
+      "id": "set015-e22",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct sentence",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "This is between you and I.",
+        "This is between I and you.",
+        "This is between you and me.",
+        "This is among you and me."
+      ],
+      "answer": 2,
+      "explanation": "After a preposition, use the object form me, not I."
+    },
+    {
+      "id": "set015-e23",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "One-word substitution",
+      "question": "One who cannot sleep at night is called an —",
+      "options": [
+        "insomniac",
+        "insomniac person",
+        "somnambulist",
+        "hypochondriac"
+      ],
+      "answer": 0,
+      "explanation": "An insomniac suffers from insomnia; a somnambulist walks in sleep."
+    },
+    {
+      "id": "set015-e24",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Tag question",
+      "question": "There is a book on the table, ___?",
+      "options": [
+        "isn't it",
+        "is there",
+        "isn't there",
+        "aren't there"
+      ],
+      "answer": 2,
+      "explanation": "With there is, the tag is isn't there."
+    },
+    {
+      "id": "set015-e25",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Phrasal verbs",
+      "question": "The police will look into the matter. 'Look into' means —",
+      "options": [
+        "watch carefully",
+        "ignore",
+        "search for a lost item",
+        "investigate"
+      ],
+      "answer": 3,
+      "explanation": "Look into means to investigate."
+    },
+    {
+      "id": "set015-e26",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Articles",
+      "question": "She plays ___ violin very well.",
+      "options": [
+        "the",
+        "a",
+        "an",
+        "no article"
+      ],
+      "answer": 0,
+      "explanation": "Musical instruments take the: play the violin."
+    },
+    {
+      "id": "set015-e27",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Degree",
+      "question": "Choose the correct superlative form: No other metal is as useful as iron.",
+      "options": [
+        "Iron is more useful of all metals.",
+        "Iron is the most useful of all metals.",
+        "Iron is the usefulest metal.",
+        "Iron is most useful than all metals."
+      ],
+      "answer": 1,
+      "explanation": "No other...as (positive) becomes the most...of all (superlative)."
+    },
+    {
+      "id": "set015-e28",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Dictionary order",
+      "question": "Which is the correct dictionary order?",
+      "options": [
+        "bright, bridge, bring, brilliant",
+        "bridge, brilliant, bright, bring",
+        "bridge, bright, brilliant, bring",
+        "bring, brilliant, bright, bridge"
+      ],
+      "answer": 2,
+      "explanation": "Compare letter by letter: brid- < brigh- < bril- < brin-."
+    },
+    {
+      "id": "set015-g01",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "জিয়াউর রহমান মুক্তিযুদ্ধে কোন বীরত্বসূচক খেতাব পেয়েছিলেন?",
+      "options": [
+        "বীর শ্রেষ্ঠ",
+        "বীর বিক্রম",
+        "বীর প্রতীক",
+        "বীর উত্তম"
+      ],
+      "answer": 3,
+      "explanation": "জিয়াউর রহমান বীর উত্তম খেতাবপ্রাপ্ত; বীর শ্রেষ্ঠ মাত্র সাতজন।"
+    },
+    {
+      "id": "set015-g02",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ইতিহাস",
+      "question": "জিয়াউর রহমান রাষ্ট্রপতি নির্বাচনে জয়ী হন কোন সালে? (গণভোট হয়েছিল ১৯৭৭ সালে)",
+      "options": [
+        "১৯৭৮",
+        "১৯৭৭",
+        "১৯৭৯",
+        "১৯৭৬"
+      ],
+      "answer": 0,
+      "explanation": "৩০ মে ১৯৭৭ গণভোট, আর রাষ্ট্রপতি নির্বাচন ৩ জুন ১৯৭৮ — জোড়াটা গুলিয়ে যায়।"
+    },
+    {
+      "id": "set015-g03",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "ভাষা আন্দোলন",
+      "question": "ভাষা শহীদ আবদুস সালাম পেশায় কী ছিলেন?",
+      "options": [
+        "ছাত্র",
+        "শিক্ষক",
+        "পিয়ন",
+        "সাংবাদিক"
+      ],
+      "answer": 2,
+      "explanation": "আবদুস সালাম ছিলেন শিল্প দপ্তরের পিয়ন; বরকত ছিলেন বিশ্ববিদ্যালয়ের ছাত্র।"
+    },
+    {
+      "id": "set015-g04",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংবিধান",
+      "question": "বাংলাদেশের সংবিধানের কোন অনুচ্ছেদে রাষ্ট্রপতির ক্ষমা প্রদর্শনের ক্ষমতার কথা বলা হয়েছে?",
+      "options": [
+        "৪৮ নম্বর অনুচ্ছেদ",
+        "৪৯ নম্বর অনুচ্ছেদ",
+        "৫০ নম্বর অনুচ্ছেদ",
+        "৫৬ নম্বর অনুচ্ছেদ"
+      ],
+      "answer": 1,
+      "explanation": "অনুচ্ছেদ ৪৯ = রাষ্ট্রপতির ক্ষমা; ৪৮ = রাষ্ট্রপতির পদ, ৫৬ = প্রধানমন্ত্রী নিয়োগ।"
+    },
+    {
+      "id": "set015-g05",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংবিধান",
+      "question": "তত্ত্বাবধায়ক সরকার ব্যবস্থা কোন সংশোধনীর মাধ্যমে সংবিধানে যুক্ত হয়েছিল?",
+      "options": [
+        "দ্বাদশ সংশোধনী (১৯৯১)",
+        "চতুর্দশ সংশোধনী (২০০৪)",
+        "ত্রয়োদশ সংশোধনী (১৯৯৬)",
+        "পঞ্চদশ সংশোধনী (২০১১)"
+      ],
+      "answer": 2,
+      "explanation": "ত্রয়োদশ সংশোধনীতে (১৯৯৬) তত্ত্বাবধায়ক সরকার আসে; দ্বাদশে সংসদীয় ব্যবস্থা ফেরে।"
+    },
+    {
+      "id": "set015-g06",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংবিধান",
+      "question": "বাংলাদেশের সংবিধান কার্যকর হয় কবে?",
+      "options": [
+        "৪ নভেম্বর ১৯৭২",
+        "২৬ মার্চ ১৯৭২",
+        "১৬ ডিসেম্বর ১৯৭২",
+        "১০ জানুয়ারি ১৯৭৩"
+      ],
+      "answer": 2,
+      "explanation": "সংবিধান গৃহীত হয় ৪ নভেম্বর ১৯৭২, কার্যকর হয় ১৬ ডিসেম্বর ১৯৭২।"
+    },
+    {
+      "id": "set015-g07",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ভূগোল",
+      "question": "কাপ্তাই হ্রদ কোন জেলায় অবস্থিত?",
+      "options": [
+        "রাঙামাটি",
+        "বান্দরবান",
+        "খাগড়াছড়ি",
+        "চট্টগ্রাম"
+      ],
+      "answer": 0,
+      "explanation": "কাপ্তাই হ্রদ রাঙামাটিতে; এটি মানুষের তৈরি হ্রদ, কর্ণফুলী নদীর ওপর বাঁধ দিয়ে তৈরি।"
+    },
+    {
+      "id": "set015-g08",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ভূগোল",
+      "question": "বাংলাদেশের জাতীয় পতাকার দৈর্ঘ্য ও প্রস্থের অনুপাত কত?",
+      "options": [
+        "১০ : ৬",
+        "১০ : ৭",
+        "৩ : ২",
+        "৫ : ৩"
+      ],
+      "answer": 0,
+      "explanation": "পতাকার অনুপাত দৈর্ঘ্য : প্রস্থ = ১০ : ৬।"
+    },
+    {
+      "id": "set015-g09",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল: গ্রহ",
+      "question": "সৌরজগতের সবচেয়ে গরম গ্রহ ও সবচেয়ে বড় গ্রহ যথাক্রমে কোন দুটি?",
+      "options": [
+        "বুধ ও শনি",
+        "মঙ্গল ও বৃহস্পতি",
+        "শুক্র ও শনি",
+        "শুক্র ও বৃহস্পতি"
+      ],
+      "answer": 3,
+      "explanation": "শুক্র সবচেয়ে গরম, বৃহস্পতি সবচেয়ে বড়, বুধ সূর্যের সবচেয়ে কাছে ও সবচেয়ে ছোট।"
+    },
+    {
+      "id": "set015-g10",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল: রাজধানী",
+      "question": "নেদারল্যান্ডসের রাজধানী ও সরকারের আসন যথাক্রমে কোন দুটি শহর?",
+      "options": [
+        "আমস্টারডাম ও দ্য হেগ",
+        "দ্য হেগ ও আমস্টারডাম",
+        "রটারডাম ও আমস্টারডাম",
+        "আমস্টারডাম ও রটারডাম"
+      ],
+      "answer": 0,
+      "explanation": "রাজধানী আমস্টারডাম, কিন্তু সরকার ও আন্তর্জাতিক আদালত দ্য হেগে।"
+    },
+    {
+      "id": "set015-g11",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল: জলপ্রপাত",
+      "question": "ভিক্টোরিয়া জলপ্রপাত কোন দুটি দেশের সীমান্তে অবস্থিত?",
+      "options": [
+        "কেনিয়া ও তানজানিয়া",
+        "দক্ষিণ আফ্রিকা ও নামিবিয়া",
+        "জাম্বিয়া ও জিম্বাবুয়ে",
+        "জাম্বিয়া ও মোজাম্বিক"
+      ],
+      "answer": 2,
+      "explanation": "ভিক্টোরিয়া জলপ্রপাত জাম্বেজি নদীর ওপর, জাম্বিয়া–জিম্বাবুয়ে সীমান্তে।"
+    },
+    {
+      "id": "set015-g12",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "আন্তর্জাতিক সংস্থা",
+      "question": "ইন্টারপোলের (Interpol) সদর দপ্তর কোথায়?",
+      "options": [
+        "প্যারিস, ফ্রান্স",
+        "জেনেভা, সুইজারল্যান্ড",
+        "লিয়ঁ, ফ্রান্স",
+        "ভিয়েনা, অস্ট্রিয়া"
+      ],
+      "answer": 2,
+      "explanation": "ইন্টারপোলের সদর দপ্তর ফ্রান্সের লিয়ঁ শহরে, প্যারিসে নয়।"
+    },
+    {
+      "id": "set015-g13",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব মুদ্রা",
+      "question": "দক্ষিণ আফ্রিকার মুদ্রার নাম কী?",
+      "options": [
+        "পেসো",
+        "দিনার",
+        "ক্রোনা",
+        "র‍্যান্ড (Rand)"
+      ],
+      "answer": 3,
+      "explanation": "দক্ষিণ আফ্রিকার মুদ্রা র‍্যান্ড।"
+    },
+    {
+      "id": "set015-g14",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিজ্ঞান",
+      "question": "সূর্যের শক্তির মূল উৎস কোনটি?",
+      "options": [
+        "নিউক্লীয় ফিশন",
+        "নিউক্লীয় ফিউশন",
+        "রাসায়নিক দহন",
+        "মহাকর্ষীয় সংকোচন"
+      ],
+      "answer": 1,
+      "explanation": "সূর্যে হাইড্রোজেন নিউক্লিয়াস মিলে হিলিয়াম হয় — এই ফিউশন থেকেই শক্তি আসে।"
+    },
+    {
+      "id": "set015-g15",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "ICT",
+      "question": "‘Bluetooth’ নামটি এসেছে কার নাম থেকে?",
+      "options": [
+        "একজন বিজ্ঞানীর নাম থেকে",
+        "একটি নীল দাঁতের আকৃতির চিপ থেকে",
+        "একটি কোম্পানির নাম থেকে",
+        "ডেনমার্কের রাজা হারাল্ড ব্লুটুথের নাম থেকে"
+      ],
+      "answer": 3,
+      "explanation": "একাদশ শতকের ডেনিশ রাজা হারাল্ড ব্লুটুথের নামে এই প্রযুক্তির নাম রাখা হয়।"
+    },
+    {
+      "id": "set015-g16",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "প্রাচীন বাংলা",
+      "question": "উয়ারী-বটেশ্বর প্রাচীন নগরী কোন জেলায় অবস্থিত?",
+      "options": [
+        "নরসিংদী",
+        "কুমিল্লা",
+        "বগুড়া",
+        "নওগাঁ"
+      ],
+      "answer": 0,
+      "explanation": "উয়ারী-বটেশ্বর নরসিংদীতে; ময়নামতি কুমিল্লায়, মহাস্থানগড় বগুড়ায়।"
+    },
+    {
+      "id": "set015-g17",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "খেলাধুলা",
+      "question": "ফিফা (FIFA) প্রতিষ্ঠিত হয় কবে?",
+      "options": [
+        "১৯০৪ সালে, প্যারিসে",
+        "১৯৩০ সালে, উরুগুয়েতে",
+        "১৮৯৬ সালে, এথেন্সে",
+        "১৯২৪ সালে, জুরিখে"
+      ],
+      "answer": 0,
+      "explanation": "ফিফা প্রতিষ্ঠা ১৯০৪ প্যারিসে; প্রথম বিশ্বকাপ ১৯৩০ উরুগুয়েতে — জোড়াটা গুলিয়ে যায়।"
+    },
+    {
+      "id": "set015-g18",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "অর্থনীতি",
+      "question": "মুদ্রাস্ফীতি নিয়ন্ত্রণে কেন্দ্রীয় ব্যাংক সাধারণত কী করে?",
+      "options": [
+        "সুদের হার কমায়",
+        "বেশি টাকা ছাপে",
+        "কর কমায়",
+        "সুদের হার বাড়ায়"
+      ],
+      "answer": 3,
+      "explanation": "সুদের হার বাড়ালে ঋণ ব্যয়বহুল হয়, চাহিদা কমে, মুদ্রাস্ফীতি নিয়ন্ত্রণে আসে।"
+    },
+    {
+      "id": "set015-g19",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "শিক্ষা প্রতিষ্ঠান",
+      "question": "চট্টগ্রাম বিশ্ববিদ্যালয় প্রতিষ্ঠিত হয় কোন সালে?",
+      "options": [
+        "১৯৫৩",
+        "১৯৭০",
+        "১৯২১",
+        "১৯৬৬"
+      ],
+      "answer": 3,
+      "explanation": "চট্টগ্রাম বিশ্ববিদ্যালয় ১৯৬৬; ঢাকা ১৯২১, রাজশাহী ১৯৫৩, জাহাঙ্গীরনগর ১৯৭০।"
+    },
+    {
+      "id": "set015-g20",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ইতিহাস",
+      "question": "সোভিয়েত ইউনিয়ন বিলুপ্ত হয় কোন সালে?",
+      "options": [
+        "১৯৮৯",
+        "১৯৯১",
+        "১৯৯৩",
+        "১৯৮৫"
+      ],
+      "answer": 1,
+      "explanation": "১৯৯১ সালের ডিসেম্বরে সোভিয়েত ইউনিয়ন বিলুপ্ত হয়; বার্লিন প্রাচীর ভাঙে ১৯৮৯ সালে।"
+    },
+    {
+      "id": "set015-g21",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "পুরস্কার",
+      "question": "বাংলাদেশে জাতীয় চলচ্চিত্র পুরস্কার প্রবর্তিত হয় কোন সালে?",
+      "options": [
+        "১৯৭৬",
+        "১৯৭৫",
+        "১৯৭৭",
+        "১৯৮০"
+      ],
+      "answer": 1,
+      "explanation": "জাতীয় চলচ্চিত্র পুরস্কার প্রবর্তন ১৯৭৫; একুশে পদক ১৯৭৬, স্বাধীনতা পুরস্কার ১৯৭৭।"
+    },
+    {
+      "id": "set015-g22",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের অবকাঠামো",
+      "question": "বঙ্গবন্ধু সেতু (যমুনা সেতু) উদ্বোধন করা হয় কোন সালে?",
+      "options": [
+        "১৯৯৬",
+        "১৯৯৮",
+        "২০০১",
+        "২০২২"
+      ],
+      "answer": 1,
+      "explanation": "বঙ্গবন্ধু সেতু উদ্বোধন ২৩ জুন ১৯৯৮; পদ্মা সেতু ২৫ জুন ২০২২।"
+    },
+    {
+      "id": "set015-g23",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল",
+      "question": "আন্তর্জাতিক তারিখ রেখা মোটামুটি কোন দ্রাঘিমা বরাবর গেছে?",
+      "options": [
+        "০° দ্রাঘিমা",
+        "৯০° পূর্ব দ্রাঘিমা",
+        "৯০° পশ্চিম দ্রাঘিমা",
+        "১৮০° দ্রাঘিমা"
+      ],
+      "answer": 3,
+      "explanation": "আন্তর্জাতিক তারিখ রেখা ১৮০° দ্রাঘিমা বরাবর; ০° হলো গ্রিনিচ রেখা।"
+    },
+    {
+      "id": "set015-g24",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "গণিত সিরিজ",
+      "question": "সিরিজটির পরের সংখ্যা কত? ৩, ৫, ৯, ১৭, ৩৩, ?",
+      "options": [
+        "৪৯",
+        "৫৭",
+        "৬৫",
+        "৬৬"
+      ],
+      "answer": 2,
+      "explanation": "পার্থক্য দ্বিগুণ হচ্ছে: ২, ৪, ৮, ১৬, তাই পরের পার্থক্য ৩২; ৩৩ + ৩২ = ৬৫।"
+    }
+  ]
+}
