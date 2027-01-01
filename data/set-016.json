@@ -1,0 +1,1209 @@
+{
+  "id": "set-016",
+  "number": 16,
+  "title": "Set 016",
+  "dateAdded": "2027-01-01",
+  "secondsPerQuestion": 45,
+  "questions": [
+    {
+      "id": "set016-b01",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘অভীক’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "ভীতু",
+        "নির্ভীক",
+        "সৈন্যদল",
+        "অভিনেতা"
+      ],
+      "answer": 1,
+      "explanation": "অভীক = নির্ভীক; ‘অনীক’ মানে সৈন্য — বানান কাছাকাছি হলেও অর্থ আলাদা।"
+    },
+    {
+      "id": "set016-b02",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘শকট’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "গরুর গাড়ি",
+        "শকুন",
+        "শিকড়",
+        "শাখা"
+      ],
+      "answer": 0,
+      "explanation": "শকট = গরুর গাড়ি/যানবাহন।"
+    },
+    {
+      "id": "set016-b03",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমার্থক শব্দ",
+      "question": "সমার্থক শব্দ: ‘সমুদ্র’-এর সমার্থক কোনটি?",
+      "options": [
+        "রত্নাকর",
+        "গিরি",
+        "হ্রদ",
+        "নদী"
+      ],
+      "answer": 0,
+      "explanation": "সমুদ্রের সমার্থক: রত্নাকর, সাগর, জলধি, অর্ণব।"
+    },
+    {
+      "id": "set016-b04",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিপরীত শব্দ",
+      "question": "বিপরীত শব্দ: ‘উত্থান’-এর বিপরীত কোনটি?",
+      "options": [
+        "উন্নতি",
+        "আরোহণ",
+        "উদয়",
+        "পতন"
+      ],
+      "answer": 3,
+      "explanation": "উত্থান (ওপরে ওঠা) ↔ পতন (নিচে নামা)।"
+    },
+    {
+      "id": "set016-b05",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘দেশান্তর’ কোন সমাস?",
+      "options": [
+        "নিত্য সমাস",
+        "দ্বন্দ্ব",
+        "কর্মধারয়",
+        "বহুব্রীহি"
+      ],
+      "answer": 0,
+      "explanation": "দেশান্তর = অন্য দেশ — ব্যাসবাক্যে ‘অন্য’ আসে বলে নিত্য সমাস।"
+    },
+    {
+      "id": "set016-b06",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘করপল্লব’ কোন সমাস?",
+      "options": [
+        "উপমিত কর্মধারয়",
+        "রূপক কর্মধারয়",
+        "বহুব্রীহি",
+        "দ্বিগু"
+      ],
+      "answer": 0,
+      "explanation": "করপল্লব = কর পল্লবের ন্যায় — উপমেয় ও উপমানের তুলনায় উপমিত কর্মধারয়।"
+    },
+    {
+      "id": "set016-b07",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘ষড়ঋতু’ শব্দের সন্ধি-বিচ্ছেদ কোনটি?",
+      "options": [
+        "ষড় + ঋতু",
+        "ষ + ড়ঋতু",
+        "ষট্ + ঋতু",
+        "ষড়ঋ + তু"
+      ],
+      "answer": 2,
+      "explanation": "ষড়ঋতু = ষট্ + ঋতু (ব্যঞ্জন সন্ধি)।"
+    },
+    {
+      "id": "set016-b08",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘পাবক’ শব্দের সন্ধি-বিচ্ছেদ কোনটি?",
+      "options": [
+        "পা + বক",
+        "পব + অক",
+        "পাব + ক",
+        "পৌ + অক"
+      ],
+      "answer": 3,
+      "explanation": "পাবক = পৌ + অক; ঔ-কারের পরে স্বরধ্বনি এলে ‘আব’ হয়।"
+    },
+    {
+      "id": "set016-b09",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘ঢেঁকি স্বর্গে গেলেও ধান ভানে’ বাগধারাটির অর্থ কোনটি?",
+      "options": [
+        "অভ্যাস সহজে বদলায় না",
+        "স্বর্গে গেলেও কাজ থাকে",
+        "পরিশ্রমী মানুষ সর্বত্র সফল",
+        "ভাগ্য বদলালেও দুঃখ যায় না"
+      ],
+      "answer": 0,
+      "explanation": "অর্থ: মানুষের স্বভাব/অভ্যাস পরিবেশ বদলালেও বদলায় না।"
+    },
+    {
+      "id": "set016-b10",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘গোবর গণেশ’ বাগধারাটির অর্থ কোনটি?",
+      "options": [
+        "পূজার উপকরণ",
+        "মূর্খ ও অকর্মণ্য ব্যক্তি",
+        "অত্যন্ত বুদ্ধিমান",
+        "সৌভাগ্যবান ব্যক্তি"
+      ],
+      "answer": 1,
+      "explanation": "গোবর গণেশ = মূর্খ, অকর্মণ্য লোক।"
+    },
+    {
+      "id": "set016-b11",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "শুদ্ধ বানান কোনটি?",
+      "options": [
+        "ঐশ্বর্জ",
+        "ঐশ্বর্য্য",
+        "ঐশ্বয্য",
+        "ঐশ্বর্য"
+      ],
+      "answer": 3,
+      "explanation": "শুদ্ধ রূপ ‘ঐশ্বর্য’।"
+    },
+    {
+      "id": "set016-b12",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "শুদ্ধ বানান কোনটি?",
+      "options": [
+        "সত্ব",
+        "স্বত্ব",
+        "স্বত্ত",
+        "সত্ত্ব"
+      ],
+      "answer": 1,
+      "explanation": "শুদ্ধ রূপ ‘স্বত্ব’ (অধিকার/মালিকানা)।"
+    },
+    {
+      "id": "set016-b13",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "প্রকৃতি-প্রত্যয়",
+      "question": "‘দর্শক’ শব্দে কোন প্রত্যয় যুক্ত হয়েছে?",
+      "options": [
+        "তৃচ্",
+        "ণক",
+        "অন",
+        "যৎ"
+      ],
+      "answer": 1,
+      "explanation": "দর্শক = √দৃশ্ + ণক (কৃৎ প্রত্যয়)।"
+    },
+    {
+      "id": "set016-b14",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "কারক ও বিভক্তি",
+      "question": "‘সে কানে কম শোনে’ — এখানে ‘কানে’ কোন কারক?",
+      "options": [
+        "অধিকরণ",
+        "সম্প্রদান",
+        "করণ",
+        "অপাদান"
+      ],
+      "answer": 2,
+      "explanation": "কান দিয়ে শোনা হয় — উপায়/মাধ্যম বলে করণ কারক।"
+    },
+    {
+      "id": "set016-b15",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "এক কথায় প্রকাশ",
+      "question": "এক কথায় প্রকাশ: ‘যে নারী প্রিয় কথা বলে’ —",
+      "options": [
+        "প্রিয়দর্শিনী",
+        "মধুরভাষিণী",
+        "প্রিয়ংবদা",
+        "সুমধুরা"
+      ],
+      "answer": 2,
+      "explanation": "প্রিয় কথা বলে যে নারী = প্রিয়ংবদা।"
+    },
+    {
+      "id": "set016-b16",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "উপসর্গ",
+      "question": "‘পরাজয়’ শব্দে ‘পরা’ উপসর্গ কোন অর্থে ব্যবহৃত হয়েছে?",
+      "options": [
+        "আধিক্য",
+        "সামীপ্য",
+        "বিপরীত",
+        "অভাব"
+      ],
+      "answer": 2,
+      "explanation": "জয়ের বিপরীত পরাজয় — ‘পরা’ এখানে বিপরীত অর্থে।"
+    },
+    {
+      "id": "set016-b17",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "পারিভাষিক শব্দ",
+      "question": "‘Revenue’ শব্দের পারিভাষিক রূপ কোনটি?",
+      "options": [
+        "কর",
+        "রাজস্ব",
+        "আয়কর",
+        "শুল্ক"
+      ],
+      "answer": 1,
+      "explanation": "Revenue = রাজস্ব; Tax = কর।"
+    },
+    {
+      "id": "set016-b18",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "ধ্বনি ও বর্ণ",
+      "question": "নিচের কোনটি ঘোষ মহাপ্রাণ ধ্বনি?",
+      "options": [
+        "খ",
+        "প",
+        "ধ",
+        "চ"
+      ],
+      "answer": 2,
+      "explanation": "ঘোষ মহাপ্রাণ: ঘ, ঝ, ঢ, ধ, ভ।"
+    },
+    {
+      "id": "set016-b19",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: ফেব্রুয়ারি ১৯৬৯",
+      "question": "‘ফেব্রুয়ারি ১৯৬৯’ কবিতায় কোন ফুলের রঙের সঙ্গে শহিদের রক্তের তুলনা এসেছে?",
+      "options": [
+        "শিমুল",
+        "কৃষ্ণচূড়া",
+        "পলাশ",
+        "জবা"
+      ],
+      "answer": 1,
+      "explanation": "শামসুর রাহমানের কবিতায় কৃষ্ণচূড়ার লাল রং শহিদের রক্তের প্রতীক।"
+    },
+    {
+      "id": "set016-b20",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: তাহারেই পড়ে মনে",
+      "question": "‘তাহারেই পড়ে মনে’ কবিতার মূল ভাব কোনটি?",
+      "options": [
+        "প্রকৃতির রূপ বর্ণনা",
+        "দেশপ্রেম",
+        "সামাজিক প্রতিবাদ",
+        "প্রিয়জনের স্মৃতি ও বিরহ"
+      ],
+      "answer": 3,
+      "explanation": "সুফিয়া কামালের কবিতায় বসন্তের আগমনে প্রিয়জনের স্মৃতি জেগে ওঠে।"
+    },
+    {
+      "id": "set016-b21",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: বিভীষণের প্রতি মেঘনাদ",
+      "question": "‘বিভীষণের প্রতি মেঘনাদ’ কোন কাব্য থেকে নেওয়া?",
+      "options": [
+        "সোনার তরী",
+        "মেঘনাদবধ কাব্য",
+        "চিত্রাঙ্গদা",
+        "বলাকা"
+      ],
+      "answer": 1,
+      "explanation": "মাইকেল মধুসূদন দত্তের ‘মেঘনাদবধ কাব্য’ থেকে নেওয়া।"
+    },
+    {
+      "id": "set016-b22",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: নূরলদীনের কথা মনে পড়ে যায়",
+      "question": "নূরলদীন কোন অঞ্চলের প্রজা বিদ্রোহের নেতা ছিলেন?",
+      "options": [
+        "রংপুর",
+        "ঢাকা",
+        "চট্টগ্রাম",
+        "খুলনা"
+      ],
+      "answer": 0,
+      "explanation": "নূরলদীন রংপুর অঞ্চলের প্রজা বিদ্রোহের (১৭৮৩) নেতা।"
+    },
+    {
+      "id": "set016-b23",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: মহাজাগতিক কিউরেটর",
+      "question": "‘মহাজাগতিক কিউরেটর’ সম্পর্কে কোন জোড়াটি সঠিক?",
+      "options": [
+        "হুমায়ূন আহমেদ — ঐতিহাসিক উপন্যাস",
+        "জাফর ইকবাল — ভ্রমণকাহিনি",
+        "মুহম্মদ জাফর ইকবাল — কল্পবিজ্ঞান গল্প",
+        "আনিসুল হক — কল্পবিজ্ঞান গল্প"
+      ],
+      "answer": 2,
+      "explanation": "লেখক মুহম্মদ জাফর ইকবাল, ধরন কল্পবিজ্ঞান (সায়েন্স ফিকশন) গল্প।"
+    },
+    {
+      "id": "set016-b24",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: সিরাজউদ্দৌলা",
+      "question": "‘সিরাজউদ্দৌলা’ নাটকে মোহনলাল কে ছিলেন?",
+      "options": [
+        "ইংরেজ সেনাপতি",
+        "মুর্শিদাবাদের দেওয়ান",
+        "মীরজাফরের পুত্র",
+        "নবাবের বিশ্বস্ত সেনাপতি"
+      ],
+      "answer": 3,
+      "explanation": "মোহনলাল ছিলেন সিরাজউদ্দৌলার বিশ্বস্ত সেনাপতি।"
+    },
+    {
+      "id": "set016-b25",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: গৃহ",
+      "question": "‘গৃহ’ প্রবন্ধ সম্পর্কে কোন জোড়াটি সঠিক?",
+      "options": [
+        "বেগম রোকেয়া — গৃহনির্মাণের কৌশল",
+        "সুফিয়া কামাল — নারীর গৃহের অধিকার",
+        "রোকেয়া সাখাওয়াত হোসেন — নারীর নিজস্ব গৃহ ও স্বাধীনতার অধিকার",
+        "রোকেয়া সাখাওয়াত হোসেন — শিশুশিক্ষা"
+      ],
+      "answer": 2,
+      "explanation": "রোকেয়ার ‘গৃহ’ প্রবন্ধে নারীর নিজস্ব গৃহ ও স্বাধীন সত্তার অধিকারের কথা বলা হয়েছে।"
+    },
+    {
+      "id": "set016-b26",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: লোক-লোকান্তর",
+      "question": "‘লোক-লোকান্তর’ কবিতার কবি কে?",
+      "options": [
+        "আহসান হাবীব",
+        "জীবনানন্দ দাশ",
+        "শামসুর রাহমান",
+        "সুকান্ত ভট্টাচার্য"
+      ],
+      "answer": 0,
+      "explanation": "‘লোক-লোকান্তর’ আহসান হাবীবের কবিতা।"
+    },
+    {
+      "id": "set016-b27",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: মানব ধর্ম",
+      "question": "লালন শাহের ‘মানব ধর্ম’ গানের মূলভাব কোনটি?",
+      "options": [
+        "জাতপাতের ঊর্ধ্বে মানবতাই ধর্ম",
+        "ধর্মীয় আচার পালন",
+        "সংসার ত্যাগ",
+        "গুরুর সেবা"
+      ],
+      "answer": 0,
+      "explanation": "লালনের মতে জাতপাতের ঊর্ধ্বে মানুষই সত্য, মানবতাই ধর্ম।"
+    },
+    {
+      "id": "set016-b28",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: পদ্মা",
+      "question": "‘পদ্মা’ কবিতার কবি কে?",
+      "options": [
+        "জসীমউদ্দীন",
+        "ফররুখ আহমদ",
+        "কাজী নজরুল ইসলাম",
+        "রবীন্দ্রনাথ ঠাকুর"
+      ],
+      "answer": 1,
+      "explanation": "‘পদ্মা’ ফররুখ আহমদের কবিতা।"
+    },
+    {
+      "id": "set016-e01",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: On the sandbars of the Jamuna, farmers now grow pumpkins in pits dug into the sand, filling each pit with compost. The vines spread over land that once lay useless for most of the year. Families that once migrated for work in the lean season now stay home, and the harvest is sold in nearby towns. Yet the practice depends on the river: a sudden rise in water can wash away a whole season's labour in a night. — The main idea of the passage is that sandbar farming —",
+      "options": [
+        "has ended migration from the chars forever",
+        "is more profitable than any other farming",
+        "needs no compost or extra labour",
+        "turns idle land into income but remains risky"
+      ],
+      "answer": 3,
+      "explanation": "Inference: idle sand becomes income, but flood risk remains — not 'forever' or risk-free."
+    },
+    {
+      "id": "set016-e02",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (same sandbar farming): Why do families now stay home in the lean season?",
+      "options": [
+        "Pumpkin cultivation gives them work and income at home",
+        "The river has stopped flooding",
+        "Towns have moved closer to the chars",
+        "Migration has been banned"
+      ],
+      "answer": 0,
+      "explanation": "Direct cause in passage: work/income at home replaces migration."
+    },
+    {
+      "id": "set016-e03",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (same sandbar farming): The word 'lean' in 'lean season' is closest in meaning to —",
+      "options": [
+        "with little work or income",
+        "thin and weak",
+        "dry and hot",
+        "busy and profitable"
+      ],
+      "answer": 0,
+      "explanation": "Vocabulary in context: lean season = period of scarcity/little work."
+    },
+    {
+      "id": "set016-e04",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (same sandbar farming): Which of the following is NOT mentioned in the passage?",
+      "options": [
+        "Pits are filled with compost",
+        "Pumpkins are sold in nearby towns",
+        "The government gives free seeds to farmers",
+        "Flood water can destroy the crop"
+      ],
+      "answer": 2,
+      "explanation": "EXCEPT: free government seeds are never mentioned."
+    },
+    {
+      "id": "set016-e05",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "Choose the correct indirect speech: He said, “I shall come tomorrow.” (reported a week later)",
+      "options": [
+        "He said that he shall come tomorrow.",
+        "He said that he will come the next day.",
+        "He said that he would come the next day.",
+        "He said that he would come tomorrow."
+      ],
+      "answer": 2,
+      "explanation": "Shall → would, tomorrow → the next day: double shift."
+    },
+    {
+      "id": "set016-e06",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "Choose the correct indirect speech: The teacher asked, “Why are you late?”",
+      "options": [
+        "The teacher asked why was I late.",
+        "The teacher asked why am I late.",
+        "The teacher asked that why I was late.",
+        "The teacher asked why I was late."
+      ],
+      "answer": 3,
+      "explanation": "Indirect wh-question: statement word order (I was), no 'that'."
+    },
+    {
+      "id": "set016-e07",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "Not only the students but also the teacher ___ present at the meeting.",
+      "options": [
+        "were",
+        "are",
+        "was",
+        "have been"
+      ],
+      "answer": 2,
+      "explanation": "Not only...but also: verb agrees with nearer subject 'the teacher' (singular)."
+    },
+    {
+      "id": "set016-e08",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "The cattle ___ grazing in the field.",
+      "options": [
+        "are",
+        "is",
+        "was",
+        "has"
+      ],
+      "answer": 0,
+      "explanation": "Cattle is plural in meaning — takes plural verb."
+    },
+    {
+      "id": "set016-e09",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "She talks as though she ___ the owner of the house.",
+      "options": [
+        "is",
+        "has been",
+        "were",
+        "will be"
+      ],
+      "answer": 2,
+      "explanation": "As though + unreal: 'were' for all persons."
+    },
+    {
+      "id": "set016-e10",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "If I ___ you, I would accept the offer.",
+      "options": [
+        "was",
+        "am",
+        "had been",
+        "were"
+      ],
+      "answer": 3,
+      "explanation": "Unreal condition: 'If I were you' is the fixed form."
+    },
+    {
+      "id": "set016-e11",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "By December, they ___ the bridge for two years.",
+      "options": [
+        "build",
+        "will have been building",
+        "will build",
+        "are building"
+      ],
+      "answer": 1,
+      "explanation": "By + future time + duration: future perfect continuous."
+    },
+    {
+      "id": "set016-e12",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "He died ___ cancer after a long illness.",
+      "options": [
+        "from",
+        "by",
+        "with",
+        "of"
+      ],
+      "answer": 3,
+      "explanation": "Die of a disease; die for a cause; die from a wound/injury."
+    },
+    {
+      "id": "set016-e13",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "She prides herself ___ her honesty.",
+      "options": [
+        "for",
+        "with",
+        "at",
+        "on"
+      ],
+      "answer": 3,
+      "explanation": "Pride oneself on something."
+    },
+    {
+      "id": "set016-e14",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms in context",
+      "question": "The detective ignored the red herring and followed the real clue. 'A red herring' means —",
+      "options": [
+        "a kind of fish",
+        "a danger signal",
+        "something that distracts from the real issue",
+        "a secret message"
+      ],
+      "answer": 2,
+      "explanation": "Red herring = misleading distraction."
+    },
+    {
+      "id": "set016-e15",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms in context",
+      "question": "He decided to bite the bullet and tell his father the truth. This means he —",
+      "options": [
+        "acted cowardly",
+        "faced something unpleasant bravely",
+        "kept silent",
+        "became angry"
+      ],
+      "answer": 1,
+      "explanation": "Bite the bullet = face a painful duty bravely."
+    },
+    {
+      "id": "set016-e16",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Synonym",
+      "question": "Synonym: The witness gave a genuine account of the incident. 'Genuine' means —",
+      "options": [
+        "false",
+        "authentic",
+        "detailed",
+        "emotional"
+      ],
+      "answer": 1,
+      "explanation": "Genuine = authentic, real."
+    },
+    {
+      "id": "set016-e17",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Antonym",
+      "question": "Antonym: His knowledge of the subject is rather shallow. The opposite of 'shallow' here is —",
+      "options": [
+        "profound",
+        "narrow",
+        "weak",
+        "ordinary"
+      ],
+      "answer": 0,
+      "explanation": "Shallow knowledge ↔ profound (deep) knowledge."
+    },
+    {
+      "id": "set016-e18",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Voice",
+      "question": "Choose the correct passive voice: Someone has stolen my pen.",
+      "options": [
+        "My pen has stolen by someone.",
+        "My pen was being stolen.",
+        "My pen is stolen by someone.",
+        "My pen has been stolen."
+      ],
+      "answer": 3,
+      "explanation": "Present perfect passive: has been + past participle."
+    },
+    {
+      "id": "set016-e19",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Spelling",
+      "question": "Choose the correct spelling:",
+      "options": [
+        "questionaire",
+        "questionnair",
+        "questionnaire",
+        "quesstionnaire"
+      ],
+      "answer": 2,
+      "explanation": "Questionnaire — double 'n'."
+    },
+    {
+      "id": "set016-e20",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Rarely does he come late.",
+        "Rarely he comes late.",
+        "Rarely he does come late.",
+        "Rarely comes he late."
+      ],
+      "answer": 0,
+      "explanation": "Negative adverb at start → inversion: Rarely does he..."
+    },
+    {
+      "id": "set016-e21",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Not only did he pass, but he also topped the list.",
+        "Not only he passed, but he also topped the list.",
+        "Not only he did pass, but also he topped the list.",
+        "Not only passed he, but he also topped the list."
+      ],
+      "answer": 0,
+      "explanation": "Not only at start → inversion: Not only did he pass..."
+    },
+    {
+      "id": "set016-e22",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct sentence",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Neither of the answers are correct.",
+        "Neither of the answers is correct.",
+        "Neither of the answer is correct.",
+        "Neither answers is correct."
+      ],
+      "answer": 1,
+      "explanation": "Neither of + plural noun takes singular verb 'is'."
+    },
+    {
+      "id": "set016-e23",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "One-word substitution",
+      "question": "A place where birds are kept is called an —",
+      "options": [
+        "aquarium",
+        "apiary",
+        "sanctuary",
+        "aviary"
+      ],
+      "answer": 3,
+      "explanation": "Aviary = birds; apiary = bees; aquarium = fish."
+    },
+    {
+      "id": "set016-e24",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Tag question",
+      "question": "You'd better go now, ___?",
+      "options": [
+        "hadn't you",
+        "wouldn't you",
+        "didn't you",
+        "won't you"
+      ],
+      "answer": 0,
+      "explanation": "Had better → tag 'hadn't you'."
+    },
+    {
+      "id": "set016-e25",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Phrasal verbs",
+      "question": "We have run out of rice. 'Run out of' means —",
+      "options": [
+        "have no more left",
+        "escape from",
+        "buy quickly",
+        "distribute"
+      ],
+      "answer": 0,
+      "explanation": "Run out of = exhaust the supply."
+    },
+    {
+      "id": "set016-e26",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Articles",
+      "question": "___ Ganges is considered a holy river.",
+      "options": [
+        "The",
+        "A",
+        "An",
+        "No article"
+      ],
+      "answer": 0,
+      "explanation": "Names of rivers take 'the'."
+    },
+    {
+      "id": "set016-e27",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Degree",
+      "question": "Choose the correct superlative form: Dhaka is bigger than any other city in Bangladesh.",
+      "options": [
+        "Dhaka is the bigger city in Bangladesh.",
+        "Dhaka is biggest than any city in Bangladesh.",
+        "Dhaka is the biggest city in Bangladesh.",
+        "Dhaka is the most big city in Bangladesh."
+      ],
+      "answer": 2,
+      "explanation": "Bigger than any other → the biggest."
+    },
+    {
+      "id": "set016-e28",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Dictionary order",
+      "question": "Which is the correct dictionary order?",
+      "options": [
+        "school, scholar, science, scissors",
+        "scholar, school, science, scissors",
+        "scholar, science, school, scissors",
+        "scissors, science, school, scholar"
+      ],
+      "answer": 1,
+      "explanation": "Compare letter by letter: schol-a < scho-o < sci-e < sci-s."
+    },
+    {
+      "id": "set016-g01",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "স্বাধীন বাংলা বেতার কেন্দ্র প্রথম কোথা থেকে সম্প্রচার শুরু করে?",
+      "options": [
+        "ঢাকা",
+        "কলকাতা",
+        "মুজিবনগর",
+        "চট্টগ্রামের কালুরঘাট"
+      ],
+      "answer": 3,
+      "explanation": "১৯৭১ সালের মার্চে চট্টগ্রামের কালুরঘাট থেকে প্রথম সম্প্রচার শুরু হয়।"
+    },
+    {
+      "id": "set016-g02",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ইতিহাস",
+      "question": "জিয়াউর রহমান দক্ষিণ এশীয় আঞ্চলিক সহযোগিতার (সার্কের ভিত্তি) প্রস্তাব দেন কোন সালে?",
+      "options": [
+        "১৯৭৬",
+        "১৯৮৫",
+        "১৯৮৩",
+        "১৯৮০"
+      ],
+      "answer": 3,
+      "explanation": "প্রস্তাব ১৯৮০ সালে; সার্ক প্রতিষ্ঠিত হয় ১৯৮৫ সালে ঢাকায়।"
+    },
+    {
+      "id": "set016-g03",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "ভাষা আন্দোলন",
+      "question": "‘আমার ভাইয়ের রক্তে রাঙানো’ গানের গীতিকার ও সুরকার যথাক্রমে কে?",
+      "options": [
+        "শামসুর রাহমান ও আবদুল লতিফ",
+        "আবদুল গাফফার চৌধুরী ও আবদুল লতিফ",
+        "আলাউদ্দিন আলী ও আলতাফ মাহমুদ",
+        "আবদুল গাফফার চৌধুরী ও আলতাফ মাহমুদ"
+      ],
+      "answer": 3,
+      "explanation": "গীতিকার আবদুল গাফফার চৌধুরী, সুরকার আলতাফ মাহমুদ।"
+    },
+    {
+      "id": "set016-g04",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংবিধান",
+      "question": "বাংলাদেশের সংবিধানের কোন অনুচ্ছেদে বিদেশি রাষ্ট্রের উপাধি/খেতাব গ্রহণে নিষেধাজ্ঞার কথা বলা হয়েছে?",
+      "options": [
+        "অনুচ্ছেদ ২১",
+        "অনুচ্ছেদ ২৮",
+        "অনুচ্ছেদ ৩০",
+        "অনুচ্ছেদ ৩৯"
+      ],
+      "answer": 2,
+      "explanation": "অনুচ্ছেদ ৩০: বিদেশি উপাধি গ্রহণ নিষেধ; অনুচ্ছেদ ২১ নাগরিকের কর্তব্য।"
+    },
+    {
+      "id": "set016-g05",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ভূগোল",
+      "question": "নাফ নদী কোন দুটি দেশের সীমান্ত দিয়ে প্রবাহিত হয়েছে?",
+      "options": [
+        "বাংলাদেশ ও ভারত",
+        "ভারত ও মিয়ানমার",
+        "বাংলাদেশ ও মিয়ানমার",
+        "বাংলাদেশ ও নেপাল"
+      ],
+      "answer": 2,
+      "explanation": "নাফ নদী বাংলাদেশ–মিয়ানমার সীমান্ত নদী (টেকনাফ)।"
+    },
+    {
+      "id": "set016-g06",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "আন্তর্জাতিক সংস্থা",
+      "question": "WHO-এর সদর দপ্তর জেনেভায়। নিচের কোন সংস্থার সদর দপ্তরও জেনেভায়?",
+      "options": [
+        "ILO",
+        "UNESCO",
+        "FAO",
+        "IAEA"
+      ],
+      "answer": 0,
+      "explanation": "জেনেভা: WHO, ILO, WTO; প্যারিস: UNESCO; রোম: FAO; ভিয়েনা: IAEA।"
+    },
+    {
+      "id": "set016-g07",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "পুরস্কার: নোবেল",
+      "question": "নোবেল শান্তি পুরস্কার ও বাকি নোবেল পুরস্কার যথাক্রমে কোন দুটি শহরে দেওয়া হয়?",
+      "options": [
+        "স্টকহোম ও অসলো",
+        "অসলো ও স্টকহোম",
+        "কোপেনহেগেন ও স্টকহোম",
+        "অসলো ও হেলসিঙ্কি"
+      ],
+      "answer": 1,
+      "explanation": "শান্তি পুরস্কার অসলোতে (নরওয়ে), বাকি সব স্টকহোমে (সুইডেন)।"
+    },
+    {
+      "id": "set016-g08",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব মুদ্রা",
+      "question": "চীনের মুদ্রার নাম কী?",
+      "options": [
+        "ওন",
+        "ইয়েন",
+        "রিঙ্গিত",
+        "ইউয়ান"
+      ],
+      "answer": 3,
+      "explanation": "চীন = ইউয়ান; জাপান = ইয়েন, দক্ষিণ কোরিয়া = ওন, মালয়েশিয়া = রিঙ্গিত।"
+    },
+    {
+      "id": "set016-g09",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল: মহাসাগর",
+      "question": "আয়তনে দ্বিতীয় বৃহত্তম মহাসাগর ও সবচেয়ে ছোট মহাসাগর যথাক্রমে কোন দুটি?",
+      "options": [
+        "ভারত ও আর্কটিক",
+        "আটলান্টিক ও ভারত",
+        "প্রশান্ত ও আটলান্টিক",
+        "আটলান্টিক ও আর্কটিক"
+      ],
+      "answer": 3,
+      "explanation": "ক্রম: প্রশান্ত > আটলান্টিক > ভারত > আর্কটিক (সবচেয়ে ছোট)।"
+    },
+    {
+      "id": "set016-g10",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিজ্ঞান",
+      "question": "বায়ুমণ্ডলে সবচেয়ে বেশি পরিমাণে কোন গ্যাস থাকে?",
+      "options": [
+        "অক্সিজেন",
+        "কার্বন ডাই-অক্সাইড",
+        "নাইট্রোজেন",
+        "হাইড্রোজেন"
+      ],
+      "answer": 2,
+      "explanation": "নাইট্রোজেন প্রায় ৭৮%, অক্সিজেন প্রায় ২১%।"
+    },
+    {
+      "id": "set016-g11",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "ICT",
+      "question": "HTML-এর পূর্ণরূপ কোনটি?",
+      "options": [
+        "HighText Machine Language",
+        "HyperText Makeup Language",
+        "HyperText Markup Language",
+        "Hyperlink Text Mode Language"
+      ],
+      "answer": 2,
+      "explanation": "HTML = HyperText Markup Language।"
+    },
+    {
+      "id": "set016-g12",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "প্রাচীন বাংলা",
+      "question": "সেন বংশের শেষ রাজা কে ছিলেন?",
+      "options": [
+        "বিজয় সেন",
+        "বল্লাল সেন",
+        "হেমন্ত সেন",
+        "লক্ষ্মণ সেন"
+      ],
+      "answer": 3,
+      "explanation": "লক্ষ্মণ সেন সেন বংশের শেষ রাজা; বখতিয়ার খলজির আক্রমণে তাঁর পতন হয়।"
+    },
+    {
+      "id": "set016-g13",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "খেলাধুলা",
+      "question": "বাংলাদেশের জাতীয় খেলা কোনটি?",
+      "options": [
+        "ক্রিকেট",
+        "কাবাডি",
+        "ফুটবল",
+        "দাবা"
+      ],
+      "answer": 1,
+      "explanation": "বাংলাদেশের জাতীয় খেলা কাবাডি (হাডুডু)।"
+    },
+    {
+      "id": "set016-g14",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "অর্থনীতি",
+      "question": "প্রবাসীদের পাঠানো অর্থ (রেমিট্যান্স) বাংলাদেশের অর্থনীতিতে কোন খাতের আয় হিসেবে গণ্য হয়?",
+      "options": [
+        "রপ্তানি আয়",
+        "কর রাজস্ব",
+        "বিদেশি ঋণ",
+        "বৈদেশিক মুদ্রা আয়ের প্রধান উৎসগুলোর একটি"
+      ],
+      "answer": 3,
+      "explanation": "রেমিট্যান্স বৈদেশিক মুদ্রা আয়ের অন্যতম প্রধান উৎস; এটি কর বা ঋণ নয়।"
+    },
+    {
+      "id": "set016-g15",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "শিক্ষা প্রতিষ্ঠান",
+      "question": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয় কোথায় অবস্থিত ও কবে প্রতিষ্ঠিত?",
+      "options": [
+        "ঢাকা, ১৯৭০",
+        "গাজীপুর, ১৯৯২",
+        "রাজশাহী, ১৯৫৩",
+        "কুমিল্লা, ১৯৬৬"
+      ],
+      "answer": 1,
+      "explanation": "উন্মুক্ত বিশ্ববিদ্যালয় গাজীপুরে, প্রতিষ্ঠা ১৯৯২ (জাতীয় বিশ্ববিদ্যালয়ও ১৯৯২, গাজীপুর)।"
+    },
+    {
+      "id": "set016-g16",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ইতিহাস",
+      "question": "মার্কিন যুক্তরাষ্ট্রের স্বাধীনতা ঘোষণা করা হয় কবে?",
+      "options": [
+        "১৪ জুলাই ১৭৮৯",
+        "৪ জুলাই ১৭৭৬",
+        "৪ জুলাই ১৮৭৬",
+        "২৫ ডিসেম্বর ১৭৭৬"
+      ],
+      "answer": 1,
+      "explanation": "৪ জুলাই ১৭৭৬; ১৪ জুলাই ১৭৮৯ ফরাসি বিপ্লবের বাস্তিল পতন।"
+    },
+    {
+      "id": "set016-g17",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের অবকাঠামো",
+      "question": "মাতারবাড়ী গভীর সমুদ্র বন্দর কোন জেলায় অবস্থিত?",
+      "options": [
+        "চট্টগ্রাম",
+        "কক্সবাজার",
+        "বাগেরহাট",
+        "বরিশাল"
+      ],
+      "answer": 1,
+      "explanation": "মাতারবাড়ী গভীর সমুদ্র বন্দর কক্সবাজার জেলার মহেশখালীতে।"
+    },
+    {
+      "id": "set016-g18",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "আন্তর্জাতিক সংস্থা",
+      "question": "জাতিসংঘের নিরাপত্তা পরিষদের স্থায়ী সদস্য দেশ কয়টি?",
+      "options": [
+        "১০টি",
+        "১৫টি",
+        "৫টি",
+        "৭টি"
+      ],
+      "answer": 2,
+      "explanation": "স্থায়ী সদস্য ৫টি (ভেটো ক্ষমতাসহ); মোট সদস্য ১৫টি।"
+    },
+    {
+      "id": "set016-g19",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ভূগোল",
+      "question": "বাংলাদেশের কোন জেলায় সবচেয়ে বেশি চা-বাগান রয়েছে?",
+      "options": [
+        "সিলেট",
+        "মৌলভীবাজার",
+        "হবিগঞ্জ",
+        "চট্টগ্রাম"
+      ],
+      "answer": 1,
+      "explanation": "মৌলভীবাজার জেলায় (শ্রীমঙ্গল) সবচেয়ে বেশি চা-বাগান।"
+    },
+    {
+      "id": "set016-g20",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিজ্ঞান",
+      "question": "মানবদেহের সবচেয়ে বড় অঙ্গ ও সবচেয়ে বড় হাড় যথাক্রমে কোন দুটি?",
+      "options": [
+        "যকৃৎ ও ফিমার",
+        "ত্বক ও ফিমার",
+        "ত্বক ও টিবিয়া",
+        "যকৃৎ ও হিউমেরাস"
+      ],
+      "answer": 1,
+      "explanation": "সবচেয়ে বড় অঙ্গ ত্বক; সবচেয়ে বড় হাড় ফিমার (উরুর হাড়)।"
+    },
+    {
+      "id": "set016-g21",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ভূগোল: রাজধানী",
+      "question": "ভুটানের রাজধানী কোনটি?",
+      "options": [
+        "থিম্পু",
+        "কাঠমান্ডু",
+        "কলম্বো",
+        "মালে"
+      ],
+      "answer": 0,
+      "explanation": "ভুটান = থিম্পু; নেপাল = কাঠমান্ডু, মালদ্বীপ = মালে।"
+    },
+    {
+      "id": "set016-g22",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ইতিহাস",
+      "question": "বাংলাদেশের প্রথম জাতীয় সংসদ নির্বাচন অনুষ্ঠিত হয় কোন সালে?",
+      "options": [
+        "১৯৭২",
+        "১৯৭৯",
+        "১৯৭৩",
+        "১৯৭৫"
+      ],
+      "answer": 2,
+      "explanation": "প্রথম জাতীয় সংসদ নির্বাচন ৭ মার্চ ১৯৭৩।"
+    },
+    {
+      "id": "set016-g23",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "আন্তর্জাতিক দিবস",
+      "question": "বিশ্ব পানি দিবস কোন তারিখে পালিত হয়?",
+      "options": [
+        "৫ জুন",
+        "২২ এপ্রিল",
+        "১০ ডিসেম্বর",
+        "২২ মার্চ"
+      ],
+      "answer": 3,
+      "explanation": "বিশ্ব পানি দিবস ২২ মার্চ; ২২ এপ্রিল ধরিত্রী দিবস, ৫ জুন পরিবেশ দিবস।"
+    },
+    {
+      "id": "set016-g24",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "গণিত সিরিজ",
+      "question": "সিরিজটির পরের সংখ্যা কত? ২, ৬, ১২, ২০, ৩০, ?",
+      "options": [
+        "৪২",
+        "৩৬",
+        "৪০",
+        "৪৪"
+      ],
+      "answer": 0,
+      "explanation": "পার্থক্য ৪, ৬, ৮, ১০, ১২ — পরের পার্থক্য ১২, তাই ৩০+১২=৪২।"
+    }
+  ]
+}
