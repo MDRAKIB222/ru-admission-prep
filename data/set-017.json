@@ -1,0 +1,1209 @@
+{
+  "id": "set-017",
+  "number": 17,
+  "title": "Set 017",
+  "dateAdded": "2027-01-02",
+  "secondsPerQuestion": 45,
+  "questions": [
+    {
+      "id": "set017-b01",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘অনীক’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "নির্ভীক",
+        "অভিনেতা",
+        "সৈন্যদল",
+        "পতাকা"
+      ],
+      "answer": 2,
+      "explanation": "অনীক = সৈন্যদল; ‘অভীক’ মানে নির্ভীক — বানানের ফাঁদ।"
+    },
+    {
+      "id": "set017-b02",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শব্দার্থ",
+      "question": "‘উর্মি’ শব্দের অর্থ কোনটি?",
+      "options": [
+        "ঢেউ",
+        "আলো",
+        "বাতাস",
+        "তীর"
+      ],
+      "answer": 0,
+      "explanation": "উর্মি = ঢেউ, তরঙ্গ।"
+    },
+    {
+      "id": "set017-b03",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমার্থক শব্দ",
+      "question": "সমার্থক শব্দ: ‘চাঁদ’-এর সমার্থক কোনটি?",
+      "options": [
+        "দিবাকর",
+        "ভাস্কর",
+        "প্রভাকর",
+        "শশধর"
+      ],
+      "answer": 3,
+      "explanation": "চাঁদের সমার্থক শশধর, শশাঙ্ক, চন্দ্রমা; দিবাকর/ভাস্কর সূর্য।"
+    },
+    {
+      "id": "set017-b04",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বিপরীতার্থক শব্দ",
+      "question": "বিপরীতার্থক শব্দ: ‘স্থাবর’-এর বিপরীত কোনটি?",
+      "options": [
+        "স্থির",
+        "জঙ্গম",
+        "অচল",
+        "নিশ্চল"
+      ],
+      "answer": 1,
+      "explanation": "স্থাবর = অচল/স্থির; তার বিপরীত জঙ্গম = চলমান।"
+    },
+    {
+      "id": "set017-b05",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘নীলকণ্ঠ’ কোন সমাস?",
+      "options": [
+        "কর্মধারয়",
+        "বহুব্রীহি",
+        "তৎপুরুষ",
+        "দ্বিগু"
+      ],
+      "answer": 1,
+      "explanation": "নীল কণ্ঠ যার = নীলকণ্ঠ — অন্য পদের অর্থ প্রধান, তাই বহুব্রীহি।"
+    },
+    {
+      "id": "set017-b06",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সমাস",
+      "question": "‘আমরণ’ কোন সমাস?",
+      "options": [
+        "তৎপুরুষ",
+        "বহুব্রীহি",
+        "কর্মধারয়",
+        "অব্যয়ীভাব"
+      ],
+      "answer": 3,
+      "explanation": "মরণ পর্যন্ত = আমরণ — অব্যয় ‘আ’ প্রধান, অব্যয়ীভাব সমাস।"
+    },
+    {
+      "id": "set017-b07",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘গবেষণা’ শব্দের সন্ধি-বিচ্ছেদ কোনটি?",
+      "options": [
+        "গো + এষণা",
+        "গব + এষণা",
+        "গো + ষণা",
+        "গবেষ + ণা"
+      ],
+      "answer": 0,
+      "explanation": "গো + এষণা = গবেষণা (ও-কারের পর স্বরধ্বনি এলে ‘ব’ হয়)।"
+    },
+    {
+      "id": "set017-b08",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সন্ধি",
+      "question": "‘তিরস্কার’ শব্দের সন্ধি-বিচ্ছেদ কোনটি?",
+      "options": [
+        "তিরস্ + কার",
+        "তির + স্কার",
+        "তিরঃ + কার",
+        "তিরঃ + স্কার"
+      ],
+      "answer": 2,
+      "explanation": "তিরঃ + কার = তিরস্কার — বিসর্গ সন্ধি।"
+    },
+    {
+      "id": "set017-b09",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘অকালকুষ্মাণ্ড’ বাগধারার অর্থ কোনটি?",
+      "options": [
+        "অসময়ের ফসল",
+        "অত্যন্ত বড়",
+        "অল্পবয়সী",
+        "অপদার্থ ব্যক্তি"
+      ],
+      "answer": 3,
+      "explanation": "অকালকুষ্মাণ্ড = অপদার্থ বা অকেজো ব্যক্তি।"
+    },
+    {
+      "id": "set017-b10",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "বাগধারা",
+      "question": "‘কেউকেটা’ বাগধারার অর্থ কোনটি?",
+      "options": [
+        "বিখ্যাত ব্যক্তি",
+        "তুচ্ছ বা নগণ্য ব্যক্তি",
+        "কঠোর শাসক",
+        "ধনী ব্যক্তি"
+      ],
+      "answer": 1,
+      "explanation": "কেউকেটা = সামান্য, তুচ্ছ ব্যক্তি।"
+    },
+    {
+      "id": "set017-b11",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "শুদ্ধ বানান কোনটি?",
+      "options": [
+        "ব্যাঞ্জন",
+        "ব্যঞ্জণ",
+        "ব্যঞ্জন",
+        "বেঞ্জন"
+      ],
+      "answer": 2,
+      "explanation": "শুদ্ধ বানান ‘ব্যঞ্জন’ — য-ফলা ও ঞ্জ যুক্তবর্ণ।"
+    },
+    {
+      "id": "set017-b12",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "শুদ্ধ বানান",
+      "question": "শুদ্ধ বানান কোনটি?",
+      "options": [
+        "দূষণীয়",
+        "দুষণীয়",
+        "দূষনীয়",
+        "দুষনিয়"
+      ],
+      "answer": 0,
+      "explanation": "শুদ্ধ বানান ‘দূষণীয়’ — দীর্ঘ ঊ ও মূর্ধন্য ণ।"
+    },
+    {
+      "id": "set017-b13",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "প্রকৃতি-প্রত্যয়",
+      "question": "‘চলন্ত’ শব্দে কোন প্রত্যয় যুক্ত হয়েছে?",
+      "options": [
+        "অন্ত (শতৃ)",
+        "অনীয়",
+        "তব্য",
+        "মান"
+      ],
+      "answer": 0,
+      "explanation": "চল্ + অন্ত = চলন্ত; ‘অন্ত’ শতৃ প্রত্যয়ের রূপ।"
+    },
+    {
+      "id": "set017-b14",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "কারক ও বিভক্তি",
+      "question": "‘গাছ থেকে পাতা ঝরে পড়ে’ — এখানে ‘গাছ থেকে’ কোন কারক?",
+      "options": [
+        "করণ কারক",
+        "সম্প্রদান কারক",
+        "অপাদান কারক",
+        "অধিকরণ কারক"
+      ],
+      "answer": 2,
+      "explanation": "যা থেকে বিচ্ছেদ/পতন ঘটে তা অপাদান কারক।"
+    },
+    {
+      "id": "set017-b15",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "এক কথায় প্রকাশ",
+      "question": "‘যে ভবিষ্যৎ না ভেবে কাজ করে’ — এক কথায় কী?",
+      "options": [
+        "দূরদর্শী",
+        "অবিমৃশ্যকারী",
+        "বিচক্ষণ",
+        "অগ্রগামী"
+      ],
+      "answer": 1,
+      "explanation": "ভবিষ্যৎ না ভেবে কাজ করে যে, সে অবিমৃশ্যকারী।"
+    },
+    {
+      "id": "set017-b16",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "উপসর্গ",
+      "question": "‘অভিযোগ’ শব্দে কোন উপসর্গ আছে?",
+      "options": [
+        "অ",
+        "অভ",
+        "যোগ",
+        "অভি"
+      ],
+      "answer": 3,
+      "explanation": "অভি + যোগ = অভিযোগ; ‘অভি’ সংস্কৃত উপসর্গ।"
+    },
+    {
+      "id": "set017-b17",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "পারিভাষিক শব্দ",
+      "question": "‘Diplomacy’-এর পারিভাষিক শব্দ কোনটি?",
+      "options": [
+        "রাজনীতি",
+        "পররাষ্ট্র মন্ত্রণালয়",
+        "কূটনীতি",
+        "দূতাবাস"
+      ],
+      "answer": 2,
+      "explanation": "Diplomacy = কূটনীতি।"
+    },
+    {
+      "id": "set017-b18",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "ধ্বনি ও বর্ণ",
+      "question": "কোনটি মহাপ্রাণ ধ্বনি?",
+      "options": [
+        "খ",
+        "গ",
+        "জ",
+        "দ"
+      ],
+      "answer": 0,
+      "explanation": "খ মহাপ্রাণ ধ্বনি; গ, জ, দ অল্পপ্রাণ।"
+    },
+    {
+      "id": "set017-b19",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: অপরিচিতা",
+      "question": "‘অপরিচিতা’ গল্পে বিয়ে ভাঙার প্রত্যক্ষ কারণ কোনটি?",
+      "options": [
+        "কল্যাণীর অসুস্থতা",
+        "অনুপমের চাকরি হারানো",
+        "শম্ভুনাথ সেনের মৃত্যু",
+        "বিয়ের আসরে কনের গহনা পরীক্ষা/মাপতে চাওয়া"
+      ],
+      "answer": 3,
+      "explanation": "মামার পক্ষ থেকে গহনা যাচাইয়ের অপমানে শম্ভুনাথ সেন বিয়ে ভেঙে দেন।"
+    },
+    {
+      "id": "set017-b20",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: বিলাসী",
+      "question": "‘বিলাসী’ গল্পের পরিণতিতে বিলাসী কী করেন?",
+      "options": [
+        "গ্রাম ছেড়ে চলে যান",
+        "বিষ খেয়ে আত্মহত্যা করেন",
+        "আবার বিয়ে করেন",
+        "সন্ন্যাস গ্রহণ করেন"
+      ],
+      "answer": 1,
+      "explanation": "মৃত্যুঞ্জয়ের মৃত্যুর পর বিলাসী বিষ খেয়ে আত্মহত্যা করেন।"
+    },
+    {
+      "id": "set017-b21",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: প্রতিদান",
+      "question": "‘প্রতিদান’ কবিতায় কবি শত্রুর ক্ষতির প্রতিদান কীভাবে দিতে চান?",
+      "options": [
+        "প্রতিশোধ নিয়ে",
+        "ভালোবাসা ও ক্ষমা দিয়ে",
+        "অভিশাপ দিয়ে",
+        "নীরব থেকে"
+      ],
+      "answer": 1,
+      "explanation": "জসীমউদ্দীন ক্ষতির প্রতিদান ভালোবাসা দিয়ে দিতে চেয়েছেন — ‘আমার এ ঘর ভাঙিয়াছে যেবা, আমি বাঁধি তার ঘর’।"
+    },
+    {
+      "id": "set017-b22",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: রেইনকোট",
+      "question": "‘রেইনকোট’ গল্পে রেইনকোটটি প্রধানত কীসের প্রতীক?",
+      "options": [
+        "বর্ষাকালের প্রস্তুতির",
+        "ধন-সম্পদের",
+        "শিক্ষকের মর্যাদার",
+        "মুক্তিযুদ্ধের চেতনা ও প্রতিরোধের"
+      ],
+      "answer": 3,
+      "explanation": "রেইনকোট নুরুল হুদার মধ্যে মুক্তিযুদ্ধের চেতনা ও সাহস জাগিয়ে তোলে।"
+    },
+    {
+      "id": "set017-b23",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: নেকলেস",
+      "question": "‘নেকলেস’ গল্পে ধার করা হারের ঋণ শোধ করতে লোইসেল দম্পতির কত বছর লাগে?",
+      "options": [
+        "১০ বছর",
+        "৫ বছর",
+        "৩ বছর",
+        "২০ বছর"
+      ],
+      "answer": 0,
+      "explanation": "হার হারিয়ে ঋণ করে নতুন হার কিনে দিতে তাঁদের ১০ বছর কষ্ট করতে হয়; পরে জানা যায় হারটি ছিল নকল।"
+    },
+    {
+      "id": "set017-b24",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: বিদ্রোহী",
+      "question": "‘বিদ্রোহী’ কবিতায় ‘আমি সাইক্লোন, আমি ধ্বংস’ — এই ঘোষণায় কবির কোন মনোভাব প্রকাশ পেয়েছে?",
+      "options": [
+        "প্রকৃতির প্রতি ভয়",
+        "নিজের শক্তি নিয়ে অহংকারমাত্র",
+        "অন্যায়ের বিরুদ্ধে আপসহীন বিদ্রোহ",
+        "যুদ্ধ থেকে পলায়ন"
+      ],
+      "answer": 2,
+      "explanation": "কবি নিজেকে ধ্বংসের শক্তি হিসেবে কল্পনা করে অন্যায়ের বিরুদ্ধে বিদ্রোহ ঘোষণা করেছেন।"
+    },
+    {
+      "id": "set017-b25",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: সোনার তরী",
+      "question": "‘সোনার তরী’ কবিতায় ‘ধান’ প্রধানত কীসের রূপক?",
+      "options": [
+        "ধন-সম্পদের",
+        "কৃষকের দুঃখের",
+        "বর্ষার ফসলের",
+        "মানুষের কর্মফল/সৃষ্টিকর্মের"
+      ],
+      "answer": 3,
+      "explanation": "ধান = মানুষের কর্ম ও সৃষ্টি, যা মহাকাল (তরী) গ্রহণ করে, মানুষটিকে নয়।"
+    },
+    {
+      "id": "set017-b26",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: আঠারো বছর বয়স",
+      "question": "‘আঠারো বছর বয়স’ কবিতায় ‘এ বয়স জানে রক্তদানের পুণ্য’ বলতে কী বোঝানো হয়েছে?",
+      "options": [
+        "রক্তদান শিবিরের কথা",
+        "তারুণ্যের আত্মত্যাগের সাহস",
+        "যুদ্ধে যাওয়ার বাধ্যবাধকতা",
+        "অসুস্থতার চিকিৎসা"
+      ],
+      "answer": 1,
+      "explanation": "আঠারো বছর বয়স আত্মত্যাগ ও সাহসের বয়স — এটাই কবির বক্তব্য।"
+    },
+    {
+      "id": "set017-b27",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: লালসালু",
+      "question": "‘লালসালু’ উপন্যাসে মজিদের ধর্মব্যবসার বিরুদ্ধে সবচেয়ে বেশি প্রতিবাদী চরিত্র কে?",
+      "options": [
+        "রহিমা",
+        "খালেক ব্যাপারী",
+        "জমিলা",
+        "আক্কাস"
+      ],
+      "answer": 2,
+      "explanation": "জমিলা মজিদের ভণ্ডামি ও কর্তৃত্বের বিরুদ্ধে প্রতিবাদ করে।"
+    },
+    {
+      "id": "set017-b28",
+      "section": "bangla",
+      "sectionLabel": "Bangla",
+      "topic": "সাহিত্য: সুচেতনা",
+      "question": "‘সুচেতনা’ কবিতায় সুচেতনা কবির কাছে কীসের প্রতীক?",
+      "options": [
+        "মানবিক চেতনা ও আশার",
+        "প্রেমিকার স্মৃতির",
+        "প্রকৃতির সৌন্দর্যের",
+        "অতীতের গৌরবের"
+      ],
+      "answer": 0,
+      "explanation": "সুচেতনা জীবনানন্দের কাছে মানবিক বোধ ও আশার প্রতীক।"
+    },
+    {
+      "id": "set017-e01",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage: In a coastal town, a small community radio station broadcasts weather warnings in the local dialect every morning. Fishermen who once relied only on the sky now check the broadcast before launching their boats. The station also announces market prices, so sellers no longer depend solely on middlemen. Its volunteers, mostly school students, collect reports from the harbour and read them aloud. When a cyclone approached last year, the early warning helped most boats return before the storm struck. The station is run on a tiny budget, yet listeners trust it because its news is local and timely.\n\nWhat is the main idea of the passage?",
+      "options": [
+        "A small local radio station serves its community in practical ways",
+        "Cyclones are becoming more frequent on the coast",
+        "Fishermen should stop going to sea in bad weather",
+        "School students make the best radio presenters"
+      ],
+      "answer": 0,
+      "explanation": "The passage shows the station helping with weather, prices and warnings — practical local service."
+    },
+    {
+      "id": "set017-e02",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (same community radio): Why do sellers benefit from the price announcements?",
+      "options": [
+        "They can sell fish directly on the radio",
+        "Prices always rise after the broadcast",
+        "They no longer depend only on middlemen for price information",
+        "Middlemen have left the town"
+      ],
+      "answer": 2,
+      "explanation": "Knowing market prices frees sellers from sole dependence on middlemen."
+    },
+    {
+      "id": "set017-e03",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (same community radio): The word 'timely' in 'local and timely' is closest in meaning to —",
+      "options": [
+        "very long",
+        "given at the right moment",
+        "spoken slowly",
+        "repeated often"
+      ],
+      "answer": 1,
+      "explanation": "Timely = happening at the right/appropriate time."
+    },
+    {
+      "id": "set017-e04",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Passage",
+      "question": "Passage (same community radio): Which of the following is NOT mentioned in the passage?",
+      "options": [
+        "Warnings are broadcast in the local dialect",
+        "Volunteers are mostly school students",
+        "An early warning helped boats return before a cyclone",
+        "The station receives money from foreign donors"
+      ],
+      "answer": 3,
+      "explanation": "Foreign donors are never mentioned; the other three are stated."
+    },
+    {
+      "id": "set017-e05",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "Choose the correct indirect speech: He said to me, “You have done your duty.”",
+      "options": [
+        "He told me that you have done your duty.",
+        "He said me that I have done my duty.",
+        "He told me that I had done my duty.",
+        "He told to me that I had done your duty."
+      ],
+      "answer": 2,
+      "explanation": "Reporting to 'me': you→I, your→my, present perfect→past perfect; 'told me', not 'said me'."
+    },
+    {
+      "id": "set017-e06",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Narration",
+      "question": "Choose the correct indirect speech: The captain said to the soldiers, “March forward and do not look back.”",
+      "options": [
+        "The captain ordered the soldiers to march forward and not to look back.",
+        "The captain ordered the soldiers march forward and do not look back.",
+        "The captain said the soldiers to march forward and to not look back.",
+        "The captain ordered to the soldiers that march forward."
+      ],
+      "answer": 0,
+      "explanation": "Imperative → ordered + object + to-infinitive; negative → not to look back."
+    },
+    {
+      "id": "set017-e07",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "Many a man ___ tried to solve the problem.",
+      "options": [
+        "have",
+        "are",
+        "were",
+        "has"
+      ],
+      "answer": 3,
+      "explanation": "Many a + singular noun takes a singular verb: has."
+    },
+    {
+      "id": "set017-e08",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Subject-verb agreement",
+      "question": "The team ___ won the match by two goals.",
+      "options": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "answer": 1,
+      "explanation": "Team as a single unit takes a singular verb here: has won."
+    },
+    {
+      "id": "set017-e09",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "She ___ in this town since 2020.",
+      "options": [
+        "is living since",
+        "has been living",
+        "lives since",
+        "lived since"
+      ],
+      "answer": 1,
+      "explanation": "Since + point of time with continuing action → present perfect continuous: has been living."
+    },
+    {
+      "id": "set017-e10",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "You look tired. You ___ have slept well last night.",
+      "options": [
+        "must",
+        "should to",
+        "would to",
+        "can't"
+      ],
+      "answer": 3,
+      "explanation": "Can't have + past participle = strong negative deduction about the past."
+    },
+    {
+      "id": "set017-e11",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Right form of verb",
+      "question": "If he had informed me earlier, I ___ him.",
+      "options": [
+        "would have helped",
+        "would help",
+        "will help",
+        "had helped"
+      ],
+      "answer": 0,
+      "explanation": "Third conditional: If + past perfect, would have + past participle."
+    },
+    {
+      "id": "set017-e12",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "He is addicted ___ smoking.",
+      "options": [
+        "with",
+        "for",
+        "to",
+        "in"
+      ],
+      "answer": 2,
+      "explanation": "Addicted to is the fixed collocation."
+    },
+    {
+      "id": "set017-e13",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Prepositions",
+      "question": "Only graduates are eligible ___ the post.",
+      "options": [
+        "to",
+        "with",
+        "of",
+        "for"
+      ],
+      "answer": 3,
+      "explanation": "Eligible for a post/position."
+    },
+    {
+      "id": "set017-e14",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms in context",
+      "question": "The exam was a piece of cake for her; she finished in half an hour. 'A piece of cake' means —",
+      "options": [
+        "a sweet dish",
+        "something very easy",
+        "a difficult task",
+        "a short break"
+      ],
+      "answer": 1,
+      "explanation": "A piece of cake = something very easy to do."
+    },
+    {
+      "id": "set017-e15",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Idioms in context",
+      "question": "Exams are near, so he has decided to hit the books every evening. 'Hit the books' means —",
+      "options": [
+        "throw books away",
+        "buy new books",
+        "start studying seriously",
+        "argue with teachers"
+      ],
+      "answer": 2,
+      "explanation": "Hit the books = begin to study."
+    },
+    {
+      "id": "set017-e16",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Synonym",
+      "question": "Synonym: The meaning of the poem is rather obscure. 'Obscure' here means —",
+      "options": [
+        "unclear",
+        "famous",
+        "beautiful",
+        "ancient"
+      ],
+      "answer": 0,
+      "explanation": "Obscure = not clear, hard to understand."
+    },
+    {
+      "id": "set017-e17",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Antonym",
+      "question": "Antonym: He tried to conceal the truth. The opposite of 'conceal' is —",
+      "options": [
+        "reveal",
+        "hide",
+        "deny",
+        "forget"
+      ],
+      "answer": 0,
+      "explanation": "Conceal = hide; its opposite is reveal."
+    },
+    {
+      "id": "set017-e18",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Voice",
+      "question": "Choose the correct passive voice: She gave me a book.",
+      "options": [
+        "A book was gave to me by her.",
+        "I was gave a book by her.",
+        "I was given a book by her.",
+        "Me was given a book by her."
+      ],
+      "answer": 2,
+      "explanation": "Double object: indirect object 'I' becomes subject — I was given a book."
+    },
+    {
+      "id": "set017-e19",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Spelling",
+      "question": "Choose the correct spelling:",
+      "options": [
+        "milennium",
+        "millennium",
+        "millenium",
+        "milenium"
+      ],
+      "answer": 1,
+      "explanation": "Millennium has double l and double n."
+    },
+    {
+      "id": "set017-e20",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "So tired he was that he fell asleep at once.",
+        "So tired was he than he fell asleep at once.",
+        "So he was tired that he fell asleep at once.",
+        "So tired was he that he fell asleep at once."
+      ],
+      "answer": 3,
+      "explanation": "So + adjective at the start causes inversion: So tired was he that…"
+    },
+    {
+      "id": "set017-e21",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Special structures",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Only then I did realise my mistake.",
+        "Only then realised I my mistake.",
+        "Only then did I realise my mistake.",
+        "Only then I realised did my mistake."
+      ],
+      "answer": 2,
+      "explanation": "Only then + auxiliary inversion: Only then did I realise…"
+    },
+    {
+      "id": "set017-e22",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Correct sentence",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "The reason for his absence is that he was ill.",
+        "The reason for his absence is because he was ill.",
+        "The reason of his absence is that he was ill.",
+        "The reason for his absence are that he was ill."
+      ],
+      "answer": 0,
+      "explanation": "Reason … is that (not 'is because'); reason for, singular verb."
+    },
+    {
+      "id": "set017-e23",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "One-word substitution",
+      "question": "A person who cannot be corrected is called —",
+      "options": [
+        "infallible",
+        "invisible",
+        "incredible",
+        "incorrigible"
+      ],
+      "answer": 3,
+      "explanation": "Incorrigible = incapable of being corrected/reformed."
+    },
+    {
+      "id": "set017-e24",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Tag question",
+      "question": "Open the door, ___?",
+      "options": [
+        "won't you only",
+        "will you",
+        "do you",
+        "shall we"
+      ],
+      "answer": 1,
+      "explanation": "Imperative requests usually take the tag 'will you?'"
+    },
+    {
+      "id": "set017-e25",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Phrasal verbs",
+      "question": "I came across an old friend at the station. 'Come across' means —",
+      "options": [
+        "cross the road",
+        "meet by chance",
+        "arrive late",
+        "pass an exam"
+      ],
+      "answer": 1,
+      "explanation": "Come across = meet or find by chance."
+    },
+    {
+      "id": "set017-e26",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Articles",
+      "question": "___ Himalayas lie to the north of Bangladesh.",
+      "options": [
+        "A",
+        "An",
+        "No article",
+        "The"
+      ],
+      "answer": 3,
+      "explanation": "Mountain ranges take 'the': the Himalayas."
+    },
+    {
+      "id": "set017-e27",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Degree",
+      "question": "Choose the correct form: Very few rivers are as long as the Nile.",
+      "options": [
+        "The Nile is one of the longest rivers.",
+        "The Nile is longer than any river.",
+        "The Nile is the most long river.",
+        "The Nile is more longer than rivers."
+      ],
+      "answer": 0,
+      "explanation": "Very few … as long as → one of the longest (superlative group form)."
+    },
+    {
+      "id": "set017-e28",
+      "section": "english",
+      "sectionLabel": "English",
+      "topic": "Dictionary order",
+      "question": "Which is the correct dictionary order?",
+      "options": [
+        "planet, plant, plate, plastic",
+        "plant, planet, plastic, plate",
+        "planet, plant, plastic, plate",
+        "plastic, planet, plant, plate"
+      ],
+      "answer": 2,
+      "explanation": "Compare letter by letter: plane-t, plan-t, plas-tic, plat-e (s before t)."
+    },
+    {
+      "id": "set017-g01",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "মুক্তিযুদ্ধ",
+      "question": "মুক্তিযুদ্ধে বাংলাদেশ-ভারত যৌথ বাহিনী (যৌথ কমান্ড) গঠিত হয় কবে?",
+      "options": [
+        "২৬ মার্চ ১৯৭১",
+        "১০ এপ্রিল ১৯৭১",
+        "১৬ ডিসেম্বর ১৯৭১",
+        "২১ নভেম্বর ১৯৭১"
+      ],
+      "answer": 3,
+      "explanation": "যৌথ কমান্ড গঠিত হয় ২১ নভেম্বর ১৯৭১; ১৬ ডিসেম্বর আত্মসমর্পণের দিন।"
+    },
+    {
+      "id": "set017-g02",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "জিয়াউর রহমান",
+      "question": "রাষ্ট্রপতি জিয়াউর রহমানের আমলে ‘গ্রাম সরকার’ ব্যবস্থা চালু হয় কোন সালে?",
+      "options": [
+        "১৯৭৬",
+        "১৯৮০",
+        "১৯৭৮",
+        "১৯৮৫"
+      ],
+      "answer": 1,
+      "explanation": "গ্রাম সরকার ব্যবস্থা চালু হয় ১৯৮০ সালে।"
+    },
+    {
+      "id": "set017-g03",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "ভাষা আন্দোলন",
+      "question": "১৯৪৮ সালের ১১ মার্চ কী পালিত হয়?",
+      "options": [
+        "শহিদ দিবস",
+        "বিজয় দিবস",
+        "রাষ্ট্রভাষা দিবস (ধর্মঘট)",
+        "সংবিধান দিবস"
+      ],
+      "answer": 2,
+      "explanation": "১৯৪৮ সালের ১১ মার্চ রাষ্ট্রভাষার দাবিতে ধর্মঘট/রাষ্ট্রভাষা দিবস পালিত হয়।"
+    },
+    {
+      "id": "set017-g04",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংবিধান সংশোধনী",
+      "question": "সপ্তদশ সংশোধনী (২০১৮) কোন বিষয়ে ছিল?",
+      "options": [
+        "সংরক্ষিত নারী আসনের মেয়াদ বৃদ্ধি",
+        "তত্ত্বাবধায়ক সরকার ব্যবস্থা",
+        "রাষ্ট্রধর্ম ইসলাম",
+        "সংসদীয় সরকারে প্রত্যাবর্তন"
+      ],
+      "answer": 0,
+      "explanation": "সপ্তদশ সংশোধনীতে সংরক্ষিত নারী আসনের মেয়াদ বাড়ানো হয়; হুক: ১৩ = তত্ত্বাবধায়ক, ৮ = রাষ্ট্রধর্ম, ১২ = সংসদীয়।"
+    },
+    {
+      "id": "set017-g05",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "সংবিধান",
+      "question": "সংবিধানের কোন অনুচ্ছেদে ক্ষুদ্র নৃগোষ্ঠীর সংস্কৃতি সংরক্ষণের কথা বলা হয়েছে?",
+      "options": [
+        "অনুচ্ছেদ ২৩ক",
+        "অনুচ্ছেদ ১৭",
+        "অনুচ্ছেদ ২৮",
+        "অনুচ্ছেদ ৩৬"
+      ],
+      "answer": 0,
+      "explanation": "অনুচ্ছেদ ২৩ক ক্ষুদ্র নৃগোষ্ঠীর সংস্কৃতি ও ঐতিহ্য সংরক্ষণের কথা বলে।"
+    },
+    {
+      "id": "set017-g06",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বাংলাদেশের ভূগোল",
+      "question": "আয়তনে বাংলাদেশের সবচেয়ে বড় উপজেলা কোনটি?",
+      "options": [
+        "সাভার, ঢাকা",
+        "টেকনাফ, কক্সবাজার",
+        "শ্যামনগর, সাতক্ষীরা",
+        "শ্রীমঙ্গল, মৌলভীবাজার"
+      ],
+      "answer": 2,
+      "explanation": "আয়তনে সবচেয়ে বড় উপজেলা সাতক্ষীরার শ্যামনগর।"
+    },
+    {
+      "id": "set017-g07",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "নদী ও ব্যারেজ",
+      "question": "তিস্তা ব্যারেজ কোন জেলায় অবস্থিত?",
+      "options": [
+        "নীলফামারী",
+        "লালমনিরহাট",
+        "রংপুর",
+        "কুড়িগ্রাম"
+      ],
+      "answer": 1,
+      "explanation": "তিস্তা ব্যারেজ লালমনিরহাট জেলার দোয়ানিতে; তিস্তা নদী প্রবেশ করে নীলফামারী দিয়ে — এই জোড়াটাই ফাঁদ।"
+    },
+    {
+      "id": "set017-g08",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "প্রণালী",
+      "question": "দার্দানেলিস প্রণালী কোন দুই সাগরকে যুক্ত করে?",
+      "options": [
+        "কৃষ্ণ সাগর ও মারমারা সাগর",
+        "লোহিত সাগর ও ভূমধ্যসাগর",
+        "আরব সাগর ও বঙ্গোপসাগর",
+        "মারমারা সাগর ও এজিয়ান সাগর"
+      ],
+      "answer": 3,
+      "explanation": "বসফরাস কৃষ্ণ–মারমারা, দার্দানেলিস মারমারা–এজিয়ান যুক্ত করে।"
+    },
+    {
+      "id": "set017-g09",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "পর্বতশৃঙ্গ",
+      "question": "মন্ট ব্ল্যাঙ্ক ও দেনালি যথাক্রমে কোন কোন অঞ্চলের সর্বোচ্চ শৃঙ্গ?",
+      "options": [
+        "সুইজারল্যান্ড ও কানাডা",
+        "স্পেন ও মেক্সিকো",
+        "ফ্রান্স–ইতালি সীমান্ত ও আলাস্কা (যুক্তরাষ্ট্র)",
+        "অস্ট্রিয়া ও গ্রিনল্যান্ড"
+      ],
+      "answer": 2,
+      "explanation": "মন্ট ব্ল্যাঙ্ক ফ্রান্স–ইতালি সীমান্তে, দেনালি আলাস্কায় উত্তর আমেরিকার সর্বোচ্চ শৃঙ্গ।"
+    },
+    {
+      "id": "set017-g10",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "দ্বীপ",
+      "question": "বিশ্বের বৃহত্তম ও দ্বিতীয় বৃহত্তম দ্বীপ যথাক্রমে কোন দুটি?",
+      "options": [
+        "গ্রিনল্যান্ড ও নিউ গিনি",
+        "নিউ গিনি ও বোর্নিও",
+        "মাদাগাস্কার ও সুমাত্রা",
+        "গ্রিনল্যান্ড ও মাদাগাস্কার"
+      ],
+      "answer": 0,
+      "explanation": "ক্রম: গ্রিনল্যান্ড > নিউ গিনি > বোর্নিও > মাদাগাস্কার।"
+    },
+    {
+      "id": "set017-g11",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "আন্তর্জাতিক সংস্থা",
+      "question": "বিশ্ব খাদ্য কর্মসূচি (WFP)-এর সদর দপ্তর কোথায়?",
+      "options": [
+        "জেনেভা, সুইজারল্যান্ড",
+        "প্যারিস, ফ্রান্স",
+        "নিউইয়র্ক, যুক্তরাষ্ট্র",
+        "রোম, ইতালি"
+      ],
+      "answer": 3,
+      "explanation": "WFP ও FAO — দুটিরই সদর দপ্তর রোমে; জেনেভা WHO/ILO-এর শহর।"
+    },
+    {
+      "id": "set017-g12",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "রাজধানী ও মুদ্রা",
+      "question": "জর্জিয়ার রাজধানী ও মুদ্রা যথাক্রমে কোন দুটি?",
+      "options": [
+        "বাকু ও মানাত",
+        "তিবিলিসি ও লারি",
+        "ইয়েরেভান ও দ্রাম",
+        "কিয়েভ ও রিভনিয়া"
+      ],
+      "answer": 1,
+      "explanation": "জর্জিয়া = তিবিলিসি + লারি; আজারবাইজান = বাকু + মানাত।"
+    },
+    {
+      "id": "set017-g13",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিজ্ঞান",
+      "question": "লেবুর রসের pH মান ৭-এর কম হলে তা কী নির্দেশ করে?",
+      "options": [
+        "লেবুর রস ক্ষারীয়",
+        "লেবুর রস অম্লীয়",
+        "লেবুর রস নিরপেক্ষ",
+        "লেবুর রসে পানি নেই"
+      ],
+      "answer": 1,
+      "explanation": "pH < ৭ অম্লীয়, pH = ৭ নিরপেক্ষ, pH > ৭ ক্ষারীয়।"
+    },
+    {
+      "id": "set017-g14",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "ICT",
+      "question": "ই-মেইলে ‘BCC’ বলতে কী বোঝায়?",
+      "options": [
+        "Basic Computer Code",
+        "Binary Copy Command",
+        "Broadband Cable Connection",
+        "Blind Carbon Copy"
+      ],
+      "answer": 3,
+      "explanation": "BCC = Blind Carbon Copy; অন্য প্রাপকরা এই ঠিকানা দেখতে পান না।"
+    },
+    {
+      "id": "set017-g15",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "প্রাচীন বাংলা",
+      "question": "সেন বংশের প্রকৃত প্রতিষ্ঠাতা হিসেবে কাকে ধরা হয়?",
+      "options": [
+        "বিজয় সেন",
+        "সামন্ত সেন",
+        "বল্লাল সেন",
+        "লক্ষ্মণ সেন"
+      ],
+      "answer": 0,
+      "explanation": "বিজয় সেনকে সেন বংশের প্রকৃত প্রতিষ্ঠাতা ধরা হয়; বল্লাল সেন কৌলীন্য প্রথার জন্য পরিচিত।"
+    },
+    {
+      "id": "set017-g16",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "খেলাধুলা",
+      "question": "ভলিবল ও বাস্কেটবলে এক দলে মাঠে যথাক্রমে কতজন খেলোয়াড় থাকে?",
+      "options": [
+        "ভলিবলে ৫ জন, বাস্কেটবলে ৬ জন",
+        "দুটোতেই ৭ জন",
+        "ভলিবলে ৬ জন, বাস্কেটবলে ৫ জন",
+        "ভলিবলে ১১ জন, বাস্কেটবলে ৫ জন"
+      ],
+      "answer": 2,
+      "explanation": "ভলিবল ৬ জন, বাস্কেটবল ৫ জন করে মাঠে খেলে।"
+    },
+    {
+      "id": "set017-g17",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "অর্থনীতি",
+      "question": "কোনটি প্রত্যক্ষ কর ও কোনটি পরোক্ষ কর — সঠিক জোড়া কোনটি?",
+      "options": [
+        "ভ্যাট প্রত্যক্ষ, আয়কর পরোক্ষ",
+        "দুটোই প্রত্যক্ষ কর",
+        "দুটোই পরোক্ষ কর",
+        "আয়কর প্রত্যক্ষ, ভ্যাট পরোক্ষ"
+      ],
+      "answer": 3,
+      "explanation": "আয়কর সরাসরি ব্যক্তির ওপর = প্রত্যক্ষ; ভ্যাট পণ্য/সেবার মাধ্যমে = পরোক্ষ।"
+    },
+    {
+      "id": "set017-g18",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ববিদ্যালয়",
+      "question": "রাজশাহী বিশ্ববিদ্যালয় প্রতিষ্ঠিত হয় কবে?",
+      "options": [
+        "১ জুলাই ১৯২১",
+        "৬ জুলাই ১৯৫৩",
+        "৬ জুলাই ১৯৬৬",
+        "১ জানুয়ারি ১৯৭০"
+      ],
+      "answer": 1,
+      "explanation": "রাজশাহী বিশ্ববিদ্যালয় ৬ জুলাই ১৯৫৩; ১৯২১ ঢাকা বিশ্ববিদ্যালয়, ১৯৬৬ চট্টগ্রাম বিশ্ববিদ্যালয়।"
+    },
+    {
+      "id": "set017-g19",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বিশ্ব ইতিহাস",
+      "question": "জাতিসংঘ সনদ স্বাক্ষরিত ও কার্যকর হয় যথাক্রমে কবে?",
+      "options": [
+        "২৪ অক্টোবর ১৯৪৫ স্বাক্ষর, ২৬ জুন ১৯৪৫ কার্যকর",
+        "১ জানুয়ারি ১৯৪৬ ও ২৪ অক্টোবর ১৯৪৬",
+        "২৬ জুন ১৯৪৫ স্বাক্ষর, ২৪ অক্টোবর ১৯৪৫ কার্যকর",
+        "২৬ জুন ১৯৪৪ ও ২৪ অক্টোবর ১৯৪৪"
+      ],
+      "answer": 2,
+      "explanation": "সনদ স্বাক্ষর ২৬ জুন ১৯৪৫ সান ফ্রান্সিসকোতে, কার্যকর ২৪ অক্টোবর ১৯৪৫ — জাতিসংঘ দিবস।"
+    },
+    {
+      "id": "set017-g20",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "জাতীয় প্রতীক",
+      "question": "বাংলাদেশের জাতীয় বৃক্ষ কোনটি?",
+      "options": [
+        "আম গাছ",
+        "কাঁঠাল গাছ",
+        "বট গাছ",
+        "শাল গাছ"
+      ],
+      "answer": 0,
+      "explanation": "জাতীয় বৃক্ষ আম গাছ; জাতীয় ফল কাঁঠাল — এই জোড়াটাই ফাঁদ।"
+    },
+    {
+      "id": "set017-g21",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "বন্দর ও ভূগোল",
+      "question": "চট্টগ্রাম বন্দর কোন নদীর তীরে অবস্থিত?",
+      "options": [
+        "কর্ণফুলী",
+        "মেঘনা",
+        "হালদা",
+        "সাঙ্গু"
+      ],
+      "answer": 0,
+      "explanation": "চট্টগ্রাম বন্দর কর্ণফুলী নদীর তীরে অবস্থিত।"
+    },
+    {
+      "id": "set017-g22",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "আন্তর্জাতিক সংস্থা",
+      "question": "জাতিসংঘের প্রধান বিচারিক অঙ্গ কোনটি?",
+      "options": [
+        "আন্তর্জাতিক অপরাধ আদালত (ICC)",
+        "নিরাপত্তা পরিষদ",
+        "আন্তর্জাতিক বিচার আদালত (ICJ)",
+        "অর্থনৈতিক ও সামাজিক পরিষদ"
+      ],
+      "answer": 2,
+      "explanation": "ICJ জাতিসংঘের প্রধান বিচারিক অঙ্গ, সদর দপ্তর হেগে; ICC জাতিসংঘের অঙ্গ নয়।"
+    },
+    {
+      "id": "set017-g23",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "পরিবেশ",
+      "question": "ওজোন স্তর প্রধানত কোন ক্ষতিকর রশ্মি শোষণ করে?",
+      "options": [
+        "অবলোহিত রশ্মি",
+        "অতিবেগুনি (UV) রশ্মি",
+        "গামা রশ্মি",
+        "এক্স-রে"
+      ],
+      "answer": 1,
+      "explanation": "ওজোন স্তর সূর্যের ক্ষতিকর অতিবেগুনি রশ্মি শোষণ করে।"
+    },
+    {
+      "id": "set017-g24",
+      "section": "gk",
+      "sectionLabel": "GK",
+      "topic": "গণিত সিরিজ",
+      "question": "ধারা: ২, ৫, ১০, ১৭, ২৬, ? — পরের সংখ্যা কোনটি?",
+      "options": [
+        "৩৫",
+        "৩৬",
+        "৪১",
+        "৩৭"
+      ],
+      "answer": 3,
+      "explanation": "প্রতিটি পদ n²+১: ১²+১=২, ২²+১=৫ … ৬²+১=৩৭।"
+    }
+  ]
+}
